@@ -22,3 +22,7 @@ và từng size trong ảnh kiểm đều khớp đơn chốt.
 Phiếu chi Admin ngày 26/11 (`dcc34abc-4682-4e51-bccf-6c6de801157a`) ghi
 10.550.000đ tiền hàng, khớp 41 đôi F50 × 150.000đ và 20 đôi của hai mẫu trắng
 × 220.000đ đã nhận.
+
+Dũng xác nhận tồn trước lô bằng 0 cho cả 25 SKU. Admin đã ghi tồn đầu và lưu
+phiếu nhập `WINBRO-20261129-61DOI` (ID `de28eb70-65f4-4325-bf45-5e1e7a762a1f`)
+gồm 61 đôi và cước nhập 238.000đ. Đã kiểm tra đủ tồn từng SKU sau khi lưu.

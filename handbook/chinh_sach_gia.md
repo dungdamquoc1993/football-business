@@ -36,9 +36,10 @@ Thiếu giá C1 hoặc chi phí cần thiết thì làm rõ, không tự lấy g
   nêu trên, giá bán khởi điểm 327.534đ/đôi. Giá mua thực nhập vẫn ghi riêng
   theo hàng nhận và chứng từ, không tự thay phiếu kho bằng giá C1.
 - **Winbro F50 Hyperfast (`winbro-f50-hyperfast`) và Mercurial Vapor 16
-  (`winbro-mercurial-vapor-16`):** Dũng chốt hệ số 1,85. Giá khởi điểm lần lượt
-  là 323.474đ và 453.233đ/đôi, tính từ giá mua 150.000đ và 220.000đ cùng cước
-  thực tế lô 29/11/2026 (238.000đ chia 61 đôi).
+  (`winbro-mercurial-vapor-16`):** Dũng chốt giá bán lần lượt **322.066đ** và
+  **452.088đ/đôi** ngày 29/11/2026. Hệ số tham chiếu 1,85 cho giá theo công thức
+  lần lượt là 323.474đ và 453.233đ/đôi, dùng giá mua 150.000đ và 220.000đ cùng
+  cước thực tế lô 29/11/2026 (238.000đ chia 61 đôi).
 
 Dũng chọn Tiempo 398.066đ vì thích số này, không muốn mức sát 400k mang cảm giác
 định giá siêu thị và muốn diễn đạt ở nhóm “3xxk”. Đây là lựa chọn của Dũng,
