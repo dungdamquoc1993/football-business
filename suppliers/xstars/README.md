@@ -30,3 +30,15 @@ giữ nguyên nội dung ghi chú cũ, gồm số trang nguồn và những đi�
 - Dũng đề xuất gom đôi lỗi gửi về xưởng và nhận lại đôi đã sửa hoặc đôi đổi mới kèm bao hàng xưởng gửi shop. Xưởng thả tim vào tin cuối của đề xuất, Dũng nhắn chốt lúc 17:41.
 - Qua đoạn trao đổi này, hai bên chưa xác định ngày bắt đầu tính hạn, phạm vi sửa trong mốc 1 năm, cách duyệt lỗi, thời gian xử lý và bên chịu phí gửi giày về xưởng.
 - Nguồn: ảnh chụp đoạn Zalo Dũng cung cấp ngày 18/11/2026.
+
+## Đối chiếu lô hàng về 29/11/2026
+
+So với [Excel đặt xưởng ngày 23/11/2026 trong lịch sử Git](https://github.com/dungdamquoc1993/football-business/blob/cfde01041e2a940cd527ebbc56f37a66198f7a83/outputs/nhap-hang-20261123/don-dat-hang-20261123.xlsx), hai ảnh kiểm hàng `IMG_3058.jpg` và `IMG_3059.jpg` ghi đủ 94 đôi. Có 3 đôi thiếu ở size đặt và 3 đôi dư ở size khác.
+
+- **Tiempo 8 trắng, móc vàng** thiếu 1 đôi size 39 (đặt 2, ghi nhận 1) và dư 1 đôi size 42 (đặt 1, ghi nhận 2).
+- **Vapor 17 trắng vàng** thiếu 1 đôi size 42 và dư 1 đôi size 43.
+- **Vapor 17 xanh ngọc** thiếu 1 đôi size 43 và dư 1 đôi size 44.
+
+Hai cột Vapor ghi tay “trắng” và “xanh” được đối chiếu với trắng vàng và xanh ngọc trong Excel. Các dòng còn lại khớp từng size, kể cả Bata ghi size 40 (đặt 2, ghi nhận 2). Xử lý đổi size với xưởng chưa được xác nhận.
+
+Đã kiểm tra phiếu nhập Admin `XSTARS-20261123-NHAN-20261129-94DOI` (ID `43ec8a89-f178-56ce-ac3d-96a5a094c7a6`). Phiếu ghi 94 đôi theo size thực nhận. Dũng xác nhận tồn trước lô bằng 0 cho 11 mã mới. Phiếu chi tiền hàng ngày 29/11 đã ghi và kiểm tra trong Admin (ID `8eea0486-ca03-54c3-9b11-6ac10e880e4a`). Cước trên phiếu nhập là 0đ. Dũng cho rằng xưởng miễn cước cho lô này.
