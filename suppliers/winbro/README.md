@@ -15,6 +15,10 @@
 Bốn mẫu/màu và 27 trong 28 ô size khớp. Riêng **F50 xanh lá size 44** ghi đặt
 2 đôi và kiểm nhận 1 đôi. Tổng ảnh kiểm là 61 đôi, ít hơn bảng đặt 1 đôi.
 
-Phiếu chi Admin ngày 26/11 (`dcc34abc-4682-4e51-bccf-6c6de801157a`) ghi đơn
-thực tế 61 đôi theo Dũng xác nhận, gồm 41 đôi F50 và 20 đôi của hai mẫu trắng.
-Phiếu chi ghi số theo nhóm. Mức chênh ở size 44 được xác định từ hai ảnh.
+Dũng xác nhận ngày 29/11 rằng Winbro đã báo thiếu 1 đôi F50 xanh lá size 44
+trước khi gửi và Dũng chỉ thanh toán 61 đôi. Sau điều chỉnh này, cả bốn mẫu/màu
+và từng size trong ảnh kiểm đều khớp đơn chốt.
+
+Phiếu chi Admin ngày 26/11 (`dcc34abc-4682-4e51-bccf-6c6de801157a`) ghi
+10.550.000đ tiền hàng, khớp 41 đôi F50 × 150.000đ và 20 đôi của hai mẫu trắng
+× 220.000đ đã nhận.
