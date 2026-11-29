@@ -8,6 +8,13 @@ Khi cập nhật sổ hoặc làm báo cáo, dùng
 [quy trình ý định mua và đo quảng cáo](../../.agents/skills/shop-operations/references/purchase-intent.md).
 Các mốc bên dưới giữ quyết định và lần kiểm chứng đã ghi.
 
+## Lịch chạy — Dũng chốt 29/11/2026
+
+Để quảng cáo chạy liên tục, không đặt ngày kết thúc ở campaign hoặc ad set.
+Dũng tự tắt ads nếu kết quả không hiệu quả. Mốc ba ngày hoặc các mốc đánh giá
+khác là thời điểm đọc kết quả, không phải lịch dừng. Khi tạo, sao chép hoặc
+sửa ad set, đọc lại Meta để xác nhận lịch chạy không có ngày kết thúc.
+
 ## Kết nối API — kiểm chứng 27/11/2026
 
 - Theo yêu cầu Dũng, đã đổi token ads ngắn hạn mới sang token người dùng dài hạn

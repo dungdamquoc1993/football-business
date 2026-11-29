@@ -1,12 +1,31 @@
-# Mẫu hội thoại hiện hành — chốt 08/11/2026
+# Mẫu hội thoại quảng cáo Messenger
+
+## Bốn câu hỏi cho Tiempo — chốt 29/11/2026
+
+Dũng đổi câu mở về size sang hỏi quyền đổi khi mang không vừa. Giữ lời chào
+và ba câu còn lại từ mẫu 08/11.
+
+> Chào bạn! Đang ngắm một đôi hay chưa biết chọn mẫu nào thì cứ nhắn shop nhé. Kể một chút về bạn, shop cùng chọn cho dễ ⚽
+
+1. Có được đổi nếu đi không vừa không?
+2. Mình có được kiểm tra hàng khi nhận không?
+3. Giày có được bảo hành không nhỉ?
+4. Ship về chỗ mình có được freeship không?
+
+Bốn câu gợi ý để khách gửi tin, không gắn câu trả lời tự động cho từng câu.
+Khi khách hỏi thêm, dùng [chính sách bán hàng](../../../handbook/chinh_sach_ban_hang.md)
+và [hướng dẫn trả lời Messenger](../../meta-agent/instructions.md). Mẫu này
+dùng cho [campaign Tiempo tách bốn màu](../2026-11-21-chuyen-tai-khoan/README.md).
+
+## Lịch sử mẫu bốn câu hỏi — chốt 08/11/2026
 
 Áp dụng cho 11 ads Messenger bản nháp đợt 08/11 trên Page chính, chưa xuất bản/bật. Mẫu đã lưu: YBDS | 4 cau hoi | 08-11-2026. Quyết định này thay hướng giữ câu hỏi AI vừa bàn trước đó.
 
-## Lời chào
+### Lời chào
 
 Chào bạn! Đang ngắm một đôi hay chưa biết chọn mẫu nào thì cứ nhắn shop nhé. Kể một chút về bạn, shop cùng chọn cho dễ ⚽
 
-## Câu hỏi theo thứ tự
+### Câu hỏi theo thứ tự
 
 1. Tư vấn chọn size giúp mình với nhé?
 2. Mình có được kiểm tra hàng khi nhận không?

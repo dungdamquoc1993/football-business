@@ -1,5 +1,78 @@
 # Chuyển sang tài khoản phụ — 21–25/11/2026
 
+## Dũng chốt thử Tiempo tách bốn màu — 29/11/2026
+
+- Dũng giao triển khai campaign mới hoàn toàn trên tài khoản chính
+  `814094494973387`. Bốn ad set đỏ–đen, xanh nhạt–chanh, xanh dương–bạc
+  và trắng–vàng, mỗi nhóm 120k/ngày và hai bài riêng của màu đó, một bộ
+  ảnh cũ và một bộ ảnh mới. Tổng cấu hình 480k/ngày. Mốc ba ngày tương
+  đương 360k/màu và 1,44 triệu toàn campaign trước thuế/phí.
+- Dùng lại tám bài Page, theo dõi intent theo màu, không có bài gom.
+  Câu mở thứ nhất đổi thành “Có được đổi nếu đi không vừa không?” để khách
+  yên tâm chọn mua. Giữ lời chào và ba câu hỏi còn lại, không gắn trả
+  lời tự động cho bốn câu. [Mẫu hội thoại](../templates/MAU-HOI-THOAI.md).
+- Campaign `120254996793030057` dùng ngân sách ad set, tắt chia sẻ.
+  Giữ Messenger, mục tiêu hội thoại, targeting và placements của nguồn.
+  Cửa sổ quy kết của cả bốn nhóm là một ngày sau nhấp theo nhóm Tiempo mới
+  đang chạy trước khi chuyển. Nhóm Tiempo cũ từng dùng bảy ngày sau nhấp
+  và một ngày sau xem. Sổ Admin đo intent theo ngày đầu có intent.
+- Đã dựng và đọc lại đủ bốn ad set, tám ad và mẫu hội thoại. ID bài gốc
+  và ID bài hiển thị khớp nguồn cho cả tám ad. Meta không trả lại cờ
+  `media_order` trên ba bài ảnh cũ sau khi sao chép và cờ
+  `standard_enhancements` cũ không còn dùng để tạo creative. Chưa kiểm
+  tra trực quan thứ tự từng ảnh theo placement. Tám ánh xạ ad đã lưu
+  và đọc lại khớp qua Admin MCP.
+- Bật campaign mới và tạm dừng hai campaign Tiempo/Messi–Vapor trước đó
+  lúc 10:52:30 ngày 29/11, giờ Việt Nam. Kiểm tra lại lúc 10:52:54,
+  campaign mới, cả bốn ad set và tám ad đều `ACTIVE`. Hai campaign
+  cũ đã `PAUSED`. Cả bốn nhóm mới có lịch kết thúc khoảng 72 giờ sau chuyển,
+  lúc 10:50:51 ngày 02/12, giờ Việt Nam. Ngân sách theo ngày là mức cài đặt.
+- Ánh xạ ad set, ad, creative, bài Page và mốc kiểm tra phân phối tại
+  [snapshot triển khai](tiempo-bon-mau-2026-11-29.json).
+- Dũng yêu cầu bỏ lịch kết thúc và tự tắt ads khi kết quả không hiệu quả.
+  Đã gỡ end date cả bốn ad set, thay lịch kết thúc 02/12 đã ghi lúc dựng.
+  Kiểm chứng Meta lúc 11:00:41 ngày 29/11, giờ Việt Nam: campaign và tám ad
+  vẫn ACTIVE, bốn nhóm không có end date và vẫn 120k/ngày mỗi nhóm. Cả bốn
+  nhóm có Facebook Feed và Facebook Reels trong vị trí hiệu lực. Meta trả
+  bản xem trước cho đủ tám quảng cáo ở cả hai vị trí. Lần kiểm lúc 11:00
+  chưa có lượt hiển thị theo vị trí trong Insights.
+
+## Rà lại theo màu và phương án 480k — 29/11/2026
+
+- Dũng nhận xét trước lần chuyển, Tiempo xanh nhạt–chanh bán tốt dù đỏ–đen
+  thường dẫn về tương tác. Đang cân nhắc tập trung 480k/ngày vào Tiempo,
+  bỏ bài gom bốn màu, tách ngân sách theo màu và chọn phần giữ lại của cấu hình
+  cũ. Đây là phương án đang bàn.
+- Admin, theo ngày đầu có intent và màu cuối ghi trong sổ: 16–20/11 có 14 đôi
+  xanh nhạt–chanh, 5 đỏ–đen, 4 xanh dương–bạc, 4 trắng–vàng và 11 chưa rõ màu.
+  Có thêm ba lượt chưa rõ số đôi. Trong 14 đôi xanh có hai lượt đổi từ màu
+  khác, gồm một lượt do hết hàng. Nguồn ad chi tiết của kỳ này còn thiếu,
+  nên số theo màu thể hiện nhu cầu, chưa dùng để tính chi phí/intent từng bài.
+  Trong ad set Tiempo cũ, tiền kỳ này chia khoảng 38% cho bài xanh nhạt và 33%
+  cho bài đỏ. Ngày 27–28/11, hai tỷ lệ trong nhóm cũ là 21% và 62%. Sổ theo
+  màu cuối ghi 8 đôi đỏ và mỗi màu còn lại 1 đôi. Ad xanh cũ có 2 đôi intent
+  liên quan trên 93.424đ, ad xanh mới có 0 trên 81.314đ.
+- Admin tại thời điểm rà có 39 đôi xanh nhạt–chanh và 23 đôi xanh dương–bạc
+  tồn vật lý. Tồn xanh nhạt size 40–42 lần lượt 7/9/7, xanh dương 5/6/4.
+  Meta đọc lại xác nhận tài khoản cũ đang chạy ba nhóm tối ưu hội thoại
+  240k/240k/120k. Tài khoản phụ không có ad set active. Chênh VAT 10% là
+  giả định từng được nêu cho tài khoản phụ, chưa đối chiếu hóa đơn.
+- Đề xuất giữ tài khoản cũ, tạm dừng Messi/Vapor và nhóm Tiempo năm bài mới.
+  Giữ nguyên ad set Tiempo cũ 240k làm mốc kiếm đơn, dùng 240k còn lại cho
+  hai nhóm thử bài mới tách ngân sách 120k/màu, ưu tiên xanh nhạt và xanh dương.
+  Không chia sẻ ngân sách giữa hai nhóm thử. Mốc xem ba ngày và ngưỡng thử
+  180k không có intent là giới hạn chi do agent đề xuất. Chưa có quyết định
+  của Dũng hoặc thay đổi cấu hình trên Meta.
+
+## Đo lại trước và sau khi chuyển về tài khoản chính — 29/11/2026
+
+- Dũng báo kết quả còn yếu ba ngày sau lần điều chỉnh thứ Năm và giao lấy chi tiêu cùng intent theo tài khoản và ad. Mốc kiểm chứng là 11:24 ngày 26/11. Ngày 26 có chi tiêu của cả hai bên. Dùng 27–28/11 để so hai ngày trọn vẹn sau chuyển.
+- Meta Insights v24.0 lúc 10:14 ngày 29/11, giờ Việt Nam. Chi tiêu cấp tài khoản khớp tổng ad/ngày cho cả hai tài khoản trong kỳ 21–29/11. Cập nhật 25 dòng chi phí trong Admin. Đọc lại đủ 40 dòng ad/ngày của 27–28/11, khớp Meta. Ngày 29 lúc đọc tài khoản chính chi 141.026đ và chưa có intent mới trong sổ tới mốc rà nguồn đồng bộ 10:02. Ngày 29 còn diễn ra và chưa nhập chi phí ngày này vào Admin.
+- Kỳ 21–22/11 tài khoản chính chi 864.697đ trên 19 đôi liên quan, tài khoản phụ chi 198.866đ trên 3 đôi. Kỳ 23–25/11 chính chi 617.300đ trên 11 đôi và có thêm 1 lượt chưa rõ số đôi. Phụ chi 963.753đ trên 3 đôi, gồm 286.496đ chi cho nhóm tương tác. Cả shop ghi nhận 14 đôi từ 15 lượt trong kỳ 23–25/11.
+- Hai ngày 27–28/11 chính chi 1.197.742đ trên 11 đôi liên quan, tương đương 108.886đ/đôi. Shop còn 1 đôi chưa rõ nguồn. Ba ngày lịch 26–28/11 chính chi 1.609.697đ trên 16 đôi, phụ chi 127.555đ trên 1 đôi. Một số intent có liên kết với cả hai tài khoản nên tổng shop lấy trực tiếp từ sổ.
+- Hai ngày 27–28/11, Tiempo cũ chi 443.917đ trên 8 đôi, Tiempo 5 bài mới chi 525.044đ trên 3 đôi, Messi/Vapor sao sang chính chi 228.781đ và chưa có intent liên quan. Bài Tiempo đỏ–đen nhóm cũ `120254658415980057` chi 275.047đ trên 6 đôi. Bài đỏ–đen nhóm mới `120254956451290057` chi 343.467đ trên 3 đôi. Meta ghi nhận 108 cuộc trò chuyện bắt đầu của tài khoản chính trong hai ngày này.
+- Chi tiêu chưa gồm thuế/phí thẻ. Số đôi phản ánh intent đã ghi, liên kết ads chủ yếu ở cấp hội thoại. Đề xuất giảm Messi/Vapor trước và dùng Tiempo cũ làm mốc so. Chưa có quyết định điều chỉnh ngân sách trong lượt này.
+
 ## Rà sổ intent và chi phí production — 27/11/2026
 
 - Dũng chọn kỳ từ khi thử tài khoản mới:21–26/11 giờVN, cả hai tài khoản. Đã rà289hội thoại/3.484tin đồng bộ;204hội thoại cờ lịch sử chưa đủ. Không khẳng định toàn bộ lịch sử Meta đầy đủ. Checkpoint intent riêng đã lưu từng hội thoại, không nâng cursor SaleNote/Facebook hoặc change-feed toàn cục.

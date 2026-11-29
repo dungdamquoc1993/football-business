@@ -1,0 +1,231 @@
+{
+  "account_id": "814094494973387",
+  "page_id": "693218564214489",
+  "campaign": {
+    "id": "120254996793030057",
+    "name": "YBDS | 2026-11-29 | Messenger Tiempo | 4 mau x 120k",
+    "status": "ACTIVE",
+    "is_adset_budget_sharing_enabled": false
+  },
+  "switched_at": "2026-11-29T10:52:30+07:00",
+  "verified_at": "2026-11-29T10:52:54+07:00",
+  "ends_at": "2026-12-02T10:50:51+07:00",
+  "previous_campaigns": [
+    {
+      "id": "120254658365110057",
+      "status": "PAUSED"
+    },
+    {
+      "id": "120254956440890057",
+      "status": "PAUSED"
+    }
+  ],
+  "adsets": [
+    {
+      "id": "120254996798190057",
+      "name": "MSG | Tiempo | TrangVang | 120k",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "120000",
+      "end_time": "2026-12-02T10:50:51+0700"
+    },
+    {
+      "id": "120254996796320057",
+      "name": "MSG | Tiempo | XanhBac | 120k",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "120000",
+      "end_time": "2026-12-02T10:50:51+0700"
+    },
+    {
+      "id": "120254996795090057",
+      "name": "MSG | Tiempo | XanhChanh | 120k",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "120000",
+      "end_time": "2026-12-02T10:50:51+0700"
+    },
+    {
+      "id": "120254996793200057",
+      "name": "MSG | Tiempo | DoDen | 120k",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "120000",
+      "end_time": "2026-12-02T10:50:51+0700"
+    }
+  ],
+  "ads": [
+    {
+      "color": "Đỏ–đen",
+      "version": "AnhCu",
+      "adset_id": "120254996793200057",
+      "source_ad_id": "120254658415980057",
+      "post_id": "693218564214489_1444208244591783",
+      "creative_id": "1162562329796113",
+      "ad_id": "120254996793830057"
+    },
+    {
+      "color": "Đỏ–đen",
+      "version": "AnhMoi",
+      "adset_id": "120254996793200057",
+      "source_ad_id": "120254956451290057",
+      "post_id": "693218564214489_1458064083206199",
+      "creative_id": "2194588901405246",
+      "ad_id": "120254996794990057"
+    },
+    {
+      "color": "Xanh nhạt–chanh",
+      "version": "AnhCu",
+      "adset_id": "120254996795090057",
+      "source_ad_id": "120254658415990057",
+      "post_id": "693218564214489_1444207211258553",
+      "creative_id": "1147322434755909",
+      "ad_id": "120254996795880057"
+    },
+    {
+      "color": "Xanh nhạt–chanh",
+      "version": "AnhMoi",
+      "adset_id": "120254996795090057",
+      "source_ad_id": "120254956448790057",
+      "post_id": "693218564214489_1458064863206121",
+      "creative_id": "1456354426480204",
+      "ad_id": "120254996796250057"
+    },
+    {
+      "color": "Xanh dương–bạc",
+      "version": "AnhCu",
+      "adset_id": "120254996796320057",
+      "source_ad_id": "120254658415970057",
+      "post_id": "693218564214489_1444209021258372",
+      "creative_id": "1837783250591884",
+      "ad_id": "120254996797290057"
+    },
+    {
+      "color": "Xanh dương–bạc",
+      "version": "AnhMoi",
+      "adset_id": "120254996796320057",
+      "source_ad_id": "120254956450030057",
+      "post_id": "693218564214489_1458063203206287",
+      "creative_id": "2168956283704021",
+      "ad_id": "120254996798130057"
+    },
+    {
+      "color": "Trắng–vàng",
+      "version": "AnhCu",
+      "adset_id": "120254996798190057",
+      "source_ad_id": "120254658365130057",
+      "post_id": "693218564214489_1444209871258287",
+      "creative_id": "2413789949435482",
+      "ad_id": "120254996798800057"
+    },
+    {
+      "color": "Trắng–vàng",
+      "version": "AnhMoi",
+      "adset_id": "120254996798190057",
+      "source_ad_id": "120254956452280057",
+      "post_id": "693218564214489_1458062029873071",
+      "creative_id": "3278404602351610",
+      "ad_id": "120254996799300057"
+    }
+  ],
+  "first_question": "Có được đổi nếu đi không vừa không?",
+  "read_back_all_welcome_messages": true,
+  "attribution_spec": [
+    {
+      "event_type": "CLICK_THROUGH",
+      "window_days": 1
+    }
+  ],
+  "admin_catalog_verified_count": 8,
+  "delivery_check": {
+    "checked_at": "2026-11-29T10:53:51+07:00",
+    "rows": []
+  },
+  "updates": [
+    {
+      "verified_at": "2026-11-29T11:00:41+07:00",
+      "campaign_stop_time": null,
+      "adsets": [
+        {
+          "id": "120254996798190057",
+          "daily_budget": 120000,
+          "end_time": null,
+          "effective_facebook_positions": [
+            "feed",
+            "instream_video",
+            "marketplace",
+            "story",
+            "search",
+            "facebook_reels",
+            "facebook_reels_overlay",
+            "profile_feed",
+            "notification"
+          ]
+        },
+        {
+          "id": "120254996796320057",
+          "daily_budget": 120000,
+          "end_time": null,
+          "effective_facebook_positions": [
+            "feed",
+            "instream_video",
+            "marketplace",
+            "story",
+            "search",
+            "facebook_reels",
+            "facebook_reels_overlay",
+            "profile_feed",
+            "notification"
+          ]
+        },
+        {
+          "id": "120254996795090057",
+          "daily_budget": 120000,
+          "end_time": null,
+          "effective_facebook_positions": [
+            "feed",
+            "instream_video",
+            "marketplace",
+            "story",
+            "search",
+            "facebook_reels",
+            "facebook_reels_overlay",
+            "profile_feed",
+            "notification"
+          ]
+        },
+        {
+          "id": "120254996793200057",
+          "daily_budget": 120000,
+          "end_time": null,
+          "effective_facebook_positions": [
+            "feed",
+            "instream_video",
+            "marketplace",
+            "story",
+            "search",
+            "facebook_reels",
+            "facebook_reels_overlay",
+            "profile_feed",
+            "notification"
+          ]
+        }
+      ],
+      "preview_checked_at": "2026-11-29T11:00:06+07:00",
+      "ads_with_previews_for_facebook_feed_and_reels": [
+        "120254996793830057",
+        "120254996794990057",
+        "120254996795880057",
+        "120254996796250057",
+        "120254996797290057",
+        "120254996798130057",
+        "120254996798800057",
+        "120254996799300057"
+      ],
+      "delivery_check": {
+        "checked_at": "2026-11-29T11:00:16+07:00",
+        "rows": []
+      }
+    }
+  ]
+}
