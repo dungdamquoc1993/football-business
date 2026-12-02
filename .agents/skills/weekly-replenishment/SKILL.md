@@ -54,10 +54,22 @@ Khi Dũng yêu cầu lập đơn, đọc tồn Admin mới và tính từng SKU 
 
 Lọc dòng mẫu–màu theo ngưỡng hiện hành trong planning cấu hình. Khi Dũng yêu cầu bù đủ cơ cấu đang duy trì, giữ cả dòng tổng thiếu1đôi; chỉ bỏ dòng tổng đặt0. Không bỏ từng ô size1 trong dòng còn lại. Tồn mục tiêu và thiếu có dấu vẫn giữ ở bảng đối chiếu; tổng đơn phải bằng các dòng thực giữ.
 
+## Cho Dũng duyệt bằng ảnh trước khi xuất bản gửi xưởng
+
+Sau khi tính đơn, đưa bảng Excel trực quan cho Dũng duyệt và chỉnh theo từng
+màu–size. Mỗi mẫu–màu là một khối, có ảnh catalog đúng màu bên trái và ba dòng
+`Tồn mục tiêu`, `Tồn hiện tại`, `Đặt xưởng` dùng chung các cột size và cột tổng.
+Xem [mẫu bố cục](references/bang-duyet-don.md) để dựng bảng từ dữ liệu hiện hành.
+Nếu Dũng đã chốt số lượng, áp dụng trực tiếp và kiểm lại trên bảng.
+
+Sau khi chốt, xuất bản riêng để gửi xưởng gồm ảnh, số lượng đặt từng size
+và tổng. Lưu số Dũng chốt cùng các ngoại lệ của đợt. Khi Dũng báo đã gửi,
+ghi nhận theo lời Dũng trong lượt nhập.
+
 ## Kết quả và lưu lượt
 
 Lưu từng đợt đã rà bằng `record_review`, không chờ tới khi xuất Excel mới ghi. Lưu scope/cutoff/freshness, phạm vi bao quát chưa đủ, nguồn và phiên bản tồn/cam kết, tỷ trọng, mục tiêu, input đặt và quyết định bằng `save_run`. Ledger là cumulative, không cộng tổng qua các run. Đọc một phần ghi rõ partial và chỉ tiến mốc tiến độ qua phần thực sự xử lý; mốc review mới không tự nâng con trỏ tiến độ cũ. Trước khi hoàn tất kế hoạch, kiểm tra trùng ID, evidence, tổng trọng số, công thức và tổng các dòng. Không chạy builder cũ hoặc sửa run cũ để thay lịch sử.
 
-Khi xuất Excel dùng skill Spreadsheets và thư mục giao file của môi trường đang làm, không đòi outputs hoặc repo trên máy. File giao không có thông tin khách. Bảng xưởng: **ảnh →38,39,40,41,42,43,44→tổng**, chỉ dòng giữ lại, ảnh đúng màu nhúng trong file. Dùng URL/ID ảnh catalog đã duyệt; không dùng image_path của máy cũ, không suy ảnh đúng chỉ từ tên màu. Thiếu ảnh đúng báo phần thiếu. Bảng đối chiếu có SKU, mục tiêu, tồn, thiếu thô/công thức để kiểm tra. Giữ công thức, kiểm tra phépMAX khi dư kho, đối soát tổng, kết xuất ảnh để rà bố cục rồi giao. Không tính giá nếu chưa được yêu cầu; nếu cần giá mà chưa có chính sách được cung cấp thì lấy nguồn chính sách trước, không suy từ giá bản chụp dữ liệu.
+Khi xuất Excel dùng skill Spreadsheets và thư mục giao file của môi trường đang làm. Giữ SKU, đầu vào và công thức đối chiếu, kiểm tra phép MAX ở các ô dư kho trước khi áp dụng ngoại lệ Dũng chốt. File giao không chứa thông tin khách. Không tính giá nếu chưa được yêu cầu; khi cần giá, lấy nguồn chính sách trước, không suy từ giá bản chụp dữ liệu.
 
 Báo ngắn phạm vi đã đọc, tổng đơn và thay đổi đáng kể/unknown. Cập nhật quyết định vào hồ sơ kinh doanh; dữ liệu riêng chỉ giữ reference ngoài Git. Không coi việc gọi skill là quyền gửi đơn hoặc đặt lịch tự động.
