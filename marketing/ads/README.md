@@ -118,6 +118,9 @@ Giao diện sau đăng nhập chưa được kiểm chứng lại ở production
 
 ## Mở đúng hồ sơ
 
+- [Thử sáu Reel Tiempo, 02/12](2026-12-02-tiempo-video/README.md): campaign
+  Messenger riêng với bốn nhóm màu, 60k/ngày mỗi nhóm.
+
 - [Chuyển sang tài khoản phụ, 21–25/11](2026-11-21-chuyen-tai-khoan/README.md):
   kế hoạch chuyển, Messenger Messi/Vapor, tương tác và Tiempo mới; giữ các quyết
   định và việc còn chờ theo từng thời điểm.

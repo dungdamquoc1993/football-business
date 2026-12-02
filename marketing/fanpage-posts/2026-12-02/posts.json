@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "batch_date": "2026-12-02",
+  "verified_at": "2026-12-02T17:48:27+07:00",
+  "source": "Meta Graph API published_posts và video; đọc chéo bằng Facebook MCP",
+  "posts": [
+    {
+      "id": "T01",
+      "title": "Trắng vàng trên sân",
+      "caption_file": "captions/T01.md",
+      "media": {
+        "source_filename": "tiempo-trang-gold-seedance2.5.mp4",
+        "duration_seconds": 19.041,
+        "uploaded_sha256": "e4fc38cf43df9c875f555120fec010ad089e556be1630faace2064e2a4d7409d"
+      },
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1469995415346399",
+        "video_id": "1159669630044851",
+        "permalink_url": "https://www.facebook.com/reel/1159669630044851/",
+        "created_time": "2026-12-02T10:47:32+0000",
+        "method": "page_reels_api",
+        "ai_disclosed_in_request": true
+      }
+    },
+    {
+      "id": "T02",
+      "title": "Trắng vàng cận cảnh",
+      "caption_file": "captions/T02.md",
+      "media": {
+        "source_filename": "tiempo-trang-gold-unbox.mp4",
+        "duration_seconds": 9.064,
+        "uploaded_sha256": "c590711194c8492dfb975a5dd109a57d891a60288a8b0dfd5433cb5d15871d32",
+        "trimmed_start_seconds": 3
+      },
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1469995558679718",
+        "video_id": "1496794495705313",
+        "permalink_url": "https://www.facebook.com/reel/1496794495705313/",
+        "created_time": "2026-12-02T10:47:37+0000",
+        "method": "page_reels_api",
+        "ai_disclosed_in_request": true
+      }
+    },
+    {
+      "id": "T03",
+      "title": "Xanh nhạt móc chanh trên sân",
+      "caption_file": "captions/T03.md",
+      "media": {
+        "source_filename": "tiempo-xanh-nhat-seedance2.5.mp4",
+        "duration_seconds": 20.04
+      },
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1469983565347584",
+        "video_id": "999892609382910",
+        "permalink_url": "https://www.facebook.com/reel/999892609382910/",
+        "created_time": "2026-12-02T10:32:02+0000",
+        "method": "manual"
+      }
+    },
+    {
+      "id": "T04",
+      "title": "Xanh nhạt móc chanh cận cảnh",
+      "caption_file": "captions/T04.md",
+      "media": {
+        "source_filename": "timepo-xanh-nhat-magi.mp4",
+        "duration_seconds": 30.16,
+        "uploaded_sha256": "6fd22d8dfe058b168ec4c9fc9f43ee05a2600b0e95b64ba935febbb8f381cab4"
+      },
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1469995682013039",
+        "video_id": "1160910189661715",
+        "permalink_url": "https://www.facebook.com/reel/1160910189661715/",
+        "created_time": "2026-12-02T10:47:58+0000",
+        "method": "page_reels_api",
+        "ai_disclosed_in_request": true
+      }
+    },
+    {
+      "id": "T05",
+      "title": "Đỏ, móc đen",
+      "caption_file": "captions/T05.md",
+      "media": {
+        "source_filename": "tiempo-do-seedance2.5.mov",
+        "duration_seconds": 16.67
+      },
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1469981878681086",
+        "video_id": "4646512062284830",
+        "permalink_url": "https://www.facebook.com/reel/4646512062284830/",
+        "created_time": "2026-12-02T10:29:45+0000",
+        "method": "manual"
+      }
+    },
+    {
+      "id": "T06",
+      "title": "Xanh dương móc bạc",
+      "caption_file": "captions/T06.md",
+      "media": {
+        "source_filename": "tiempo-xanh-bac-seedance-2.5.mp4",
+        "duration_seconds": 20.041,
+        "uploaded_sha256": "19c3963b448f9eab57deb6c0e010343131245a6b11c525c3bd655b6edf93ef77"
+      },
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1469995805346360",
+        "video_id": "1752547496493747",
+        "permalink_url": "https://www.facebook.com/reel/1752547496493747/",
+        "created_time": "2026-12-02T10:48:05+0000",
+        "method": "page_reels_api",
+        "ai_disclosed_in_request": true
+      }
+    }
+  ]
+}

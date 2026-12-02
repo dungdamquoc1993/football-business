@@ -1,0 +1,150 @@
+{
+  "verified_at": "2026-12-02T17:55:52+07:00",
+  "source": "Meta Marketing API v24.0",
+  "account_id": "814094494973387",
+  "page_id": "693218564214489",
+  "campaign": {
+    "id": "120255047103160057",
+    "name": "YBDS | 2026-12-02 | Messenger Tiempo Video | 4 mau x 60k",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "objective": "OUTCOME_ENGAGEMENT",
+    "is_adset_budget_sharing_enabled": false
+  },
+  "adsets": [
+    {
+      "color": "TrangVang",
+      "id": "120255047103240057",
+      "name": "MSG | Tiempo Video | TrangVang | 60k",
+      "daily_budget_vnd": 60000,
+      "end_time": null,
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE"
+    },
+    {
+      "color": "XanhChanh",
+      "id": "120255047106940057",
+      "name": "MSG | Tiempo Video | XanhChanh | 60k",
+      "daily_budget_vnd": 60000,
+      "end_time": null,
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE"
+    },
+    {
+      "color": "DoDen",
+      "id": "120255047109070057",
+      "name": "MSG | Tiempo Video | DoDen | 60k",
+      "daily_budget_vnd": 60000,
+      "end_time": null,
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE"
+    },
+    {
+      "color": "XanhBac",
+      "id": "120255047109830057",
+      "name": "MSG | Tiempo Video | XanhBac | 60k",
+      "daily_budget_vnd": 60000,
+      "end_time": null,
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE"
+    }
+  ],
+  "ads": [
+    {
+      "reel_key": "T01",
+      "id": "120255047104080057",
+      "name": "MSG | Tiempo Video | TrangVang | T01 | Trắng vàng trên sân",
+      "adset_id": "120255047103240057",
+      "creative_id": "29244940165161731",
+      "post_id": "693218564214489_1469995415346399",
+      "status": "ACTIVE",
+      "effective_status": "PENDING_REVIEW",
+      "call_to_action_type": "MESSAGE_PAGE",
+      "message_destination": "MESSENGER",
+      "previews_verified_before_activation": [
+        "MOBILE_FEED_STANDARD",
+        "FACEBOOK_REELS_MOBILE"
+      ]
+    },
+    {
+      "reel_key": "T02",
+      "id": "120255047106900057",
+      "name": "MSG | Tiempo Video | TrangVang | T02 | Trắng vàng cận cảnh",
+      "adset_id": "120255047103240057",
+      "creative_id": "1693807422277431",
+      "post_id": "693218564214489_1469995558679718",
+      "status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
+      "call_to_action_type": "MESSAGE_PAGE",
+      "message_destination": "MESSENGER",
+      "previews_verified_before_activation": [
+        "MOBILE_FEED_STANDARD",
+        "FACEBOOK_REELS_MOBILE"
+      ]
+    },
+    {
+      "reel_key": "T03",
+      "id": "120255047107810057",
+      "name": "MSG | Tiempo Video | XanhChanh | T03 | Xanh nhạt móc chanh trên sân",
+      "adset_id": "120255047106940057",
+      "creative_id": "1696216462531161",
+      "post_id": "693218564214489_1469983565347584",
+      "status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
+      "call_to_action_type": "MESSAGE_PAGE",
+      "message_destination": "MESSENGER",
+      "previews_verified_before_activation": [
+        "MOBILE_FEED_STANDARD",
+        "FACEBOOK_REELS_MOBILE"
+      ]
+    },
+    {
+      "reel_key": "T04",
+      "id": "120255047108990057",
+      "name": "MSG | Tiempo Video | XanhChanh | T04 | Xanh nhạt móc chanh cận cảnh",
+      "adset_id": "120255047106940057",
+      "creative_id": "1910295880331071",
+      "post_id": "693218564214489_1469995682013039",
+      "status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
+      "call_to_action_type": "MESSAGE_PAGE",
+      "message_destination": "MESSENGER",
+      "previews_verified_before_activation": [
+        "MOBILE_FEED_STANDARD",
+        "FACEBOOK_REELS_MOBILE"
+      ]
+    },
+    {
+      "reel_key": "T05",
+      "id": "120255047109770057",
+      "name": "MSG | Tiempo Video | DoDen | T05 | Đỏ, móc đen",
+      "adset_id": "120255047109070057",
+      "creative_id": "1934131151296351",
+      "post_id": "693218564214489_1469981878681086",
+      "status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
+      "call_to_action_type": "MESSAGE_PAGE",
+      "message_destination": "MESSENGER",
+      "previews_verified_before_activation": [
+        "MOBILE_FEED_STANDARD",
+        "FACEBOOK_REELS_MOBILE"
+      ]
+    },
+    {
+      "reel_key": "T06",
+      "id": "120255047110410057",
+      "name": "MSG | Tiempo Video | XanhBac | T06 | Xanh dương móc bạc",
+      "adset_id": "120255047109830057",
+      "creative_id": "3358486541005103",
+      "post_id": "693218564214489_1469995805346360",
+      "status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
+      "call_to_action_type": "MESSAGE_PAGE",
+      "message_destination": "MESSENGER",
+      "previews_verified_before_activation": [
+        "MOBILE_FEED_STANDARD",
+        "FACEBOOK_REELS_MOBILE"
+      ]
+    }
+  ]
+}

@@ -21,7 +21,7 @@ Khách chưa biết size thì hướng dẫn đo cuối ngày với tất đá b
 Bảng tham khảo NMS (Neymar Sport), chiều dài chân tính bằng cm → size EU:
 22,7 → 36 | 23,3 → 37 | 23,9 → 38 | 24,5 → 39 | 25,1 → 40 | 25,7 → 41 | 26,3 → 42 | 26,9 → 43 | 27,4 → 44 | 28,3 → 45.
 
-Tra số đo thực, không cộng khoảng dư. Giữa hai mốc thì lấy mốc trên, ví dụ 25,4 cm tương ứng size 41. Chỉ gợi ý đặt nếu size phù hợp nằm trong danh sách nhận đặt của đúng màu. Nếu màu đang xem không nhận size đó, báo ngắn và có thể gửi ảnh mẫu hoặc màu khác nhận đúng size khách cần. Ngoài khoảng đo hoặc chưa xác định được size phù hợp thì nhờ Admin tư vấn. Chỉ gửi bảng khi khách hỏi. Trong lượt chọn size, chỉ trả lời phần áp dụng cho khách.
+Tra số đo thực, không cộng khoảng dư. Giữa hai mốc thì lấy mốc trên, ví dụ 25,4 cm tương ứng size 41. Chỉ gợi ý đặt nếu size phù hợp nằm trong danh sách nhận đặt của đúng màu. Nếu màu đang xem không nhận size đó, báo ngắn và có thể gửi ảnh mẫu hoặc màu khác nhận đúng size khách cần. Không hẹn nhập lại size ngoài danh sách. Ngoài khoảng đo hoặc chưa xác định được size phù hợp thì nhờ Admin tư vấn. Chỉ gửi bảng khi khách hỏi. Trong lượt chọn size, chỉ trả lời phần áp dụng cho khách.
 
 ## 3. Gửi ảnh mẫu, phối màu và báo giá
 

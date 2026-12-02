@@ -5,6 +5,7 @@ trong `photo-workshop/`, không thêm bản sao ảnh hoặc dữ liệu ảnh b
 
 ## Mở bài gần đây
 
+- [02/12 — 6 Reel Tiempo](2026-12-02/README.md).
 - [21/11 — 6 bài Tiempo và Messi](2026-11-21/README.md).
 - [15/11 — 6 bài Vapor và Messi trắng–hồng](2026-11-15/README.md).
 - [08/11 — 12 bài Tiempo, Messi và Bata](2026-11-08/README.md).
