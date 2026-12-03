@@ -59,8 +59,8 @@ Người làm tự đề xuất cách thể hiện và có thể dùng CTA nếu
    Dũng chấp nhận trả phí cho video đầu nếu bên làm viết kịch bản để Dũng
    duyệt trước khi đặt cọc. Sau khi hai bên thống nhất cách làm mới gửi đầu vào.
 
-Đầu vào dự kiến gồm ảnh tất cả màu Tiempo, các video AI Tiempo Dũng đã làm và
-[mô tả sản phẩm dùng khi tư vấn](../../meta-agent/product-descriptions.md#xstars-tiempo-legend-8-pro-tf)
-qua Google Drive. Dũng dự định nhắn riêng
-[chính sách bán hàng](../../../handbook/chinh_sach_ban_hang.md) qua Zalo. Đơn vị
-nhận việc chịu trách nhiệm đề xuất kịch bản và sản xuất video theo kịch bản duyệt.
+Dũng chọn đưa cả bốn đầu vào lên Google Drive: ảnh tất cả màu Tiempo, các video
+AI Tiempo Dũng đã làm, [mô tả sản phẩm dùng khi tư vấn](../../meta-agent/product-descriptions.md#xstars-tiempo-legend-8-pro-tf)
+và [chính sách bán hàng](../../../handbook/chinh_sach_ban_hang.md). Dũng tự tải
+lên rồi gửi link Drive và yêu cầu video qua Zalo. Đơn vị nhận việc chịu trách
+nhiệm đề xuất kịch bản và sản xuất video theo kịch bản duyệt.
