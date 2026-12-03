@@ -45,3 +45,22 @@ tin nhắn về Messenger, nếu thiếu thì giữ nháp để Dũng xử lý.
   [Snapshot và ID của từng đối tượng](deployment.json).
 
 Campaign ảnh 29/11 nằm ngoài phạm vi thay đổi.
+
+## Tìm đơn vị làm video bán hàng — 03/12
+
+Dũng báo các video AI chạy từ hôm trước đã có tin nhắn. Chưa đối soát chất
+lượng tin nhắn hoặc số đơn. Dũng chọn dành thêm thời gian thử thuê ngoài làm
+video Tiempo. Mục tiêu là tạo ý muốn mua và kéo khách hỏi mua hoặc đặt hàng.
+Người làm tự đề xuất cách thể hiện và có thể dùng CTA nếu phù hợp với ý tưởng.
+
+1. Sàng lọc nhẹ qua kinh nghiệm làm video quảng cáo bán hàng và demo. Ưu tiên
+   người có nền quay dựng hoặc hậu kỳ bên cạnh khả năng làm video AI.
+2. Trao đổi điều kiện làm một video thử. Ưu tiên bên có thể làm miễn phí.
+   Dũng chấp nhận trả phí cho video đầu nếu bên làm viết kịch bản để Dũng
+   duyệt trước khi đặt cọc. Sau khi hai bên thống nhất cách làm mới gửi đầu vào.
+
+Đầu vào dự kiến gồm ảnh tất cả màu Tiempo, các video AI Tiempo Dũng đã làm và
+[mô tả sản phẩm dùng khi tư vấn](../../meta-agent/product-descriptions.md#xstars-tiempo-legend-8-pro-tf)
+qua Google Drive. Dũng dự định nhắn riêng
+[chính sách bán hàng](../../../handbook/chinh_sach_ban_hang.md) qua Zalo. Đơn vị
+nhận việc chịu trách nhiệm đề xuất kịch bản và sản xuất video theo kịch bản duyệt.
