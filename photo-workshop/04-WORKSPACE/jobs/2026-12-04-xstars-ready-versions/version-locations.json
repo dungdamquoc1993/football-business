@@ -1,0 +1,277 @@
+[
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/giay-tiempo/do-den",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/red-black-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/giay-tiempo/trang-xanh-hong",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/white-blue-pink-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/giay-tiempo/vang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/yellow-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/giay-tiempo/xanh-ngoc",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/turquoise-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-bata-air-zoom/trang-do",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-bata-air-zoom/trang-bac",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-bata-air-zoom/trang-xanh-ngoc",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/bac",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/cam",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/orange-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/den-vang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/do",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/trang-hong",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/xanh-duong",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-messi/xanh-than-cam",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-tiempo-8/do-den",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-tiempo-8/trang-vang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-tiempo-8/xanh-dam",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-tiempo-8/xanh-nhat-chanh",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-toni-11-pro/do-trang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/red-white-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-toni-11-pro/trang-vang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-gold-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-toni-11-pro/trang-xanh",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-blue-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-toni-11-pro/xanh-chanh",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/blue-lime-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-vapor-tf/do",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-vapor-tf/hong",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-vapor-tf/trang-vang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-vapor-tf/xanh-ngoc",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-victory/den-trang-chanh",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-white-lime-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-victory/den-vang",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-yellow-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-victory/do-den",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/red-black-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-victory/trang-xanh",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/white-blue-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-victory/xam-cam",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/gray-orange-v1",
+    "source_kind": "legacy"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-15-eight-color-release/retained-releases/messi/black-yellow",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-15-eight-color-release/retained-releases/messi/navy-silver-orange",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-15-eight-color-release/retained-releases/messi/red-white",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/retained-releases/2026-11-08-12-colors-v01/tiempo-8/red-black",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/retained-releases/2026-11-08-12-colors-v01/tiempo-8/royal-blue-silver",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/retained-releases/2026-11-08-12-colors-v01/tiempo-8/sky-blue-lime",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/retained-releases/2026-11-08-12-colors-v01/tiempo-8/white-gold",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v2",
+    "source_kind": "retained"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/bata/white-red",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/bata/white-silver",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/bata/white-turquoise",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/messi/black-yellow",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/messi/navy-silver-orange",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/messi/red-white",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/messi/silver",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/messi/sky-blue",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/messi/white-pink",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/tiempo-8/red-black",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/tiempo-8/royal-blue-silver",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/tiempo-8/sky-blue-lime",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/tiempo-8/white-gold",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v3",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/vapor-elite-17/aqua-purple",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/vapor-elite-17/pink-black",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/vapor-elite-17/red-white",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v2",
+    "source_kind": "current"
+  },
+  {
+    "previous_path": "photo-workshop/03-READY/By-product/vapor-elite-17/white-gold",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v2",
+    "source_kind": "current"
+  }
+]

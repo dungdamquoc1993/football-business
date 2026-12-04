@@ -8,9 +8,9 @@ Drop new photos in **01-INBOX** → review in **02-REVIEW** → use approved ima
 - **03-READY/By-campaign:** Frozen campaign selections.
 - **04-WORKSPACE:** Canonical originals, job briefs, prompts, runs, approvals, release and Admin upload records.
 
-Latest release — 2026-11-21: **Tiempo 8, 4 colors / 36 approved images**. [Ready images](03-READY/By-product/tiempo-8) and [release record](04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/release-v01.json).
+Latest release — 2026-11-21: **Tiempo 8, 4 colors / 36 approved images**. [Ready images](03-READY/By-product/xstars-tiempo-8) and [release record](04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/release-v01.json).
 
-2026-11-15: **8 colors / 64 approved images**, including the white pilot. See [eight quick previews](03-READY/Preview/2026-11-15-eight-colors), [Vapor Elite 17](03-READY/By-product/vapor-elite-17), [Messi](03-READY/By-product/messi), and [release records](04-WORKSPACE/jobs/2026-11-15-eight-color-release/release-v01.json).
+2026-11-15: **8 colors / 64 approved images**, including the white pilot. See [eight quick previews](03-READY/Preview/2026-11-15-eight-colors), [Vapor Elite 17](03-READY/By-product/xstars-vapor-elite-17), [Messi](03-READY/By-product/xstars-messi), and [release records](04-WORKSPACE/jobs/2026-11-15-eight-color-release/release-v01.json).
 
 The November 15 original captures for all eight colors live together in [own photos](04-WORKSPACE/sources/own-photos/2026-11-15-eight-colors); source-index.json owns asset IDs, hashes and canonical paths. JPEG working conversions are reproducible from retained originals.
 

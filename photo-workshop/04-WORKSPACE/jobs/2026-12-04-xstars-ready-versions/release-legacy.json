@@ -1,0 +1,645 @@
+{
+  "release_id": "XSTARS-20261204-LEGACY",
+  "assets": [
+    {
+      "asset_id": "SRC-0065",
+      "sha256": "396e558ce16f9445288e48c854fedc7c1e712ed48a713d94160c0a2f8c1e1448",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/red-black-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0066",
+      "sha256": "0b9037d26102381378f5d512839ca5d82c68ac3b76093cbfe7d0d104241b27df",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/red-black-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0067",
+      "sha256": "bc8ef6a1bbcfc7bf5e7e0134478a6447a05ae56d6aed17c9375bd0a972e7bc0c",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/red-black-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0068",
+      "sha256": "4219d0292716e06eb10349e3e3ecda9a90d6a9a7507a7f8e9cbf064f766d5ffe",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/red-black-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0069",
+      "sha256": "12104ea53278ee98ad7da0a062ccd948f2a042fabb2f420266458da08663db60",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/white-blue-pink-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0070",
+      "sha256": "316a94db2f07bb922e02e6d5a78c6374aeaa835421823b0c1a3e71d6cbc34433",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/white-blue-pink-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0071",
+      "sha256": "7ea1f86b17af4da0fbc1b8e95caea42bed09d26d48792bb401ff12ed1f638180",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/white-blue-pink-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0072",
+      "sha256": "095ae2d4cfeeea2aedf18c4d24f06d4159184204cdacfac623b2f825a6193aa6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/white-blue-pink-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0073",
+      "sha256": "5c142da42a30f435c238cb75f3a29d9d0ae0e8dd46199ecc59dd083ad47b226f",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/yellow-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0074",
+      "sha256": "1115fa34e49ee6ad9f69aee39a4a3a210b726b9253fe5bd91c93af82dbf094bc",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/yellow-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0075",
+      "sha256": "43fb44795a3e2df66c59e3882b4b2b755f30bda0eaff4b6e43b4bea5f1dbfcd2",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/yellow-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0076",
+      "sha256": "ab0c5478c5f57173a8217a1d2b3183707c4ff18e2aea707453afb743d0922be0",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/yellow-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0077",
+      "sha256": "f229f40314d1fec8e8b58091ab3782c096b234054eda850a8a6cb450d9885b86",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/turquoise-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0078",
+      "sha256": "a0302f860772e54514e7e5c70050b92a2c9eca23a96c822b473f77c7ad18e7d5",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/turquoise-v1/02-mat-trong.png"
+    },
+    {
+      "asset_id": "SRC-0079",
+      "sha256": "e55f6c22cdbda88e7f4e53b4537ddb1584ba32cc999ed0eb0dc25ac171ed9fa6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/turquoise-v1/03-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0080",
+      "sha256": "b2873592e5d9f5d270778a0964e5b0a4c0158992ab2887fef93d81f303478a45",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo/turquoise-v1/04-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0085",
+      "sha256": "31f57fd05b67bdddd8cad3fdcc91c2cf3e4586c41898f00cbfb8a9d8b7f2e6a2",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/01-ngang.png"
+    },
+    {
+      "asset_id": "SRC-0086",
+      "sha256": "a2adc6860ca120ecc21ef77f2e7df82f78e8b684c452a8a7efb26ae074d2b006",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0087",
+      "sha256": "0d3f1369aa68d2d141d08c4f2b8376cfcbc5d0b747d789598829329498893372",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0088",
+      "sha256": "867c38048adcae5efce87bceab2228237ffc5f85b89d66e20a70f3737473ecb5",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/04-can-chat-lieu.png"
+    },
+    {
+      "asset_id": "SRC-0081",
+      "sha256": "c72c3c2585fda7d3c3a4f81caff372fdd92b986f575897f52faf94c0a2e3b03f",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/01-ngang.png"
+    },
+    {
+      "asset_id": "SRC-0082",
+      "sha256": "3459f7c7983cc2cad10ccef27b77dea6195a8267f8b2732dd59220ad362e9364",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0083",
+      "sha256": "2fbddd43c467ae5b51a141e6fff86fa164d39d5a50c4559be968bfcf4d62def1",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0084",
+      "sha256": "d0f854bbf00da08a1f43f53e79c2180a49336c98a33ca2ef54ce0cc2ad6cf310",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/04-can-chat-lieu.png"
+    },
+    {
+      "asset_id": "SRC-0089",
+      "sha256": "4ea7b6356f7d055a9e55018aa1a18b136ace6645b9b4a716956043fe79868e87",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/01-ngang.png"
+    },
+    {
+      "asset_id": "SRC-0090",
+      "sha256": "77f6a1b12c4095de11049f1bd304afdc0509ac006684508ca168dd2c465d73ac",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0091",
+      "sha256": "a14676fe536e854b1a355f5e6ec469794ac55cf76a5c202b89314cc8f1dbea1d",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0092",
+      "sha256": "1b52d364ab5a6c797158b9e29a03ec9cd2d1ee8bf77ce71fc9fddc05b7f09805",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/04-can-chat-lieu.png"
+    },
+    {
+      "asset_id": "SRC-0093",
+      "sha256": "6951e7bfb5cbf83d74e0fd8bc289059b38766856924d6e009cfffdc0a0bc76db",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0094",
+      "sha256": "ed099ccb7b0c11cf2ae46fbcf65894d889cfafcb9aef30f7264a71b180407343",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0095",
+      "sha256": "7c1487d4119be420623c66b37adb3708b50e720442e8d8af93c1241b28d3abf3",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0096",
+      "sha256": "60a1db10aa7928e2b7a54b2b7beb05437fdb4b4ce27720410f9a0e60647f4042",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/04-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0097",
+      "sha256": "7d58465128e9156d2d699c9f7a565ac4b0e5181726b5a116f29e8a3c07e6d918",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/orange-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0098",
+      "sha256": "d83fb818cd28cc22cbd0c1f9a5bfc412c57919996aaafe6dc185579edb42e389",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/orange-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0099",
+      "sha256": "b5737dedbfad3864cd406fb18656c36f9ed388a34aed716e7129e0b7e075a0ca",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/orange-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0100",
+      "sha256": "217e5dcd31c136985c68bf44124bc3b069d694a4c33504d49362ca666abe97d4",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/orange-v1/04-can-chat-lieu.png"
+    },
+    {
+      "asset_id": "SRC-0101",
+      "sha256": "9a2bd319e8b223689659bb39b58d52f0e448ffeef51e45cb0e483a9d2ca330ce",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0102",
+      "sha256": "8b8140061f4061cd1ec7c6bc2d4c5f40fb70190aa48f6358987b354cc0d1612c",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0103",
+      "sha256": "d1879edec6e6726bce12bffd779e4a32dc7569ccd72c86b5510af71ec89957e4",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0104",
+      "sha256": "f15ea4d63f6e2c17fe7668ff25db995af02e75632bca06f8f50947dd482fd50b",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/04-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0105",
+      "sha256": "47f6475f96eebca42f7cebbe9b628a9f032023dc57d8673a4d00a002c489f265",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0106",
+      "sha256": "73264a380be2c3accd12d7096a940114808c83bcf0f35d14eaa0265c1bea4e47",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0107",
+      "sha256": "a2d38a5a9318722c9d5c5af747aa251de41df0ebe79ef293a52a083ccdbea4aa",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0108",
+      "sha256": "b72705ec75968eead4f845ca634eef0a51871b7af6fa53cfde6664a8300ba02a",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/04-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0109",
+      "sha256": "4e8c648bb42aa59ce133983493717eb9c78daafc148e014f81b4117e854f8931",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0110",
+      "sha256": "84481966b69b7c7f806c3f8ba37c1611143fff6cd5291d16505eadcf1f81a7ee",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0111",
+      "sha256": "d72773b249496daa2bbcd31ba1b32e922de8fd0057cead6abeb71352ece174f6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0112",
+      "sha256": "3842f5c87f58e5e5e21259dfd09c80bae45025ce3e25096f7e6846cca1d61597",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/04-can-chat-lieu.png"
+    },
+    {
+      "asset_id": "SRC-0113",
+      "sha256": "d46b6ffd56c0ffc123b4bc5b63220ea679cc6df588f75907f6695f66f0e3924a",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0114",
+      "sha256": "43d1659b4a240b1dc962f3755238b6ba30ce4cf68321eb0b7c515d7ca51061cd",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0115",
+      "sha256": "baa8af5ee1ef8baa9f372733d95a57fc18021a2ace0f0c7aeb0eb72b791bd1fb",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0116",
+      "sha256": "2ed5faed2076ea94afb1e55fb4a3336a95352bb2488d340631b794f7c6f220d7",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/04-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0117",
+      "sha256": "695253745c1fb9c4a89711439bfc5ca51082224eccac9a72f2b3c1733cdeba5a",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0118",
+      "sha256": "a0b0f33552ef129abd6488dcd146482954faaf5aa7b7f635dd0d424edfefecb2",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0119",
+      "sha256": "537d0e7e5df8ff0b3620841a7c877bc8f2ea98733a6d3907bb4f93fc438ce3fe",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0120",
+      "sha256": "ade97783d047169d6e834050882d895319fa58ab835315b6f14f5680e575b78b",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/04-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0121",
+      "sha256": "70d9b778b5e608ff4b00a03ae310161f71fb7335c68adfd5b93cace2534b129e",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0122",
+      "sha256": "653021228c376d7ccf2a994c4d0b1a06b2effd6e6ba7d1ec6b2091702e99aee0",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0123",
+      "sha256": "a59db50a53a85f03760a8ef4d024e8bb7d7a44894c119413c9dacec2eec653f6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0124",
+      "sha256": "0e74688d0adacdbb06b1e960ecf537133a6d349dff762193f3a25688ea3746cf",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0125",
+      "sha256": "14f60c6424438642e73173a099605d60c8c3bb8b8fb76f01df47876aa004c0bf",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0126",
+      "sha256": "0c881db925a8fc11c3ac407f7a6301ba654bd080ce826c379c197ab28c924ae7",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0127",
+      "sha256": "8e4ab3cfcfa6bcfccb97deaf159864687309ade90da505b15b6f9a4476b5d800",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0128",
+      "sha256": "fb8ec58bcadb1c9b8ebd178f0e872b89a28d78dff31006c56ac3df7089659e46",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0129",
+      "sha256": "583cb907ea9517755132d0440aa24658f1bb7b32877c67a1f341c6c994585fa1",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0130",
+      "sha256": "89e72eb67bd1bd2f1cf7daca73be82e4d1e73f97f2ecdf6b2118d564340108da",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0131",
+      "sha256": "2a419b96f5731747d67b47214f4764cf0e9a7fa1c92b5dee51934ac17fdea738",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0132",
+      "sha256": "4bba9c614fc71dd4c5004a87fd65bbc9e6b2ba954f2e10b49567a59bc9136569",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0133",
+      "sha256": "c13bd8727ad023c1061a7dcf0f40db27b9e0bcd97be4c3c8cee53a134faf3bf6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0134",
+      "sha256": "5a472a074faaa8208a3a6d92dfe48fb13789f44b9e2a63bde259eebdb52546b5",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0135",
+      "sha256": "135b4c9adfbd59cef7c8fba630e5c73b86c7956be734b577236b4e789a757076",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0136",
+      "sha256": "9933ace3c8becea4c0d14983e3ab41a175c7715c182df3a37693c22944fde1ef",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0137",
+      "sha256": "eaf0fb9b671e93edfc4e92f3ad2e887407d60d640896c122b5f7346d179ca897",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/red-white-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0138",
+      "sha256": "8e8cb7fb57d927e173203fb2091ff128d76e8553606b16b077c181c10d4064b1",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/red-white-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0139",
+      "sha256": "62fde6302f38ef6ab333e55076015d4e7a1d6cf84f23bbda5accdffc41e156f1",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/red-white-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0140",
+      "sha256": "926b41fa137d7d9fcdb0df1924b5150caa18175116c1584821eb30822fd57f3a",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/red-white-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0141",
+      "sha256": "8d1ec705bd89cad6873ed332a7486ed82c86df7c8aee2785d15a961ec0f7e085",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-gold-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0142",
+      "sha256": "57d00924baf3cec839bfb6bf9a6cfd78961bac65cdcf7b5bda723d6bed96e959",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-gold-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0143",
+      "sha256": "11110e9c7b003dec2c049b2859fdbe76b59b373dca18371e31e10f5c0a5512fb",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-gold-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0144",
+      "sha256": "29225e22c93713f4be96ffaa9cfa6976af1fdae9ec5164c2d42d103b1d100fd2",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-gold-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0145",
+      "sha256": "a8db8124699fb20eaca9132265babf8da5fd20ab752238611914bb173ea4d01a",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-blue-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0146",
+      "sha256": "f067fa4db6cf510a3f4d88ca4a5e5b5187f692aede4edd4d0676ac1e1a3385c0",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-blue-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0147",
+      "sha256": "3402de4a981eb0a92b29eab3324be6eb322e3ed7bcd9bf9f9904bc6340a8c396",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-blue-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0148",
+      "sha256": "cf2bcb704852490861ae0826ab936525a156678d876637221b7c2832c9aa5284",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/white-blue-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0149",
+      "sha256": "34fdb16514b05cea751f51b4dfe3d465a4cfeb2fa4d96f347ce4f4cffe7fbeb3",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/blue-lime-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0150",
+      "sha256": "09ecba9a935b3f89726cd29fefd867d7b3a7403f82781a3419ec232dfa55074b",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/blue-lime-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0151",
+      "sha256": "996e6ab0fabeb7e4d89477e20abc3457028c126d42142eac772f71ad92ef1550",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/blue-lime-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0152",
+      "sha256": "c8c029a47581149b5e483d40e238da6da2ad94be96dd62781e016a0303adfa20",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-toni-11-pro/blue-lime-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0153",
+      "sha256": "0247fd96444e6f60bbdb5f4ed819dc4f00b1332db555dfacc5e72b33a6cb759e",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0154",
+      "sha256": "5d09a1b488ab32bcdec6924d386154601b638798ed487cc2660b099d1bf9b8ac",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/02-mat-trong.png"
+    },
+    {
+      "asset_id": "SRC-0155",
+      "sha256": "b0ab7d59c899cfc79be521c49da5ca4ff4044a534b4febafb4109bdc601a4ee1",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/03-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0156",
+      "sha256": "b8f86fb275065245006158b92d691dda6f5b9a1938d6c7dd81301b2247ace94a",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/04-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0157",
+      "sha256": "ab917ea66a24e1abe2cad97804e53b6553412e6ec6928e35004d39dd36514557",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/05-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0158",
+      "sha256": "7f083eb8301afd9ffbf4aad412af1ee6cce6ee29e34eb8831d8a6ea0fbf2c595",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0159",
+      "sha256": "5f3bad376374ab613afc51ed38b09ce770cfcc7521218ac35e16ddc70f4641d8",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/02-mat-trong.png"
+    },
+    {
+      "asset_id": "SRC-0160",
+      "sha256": "b997aba106b84070da2e9dce940acaa8fa3204ad882fa5db65016943bbe6c5d7",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/03-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0161",
+      "sha256": "1d3d9535165f05c59e2de4dfe7e5c1fe479654fdeb020a0fd949d212a1dfadf2",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/04-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0162",
+      "sha256": "d343a9051c8f00fd564116a521a9352bd49955c1bb2f76b4ee454a3fbf9cfbdc",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/05-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0163",
+      "sha256": "6f99283ce1a2bff402b2ecab91c0c915752a7181f40c0316171e827ad5e3a92e",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0164",
+      "sha256": "4e1261fc55a32ee554d27f6f79d1d0ed2e1aaef2938fa98e926b21a7eda463b1",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/02-mat-trong.png"
+    },
+    {
+      "asset_id": "SRC-0165",
+      "sha256": "98e34a28b58458eb46ed9a2fea2b9693c021f0a934b547f10679fd47a7d0251b",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/03-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0166",
+      "sha256": "0f2f3082295518aae71b9b0a9ef5e8aa338cfdfad965c3404a2c9d29cb112fec",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/04-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0167",
+      "sha256": "20f8554088b54d49ce10cd444f2510373831a5f698b380f76f69d0b2211ea6ce",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/05-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0168",
+      "sha256": "17955cf9923dae5450ce53246af5de2ed0c6739da02120209357c1a3eb342977",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0169",
+      "sha256": "cd66db83473f9d7185ec21c46b6817f31f5c571fcb1bceb4699a0c5c13030d7e",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/02-mat-trong.png"
+    },
+    {
+      "asset_id": "SRC-0170",
+      "sha256": "73c0314eb68ce38dcee8187b55497c79c0a5df74b2f7ba83247185408e926c30",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/03-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0171",
+      "sha256": "c3780debe1fa2f1db2d741c670f120cb8a01caaab9bbed303e6140e09aec2feb",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/04-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0172",
+      "sha256": "fe4da53facd7d64b8c4bed3abf00b5e960010e7f6ad8b55b9f639a16a08ae67c",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/05-doi-lo-de.png"
+    },
+    {
+      "asset_id": "SRC-0173",
+      "sha256": "3f4926af360e5dd5c1fd18ea0f4229efdfd284fb9e03ede2730c3efcce8ea4ad",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-white-lime-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0174",
+      "sha256": "e8efb04e33206ccada5713d23477101f3b60806f8c019d29fda71add2bbd2704",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-white-lime-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0175",
+      "sha256": "db93a4e2c04955e08416137f004421e3606766318eb89fbb03893538e894d764",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-white-lime-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0176",
+      "sha256": "ced9445af5a68850c3a81982aca81166dc6be1f600f6e23f9d2e1651e9f236d3",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-white-lime-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0177",
+      "sha256": "64434571e5c43cd21bcf5cb9991ac1022449e090b5a860dcd5d7868339a6ed43",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-yellow-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0178",
+      "sha256": "1f38a2b6c2169dd13497914ce36fcfb617f893f5f251f73d9fbc1a5d9dd241b3",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-yellow-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0179",
+      "sha256": "da8162c48cd3ac899e7fcec1b245be842be3e129cb77bffe3b97626444aa48e6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-yellow-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0180",
+      "sha256": "797be0e50eab4e13aff3d06beba3bf52176b2eeeeb9919a45298381c856a1878",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/black-yellow-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0181",
+      "sha256": "e3cdb1e5f0364e2fa5dd1220f2b5b7ec0789802c86e503002f3f31abde989408",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/red-black-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0182",
+      "sha256": "6e2f7300b5f6119ca42cfce8e24370eda6b054f28efc2990fb0e7f26d690663d",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/red-black-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0183",
+      "sha256": "ef894c5e66d3227998f06e05a9eea589d14e7ffbd4ac63a9768d59eba6ca0d3d",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/red-black-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0184",
+      "sha256": "115960b41f235e62532be3c637a336eb862ca5445601cd1c9de9c7d8d6de0664",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/red-black-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0185",
+      "sha256": "e9bd49f267426eb6f914732359a1c9b3249340f08a542be86b8c571a7f26e2ee",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/white-blue-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0186",
+      "sha256": "35995d0fbf176938a7fce3e3e5435b1a822a1d67cd9c4f195e9047120ede89f6",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/white-blue-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0187",
+      "sha256": "d67ed82b15bb8fdc9dd0730e25e40d93ee480cf228c8e5c7e7194821b043f839",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/white-blue-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0188",
+      "sha256": "d7c0bc09a83fefd9433329a88cbab3ed1c9056e768f2417783705acef86ab467",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/white-blue-v1/04-can-chi-tiet.png"
+    },
+    {
+      "asset_id": "SRC-0189",
+      "sha256": "57be834736680994b5d86f68b98d5c3a317dd2bac2163e846a7670d2a088a17e",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/gray-orange-v1/01-mat-ngoai.png"
+    },
+    {
+      "asset_id": "SRC-0190",
+      "sha256": "14d766cfe17069fcc5d93eda8b970bb08e6c9d67dd32d9158bfd060c55a430e7",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/gray-orange-v1/02-doi-goc-cheo.png"
+    },
+    {
+      "asset_id": "SRC-0191",
+      "sha256": "752ef502dc85213cfd6e93d708a71679102c66e65498ed9ee487fea683cf9ddd",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/gray-orange-v1/03-nhin-tu-tren.png"
+    },
+    {
+      "asset_id": "SRC-0192",
+      "sha256": "0e3b6b347371bec05458048a90ff547d404179a61a1cd77a0621ed2d11ebcd5b",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-victory/gray-orange-v1/04-can-chi-tiet.png"
+    }
+  ]
+}
