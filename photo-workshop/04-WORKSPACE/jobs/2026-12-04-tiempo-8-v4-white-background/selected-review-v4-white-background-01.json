@@ -1,0 +1,622 @@
+{
+  "product": "xstars-tiempo-8",
+  "revision": "v4-white-background-01",
+  "status": "awaiting_user_review",
+  "recorded_at": "2026-12-04T14:54:33+07:00",
+  "parent_release": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/release-v4-01.json",
+  "preview_directory": "photo-workshop/02-REVIEW/xstars-tiempo-8/v4-white-background-preview-01",
+  "entries": [
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 1,
+      "view": "hero-pair",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-01-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-01-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/01-hero-pair-v4-white-bg.png",
+      "sha256": "e30959e88c13acdf744450c7a113fbc4e363bcf3f17533545c992f3f2ec4c6cf",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/01-hero-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-01-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 2,
+      "view": "top-pair",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-02-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-02-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/02-top-pair-v4-white-bg.png",
+      "sha256": "bb6a624f30e775b1a77c08a5f14706a68386377ac6e0264b8b57ef86ae5f105b",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/02-top-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-02-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 3,
+      "view": "outer-side",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-03-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-03-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/03-outer-side-v4-white-bg.png",
+      "sha256": "63e51f52b865871745d71befa61910609cb16b7aabf1b44b7cf1b78e24492aaa",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/03-outer-side-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-03-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 4,
+      "view": "inner-side",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-04-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-04-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/04-inner-side-v4-white-bg.png",
+      "sha256": "84afc49542347493379f3f41c8c22910a26133a8c6decd62181520be5dc68235",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/04-inner-side-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-04-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 5,
+      "view": "full-outsole",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-05-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-05-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/05-full-outsole-v4-white-bg.png",
+      "sha256": "a2de4fb6a43fe672bcdc683198db86e995a8771cca130fb17c63150dbef9e1de",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/05-full-outsole-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-05-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 6,
+      "view": "straight-heel",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-06-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-06-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/06-straight-heel-v4-white-bg.png",
+      "sha256": "39d87e3124fc7ac5647953a6cfb32d4c08545ae87adbd17fddcab495cc84e7cc",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/06-straight-heel-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-06-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 7,
+      "view": "collar-and-insole",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-07-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-07-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/07-collar-and-insole-v4-white-bg.png",
+      "sha256": "3f5ea811de036eb7b253cf867384a32c017aeaf0549017c67c646dcb86238823",
+      "corner_rgb": [
+        [
+          253,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/07-collar-and-insole-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-07-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 8,
+      "view": "alternate-pair",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-08-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-08-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/08-alternate-pair-v4-white-bg.png",
+      "sha256": "44e448c797e18cd2355e8ec8969c247d4619588cccd605a3d305e3764af930c2",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/08-alternate-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-08-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "red-black",
+      "order": 9,
+      "view": "alternate-pair",
+      "run_id": "T8-V4-WHITE-BG-RED-BLACK-09-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-RED-BLACK-09-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/red-black/v4-white-background-01/09-alternate-pair-v4-white-bg.png",
+      "sha256": "c99da59ce674b5303dde6ccf4606012dbbd1343b3c7084df91879debf814d660",
+      "corner_rgb": [
+        [
+          253,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/09-alternate-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-09-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 1,
+      "view": "hero-pair",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-01-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-01-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/01-hero-pair-v4-white-bg.png",
+      "sha256": "aeb7a3be8c8881a36db6c47c7808cf55c2cb7fc1c5c39a462d310ead3dba0836",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/01-hero-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-HERO-PAIR-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 2,
+      "view": "top-pair",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-02-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-02-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/02-top-pair-v4-white-bg.png",
+      "sha256": "49be1b17732f5b0065a5e3d1ad60a1b5d3f3c263e68e6a322d733d1c77e2e112",
+      "corner_rgb": [
+        [
+          253,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/02-top-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-TOP-PAIR-02"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 3,
+      "view": "outer-side",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-03-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-03-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/03-outer-side-v4-white-bg.png",
+      "sha256": "e33769c971bcfaac8c412b9c51304caf58f52278108a53641914c3e949245b8f",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/03-outer-side-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-03-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 4,
+      "view": "inner-side",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-04-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-04-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/04-inner-side-v4-white-bg.png",
+      "sha256": "196c828dbea0f0b6e978b537217d1b7f923e1fa53f0bb420ce651805dffcc0af",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/04-inner-side-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-INNER-SIDE-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 5,
+      "view": "full-outsole",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-05-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-05-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/05-full-outsole-v4-white-bg.png",
+      "sha256": "3a6b524a807d8d0d23847c3b481d50b3647af242153cc791111c9dc07e94ad4a",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/05-full-outsole-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-05-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 6,
+      "view": "straight-heel",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-06-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-06-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/06-straight-heel-v4-white-bg.png",
+      "sha256": "be5250065a97a75270b18fc20eeb242b06eea295d79f70536abceec285555c69",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          255,
+          255,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/06-straight-heel-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-STRAIGHT-HEEL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 7,
+      "view": "collar-and-insole",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-07-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-07-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/07-collar-and-insole-v4-white-bg.png",
+      "sha256": "72272205322821ad68c53593c9b8db36934e9742c96acd827c053bf9ff3453f2",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          255
+        ],
+        [
+          254,
+          255,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/07-collar-and-insole-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-07-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 8,
+      "view": "alternate-pair",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-08-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-08-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/08-alternate-pair-v4-white-bg.png",
+      "sha256": "913117a5a25f07b5b1146d32b3f7bb3017c038e3cd90cda471c8efd0e4b84f0e",
+      "corner_rgb": [
+        [
+          253,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          254,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/08-alternate-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-08-FULL-01"
+    },
+    {
+      "product": "xstars-tiempo-8",
+      "color": "sky-blue-lime",
+      "order": 9,
+      "view": "alternate-pair",
+      "run_id": "T8-V4-WHITE-BG-SKY-BLUE-LIME-09-01",
+      "image_id": "IMG-T8-V4-WHITE-BG-SKY-BLUE-LIME-09-01",
+      "path": "photo-workshop/02-REVIEW/xstars-tiempo-8/sky-blue-lime/v4-white-background-01/09-alternate-pair-v4-white-bg.png",
+      "sha256": "742284a4c6fe252b59519e823f79d26db531e92fcdf57b517437471b47a33c07",
+      "corner_rgb": [
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          255
+        ],
+        [
+          254,
+          254,
+          254
+        ],
+        [
+          254,
+          255,
+          254
+        ]
+      ],
+      "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/09-alternate-pair-v4.png",
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-09-FULL-01"
+    }
+  ]
+}
