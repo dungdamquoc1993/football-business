@@ -1,7 +1,7 @@
 {
   "review_id": "WINBRO-F50-LEGACY-V02",
   "recorded_at": "2026-12-04T09:09:13+07:00",
-  "status": "pending_user_review",
+  "status": "comparison_retired",
   "folder": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02",
   "comparison": {
     "path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/00-compare-legacy-imagegen-higgsfield.jpg",
@@ -54,5 +54,10 @@
     "review_batch_quoted_credits": 20,
     "observed_balance_before": 478.41,
     "observed_balance_after": 438.41
-  }
+  },
+  "removed_from_local_review": [
+    "02-F50-xanh-Higgsfield",
+    "03-Legacy",
+    "green-IMG_3125-upper-and-outsole-parallel-b-higgsfield.png"
+  ]
 }

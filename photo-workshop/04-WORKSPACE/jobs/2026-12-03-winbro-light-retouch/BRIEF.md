@@ -23,4 +23,6 @@ Dũng requested the brighter classic look of the legacy supplier-photo edit for 
 
 Use SRC-0059, the exact WB13 `03-doi-lo-de.png`, for studio background, lighting and tonal reference. Use the original captures for construction, the actual colorway and each pose. Both new green edits in the three-way comparison use IMG_3124. The legacy photograph uses a different arrangement. Model choice and publication approval are pending Dũng's review.
 
-[Active comparison folder](../../../02-REVIEW/winbro/f50-legacy-comparison-v02/) and [comparison record](review-v02.json).
+[Active review folder](../../../02-REVIEW/winbro/f50-legacy-comparison-v02/) and [comparison record](review-v02.json).
+
+Dũng found the two new green comparison images visually equivalent and selected built-in ImageGen for the two remaining Winbro samples. The Higgsfield review copies and copied legacy reference were removed from the active folder at his request. Apply the same classic studio treatment to all ten real captures of each white colorway. Use the green ImageGen hero as a studio reference only. For the parallel pair angle, retain Dũng's preference for a toe-down composition by rotating the finished photo. The new images await review.
