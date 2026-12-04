@@ -31,4 +31,4 @@ Dũng found the two new green comparison images visually equivalent and selected
 
 Dũng approved all 40 ImageGen photos. The green and red sets were released under Winbro F50 Hyperfast and the two white sets under Winbro Mercurial Vapor 16. See [release-v01.json](release-v01.json) for exact ready paths, image IDs and verified hashes. The active review copies and regenerable working JPEGs were cleared after release. The registered HEICs remain the source originals.
 
-Dũng selected three legacy sets for reuse. Ready now places each Winbro color and version directly under By-product, with v1 for legacy and v2 for current edits. See [release-legacy.json](release-legacy.json) for the selected legacy images and source asset IDs.
+Dũng selected three legacy sets for reuse. Each Winbro product has its own folder under Ready By-product. Inside it, color folders carry a version suffix, v1 for legacy and v2 for current edits. See [release-legacy.json](release-legacy.json) for the selected legacy images and source asset IDs.

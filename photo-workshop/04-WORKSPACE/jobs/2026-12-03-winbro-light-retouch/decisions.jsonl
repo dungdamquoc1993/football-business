@@ -7,3 +7,4 @@
 {"recorded_at": "2026-12-04T09:35:53+07:00", "actor": "user", "status": "requested", "note": "The green ImageGen and Higgsfield results looked equivalent to Dũng. Use built-in ImageGen for both remaining white Winbro samples. Remove the local Higgsfield and copied legacy comparison folders."}
 {"recorded_at": "2026-12-04T09:38:41+07:00", "actor": "user", "status": "approved_for_release", "release_id": "WINBRO-20261204-V01", "note": "Dũng approved all four reviewed ImageGen sets and requested two Ready product folders on 2026-12-04."}
 {"recorded_at": "2026-12-04T09:43:34+07:00", "actor": "user", "status": "ready_layout_updated", "note": "Keep legacy and current Winbro sets side by side directly under By-product, with v1 for legacy and v2 for current."}
+{"recorded_at": "2026-12-04T09:47:39+07:00", "actor": "user", "status": "ready_layout_corrected", "note": "Group Winbro Ready sets by product. Each child folder name contains only the color and version suffix."}
