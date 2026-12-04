@@ -8,7 +8,7 @@ Drop new photos in **01-INBOX** → review in **02-REVIEW** → use approved ima
 - **03-READY/By-campaign:** Frozen campaign selections.
 - **04-WORKSPACE:** Canonical originals, job briefs, prompts, runs, approvals, release and Admin upload records.
 
-Latest release — 2026-12-04: **Tiempo 8 V4, 4 colors / 36 approved images**. See the four `-v4` folders under [Ready images](03-READY/By-product/xstars-tiempo-8), the [review sheets](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/review-history/v4-preview-01), and the [release record](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/release-v4-01.json). V1–V3 are retained alongside V4.
+Latest release — 2026-12-04: **Tiempo 8 V4, 4 colors / 36 approved images**. See the four `-v4` folders under [Ready images](03-READY/By-product/xstars-tiempo-8). The [white-background update](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/release-v4-white-background-01.json) replaces the 18 red-black and sky-blue-lime images. The [first V4 release](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/release-v4-01.json) records the other two colors and the retained paths of the replaced images. V1–V3 are retained alongside V4.
 
 2026-11-21: **Tiempo 8, 4 colors / 36 approved images**. [Ready images](03-READY/By-product/xstars-tiempo-8) and [release record](04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/release-v01.json).
 

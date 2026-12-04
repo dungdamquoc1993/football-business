@@ -1,7 +1,7 @@
 {
   "product": "xstars-tiempo-8",
   "revision": "v4-white-background-01",
-  "status": "awaiting_user_review",
+  "status": "approved",
   "recorded_at": "2026-12-04T14:54:33+07:00",
   "parent_release": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/release-v4-01.json",
   "preview_directory": "photo-workshop/02-REVIEW/xstars-tiempo-8/v4-white-background-preview-01",
@@ -38,7 +38,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/01-hero-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-01-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-01-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/01-hero-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/01-hero-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -72,7 +74,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/02-top-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-02-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-02-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/02-top-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/02-top-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -106,7 +110,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/03-outer-side-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-03-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-03-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/03-outer-side-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/03-outer-side-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -140,7 +146,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/04-inner-side-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-04-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-04-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/04-inner-side-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/04-inner-side-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -174,7 +182,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/05-full-outsole-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-05-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-05-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/05-full-outsole-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/05-full-outsole-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -208,7 +218,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/06-straight-heel-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-06-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-06-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/06-straight-heel-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/06-straight-heel-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -242,7 +254,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/07-collar-and-insole-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-07-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-07-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/07-collar-and-insole-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/07-collar-and-insole-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -276,7 +290,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/08-alternate-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-08-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-08-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/08-alternate-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/08-alternate-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -310,7 +326,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/09-alternate-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-09-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-RED-BLACK-09-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/red-black/v4-white-background-01/09-alternate-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/09-alternate-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -344,7 +362,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/01-hero-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-HERO-PAIR-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-HERO-PAIR-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/01-hero-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/01-hero-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -378,7 +398,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/02-top-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-TOP-PAIR-02"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-TOP-PAIR-02",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/02-top-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/02-top-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -412,7 +434,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/03-outer-side-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-03-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-03-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/03-outer-side-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/03-outer-side-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -446,7 +470,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/04-inner-side-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-INNER-SIDE-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-INNER-SIDE-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/04-inner-side-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/04-inner-side-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -480,7 +506,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/05-full-outsole-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-05-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-05-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/05-full-outsole-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/05-full-outsole-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -514,7 +542,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/06-straight-heel-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-STRAIGHT-HEEL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-STRAIGHT-HEEL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/06-straight-heel-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/06-straight-heel-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -548,7 +578,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/07-collar-and-insole-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-07-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-07-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/07-collar-and-insole-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/07-collar-and-insole-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -582,7 +614,9 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/08-alternate-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-08-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-08-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/08-alternate-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/08-alternate-pair-v4.png"
     },
     {
       "product": "xstars-tiempo-8",
@@ -616,7 +650,12 @@
         ]
       ],
       "ready_path_if_approved": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/09-alternate-pair-v4.png",
-      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-09-FULL-01"
+      "supersedes_image_id_if_approved": "IMG-T8-V4-SKY-BLUE-LIME-09-FULL-01",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/sky-blue-lime/v4-white-background-01/09-alternate-pair-v4-white-bg.png",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/09-alternate-pair-v4.png"
     }
-  ]
+  ],
+  "approval_reference": "user-approval-2026-12-04-tiempo-8-v4-white-background-01",
+  "release_id": "2026-12-04-tiempo-8-v4-white-background-01",
+  "current_preview_directory": "photo-workshop/04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/approved-review/v4-white-background-preview-01"
 }
