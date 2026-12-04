@@ -1,0 +1,271 @@
+{
+  "release_id": "WINBRO-20261204-V01",
+  "recorded_at": "2026-12-04T09:38:41+07:00",
+  "approval": "Dũng approved all four reviewed ImageGen sets and requested two Ready product folders on 2026-12-04.",
+  "sets": [
+    {
+      "product": "Winbro F50 Hyperfast",
+      "color": "Turquoise Green Black",
+      "assets": [
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3124",
+          "sha256": "d37272613ca96e2ee1429f089e99b4092c628033e8ed066cd4c4e88829a369c4",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/02-green-IMG_3124-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/01-green-IMG_3124-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3116",
+          "sha256": "ea49ca64100ef32e50652a31407f43486c41aac5abe2e23e025104e0558090e2",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3116-side-profile-wide-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/02-green-IMG_3116-side-profile-wide-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3117",
+          "sha256": "ac524af0d3e7a97c6a5f1dfb723b6fbf765af0e121f39c360723fe5262e60dd5",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3117-straight-front-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/03-green-IMG_3117-straight-front-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3118",
+          "sha256": "0beefec46d4af726809e0f75c3be3312a80d4139807388b2370d150a92fb0e49",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3118-straight-heel-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/04-green-IMG_3118-straight-heel-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3119",
+          "sha256": "f1e2cd95294e8a76767568c76e91ccf257638acbf561142d4d61f0641ee80f2c",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3119-full-outsole-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/05-green-IMG_3119-full-outsole-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3120",
+          "sha256": "218fc81a843976cdfd7f64ba2b797fd88979f4442aa43b1d4cc9701ff3262b06",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3120-single-overhead-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/06-green-IMG_3120-single-overhead-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3121",
+          "sha256": "916128df1c081e7c32b4faaad68109f90731602fe1c67ea46f942869b3a1d8ca",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3121-side-profile-close-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/07-green-IMG_3121-side-profile-close-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3122",
+          "sha256": "08d9035059275d9ed1686bb5840a4f70fa7d17a77fc408c52ac9b0fe108b7db5",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3122-forefoot-detail-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/08-green-IMG_3122-forefoot-detail-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3123",
+          "sha256": "3ad130a065872138c6e30f7c25e0cef7c478e37791088cfc89a973938b15a4ce",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3123-overhead-pair-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/09-green-IMG_3123-overhead-pair-a-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3125",
+          "sha256": "5879ca897bad6290018189030c59e762642c350c59cb822ce38329141e16fe1c",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-F50-xanh-ImageGen/green-IMG_3125-upper-and-outsole-parallel-a-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Turquoise Green Black/10-green-IMG_3125-upper-and-outsole-parallel-a-imagegen-v01.png"
+        }
+      ]
+    },
+    {
+      "product": "Winbro F50 Hyperfast",
+      "color": "Red Black White",
+      "assets": [
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3114",
+          "sha256": "67a3f8f3d04dc0226d970f9855307ba88ed2ced969e5594dbda434b690a2db22",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3114-upper-and-outsole-crossed-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/01-red-IMG_3114-upper-and-outsole-crossed-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3106",
+          "sha256": "195feb26ec026880e641bced86a0c4aa65e53fd7911008c81ca6760f29c0d548",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3106-side-profile-wide-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/02-red-IMG_3106-side-profile-wide-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3107",
+          "sha256": "99369e3a75e23420bfb74856b0647f030a9d9ffeb03382c0226a9c8bc7d11131",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3107-straight-front-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/03-red-IMG_3107-straight-front-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3108",
+          "sha256": "a55ccf57b5ea912c1da6ff2619cad539255d1b1287269171892b842400c43a53",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3108-straight-heel-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/04-red-IMG_3108-straight-heel-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3109",
+          "sha256": "a362fab26f2d68771ddb01c5e35cd7b4235371841394e3d27f3a278f746fdd0c",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3109-single-overhead-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/05-red-IMG_3109-single-overhead-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3110",
+          "sha256": "64dba04064e5b9fed48965bf0422b25548f8e3240f6b43a99fab25bdd43c3925",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3110-full-outsole-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/06-red-IMG_3110-full-outsole-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3111",
+          "sha256": "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3111-side-profile-close-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/07-red-IMG_3111-side-profile-close-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3112",
+          "sha256": "c8903fe25d35a2ef4fdbd5b375d8e6154707027c254b4118e10e0a1b0fce7afd",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3112-forefoot-detail-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/08-red-IMG_3112-forefoot-detail-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3113",
+          "sha256": "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3113-overhead-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/09-red-IMG_3113-overhead-pair-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3115",
+          "sha256": "af624f093087a29cfe5950bade1f30e759536cbe8c8a1c17aeb00cc33d7dfbae",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/04-F50-do-ImageGen/red-IMG_3115-upper-and-outsole-parallel-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro F50 Hyperfast/Red Black White/10-red-IMG_3115-upper-and-outsole-parallel-imagegen-v01.png"
+        }
+      ]
+    },
+    {
+      "product": "Winbro Mercurial Vapor 16",
+      "color": "White Blue Purple",
+      "assets": [
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3092",
+          "sha256": "84bd9e81b2b2bdc6b5e548a8662df0a7aedb504174a38a43a0161f7b21119df4",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3092-crossed-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/01-IMG_3092-crossed-pair-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3083",
+          "sha256": "4bc9f250019da2250072fec2e81f18e6690b51c86bfbff68762891760dbe094a",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3083-side-wide-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/02-IMG_3083-side-wide-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3084",
+          "sha256": "1dc1423434aa263aaeda945584bb0d2a52b58661e10429b0525ff732fbef2877",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3084-front-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/03-IMG_3084-front-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3085",
+          "sha256": "8e5f241b5ca7d7d38663515381c5e37c9a790971cc51147da1a3c74180590478",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3085-heel-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/04-IMG_3085-heel-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3086",
+          "sha256": "94bb71a1dadaf12a8f13763a0bb1e235b387c610d53eaeba27fb9470a433c146",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3086-side-close-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/05-IMG_3086-side-close-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3087",
+          "sha256": "cea8b55aeac9feb14663512dcc05826031b2b7d883e210c89b7be833d4bfa0c9",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3087-single-overhead-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/06-IMG_3087-single-overhead-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3088",
+          "sha256": "1311bd0a4a9fad16ca44e8124a2acc3ac86d1af840793ae836e7397e91e4dd94",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3088-full-outsole-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/07-IMG_3088-full-outsole-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3089",
+          "sha256": "904243b5d3b8fc1da9cec3e9d8f7c03cb739f3db38c97e521f261cf44856fb9c",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3089-forefoot-detail-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/08-IMG_3089-forefoot-detail-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3090",
+          "sha256": "48909b5ee96ab8cd675190130e632e6a40e1453fa756974e295f81d67ea2e1cf",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3090-overhead-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/09-IMG_3090-overhead-pair-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3093",
+          "sha256": "debe0ba5396ea6ea885dd39f4e45515ea3ad816a38455ada7ccba273875e4708",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-blue-purple-ImageGen/IMG_3093-parallel-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Blue Purple/10-IMG_3093-parallel-pair-imagegen-v01.png"
+        }
+      ]
+    },
+    {
+      "product": "Winbro Mercurial Vapor 16",
+      "color": "White Peach Navy",
+      "assets": [
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3104",
+          "sha256": "8a4e233e58066cb486305b7ef8d72647da3a76a2efae36da75618764404858e9",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3104-crossed-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/01-IMG_3104-crossed-pair-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3094",
+          "sha256": "20a19607adc0ee5aeea596d887f2ca8a8e5db18c12328376351f6d0c0ffea461",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3094-side-wide-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/02-IMG_3094-side-wide-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3095",
+          "sha256": "125b8df8e883db73fedc0550d917b8d0555dc7cfe5db79a972c95cb43e8dfcd9",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3095-front-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/03-IMG_3095-front-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3097",
+          "sha256": "0668a6be35ae15a310605f1fba5351073a9c57de09c98a993b7197e46bd0cfed",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3097-heel-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/04-IMG_3097-heel-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3098",
+          "sha256": "0d1514c4a5fd2db385008a7d9128d8a98050b0e8a35e2255b25729f300237606",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3098-single-overhead-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/05-IMG_3098-single-overhead-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3099",
+          "sha256": "e9a13fbfb0a9b611a3fa153eeca06193b3b4d74d15b9b48ba72cd7a45596226d",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3099-side-close-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/06-IMG_3099-side-close-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3100",
+          "sha256": "e20e47c810bb7c1c9b43af225a9686b5cdeddf63bbaca143736d8028f85e45c8",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3100-forefoot-detail-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/07-IMG_3100-forefoot-detail-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3101",
+          "sha256": "3de280882ff5def6f7eb1183cfbf4b775685d2e040fa2251f75f6f570d1631c9",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3101-full-outsole-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/08-IMG_3101-full-outsole-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3102",
+          "sha256": "14e92136dfb2eb75791ef0ba3bab869b44633965e372b613ec83253f2693e34d",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3102-overhead-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/09-IMG_3102-overhead-pair-imagegen-v01.png"
+        },
+        {
+          "image_id": "IMG-WINBRO-20261204-OA-3105",
+          "sha256": "3774bc21c82c8db1a22edd411858b00fa307e6d63b1f1703328cb2903a347152",
+          "review_path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/white-peach-navy-ImageGen/IMG_3105-parallel-pair-imagegen.png",
+          "ready_path": "photo-workshop/03-READY/By-product/Winbro Mercurial Vapor 16/White Peach Navy/10-IMG_3105-parallel-pair-imagegen-v01.png"
+        }
+      ]
+    }
+  ]
+}

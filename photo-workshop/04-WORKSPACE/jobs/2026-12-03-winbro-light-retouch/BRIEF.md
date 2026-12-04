@@ -26,3 +26,7 @@ Use SRC-0059, the exact WB13 `03-doi-lo-de.png`, for studio background, lighting
 [Active review folder](../../../02-REVIEW/winbro/f50-legacy-comparison-v02/) and [comparison record](review-v02.json).
 
 Dũng found the two new green comparison images visually equivalent and selected built-in ImageGen for the two remaining Winbro samples. The Higgsfield review copies and copied legacy reference were removed from the active folder at his request. Apply the same classic studio treatment to all ten real captures of each white colorway. Use the green ImageGen hero as a studio reference only. For the parallel pair angle, retain Dũng's preference for a toe-down composition by rotating the finished photo. The new images await review.
+
+## Approved release — 2026-12-04
+
+Dũng approved all 40 ImageGen photos. The green and red sets were released under Winbro F50 Hyperfast and the two white sets under Winbro Mercurial Vapor 16. See [release-v01.json](release-v01.json) for exact ready paths, image IDs and verified hashes. The active review copies and regenerable working JPEGs were cleared after release. The registered HEICs remain the source originals.
