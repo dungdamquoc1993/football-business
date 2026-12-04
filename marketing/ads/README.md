@@ -118,6 +118,8 @@ Giao diện sau đăng nhập chưa được kiểm chứng lại ở production
 
 ## Mở đúng hồ sơ
 
+- [04/12 — kế hoạch 15 nhóm, 900k/ngày, rà tài khoản và độ tuổi](2026-12-04-900k-ngoai-tiempo/README.md).
+
 - [Thử sáu Reel Tiempo, 02/12](2026-12-02-tiempo-video/README.md): campaign
   Messenger riêng với bốn nhóm màu, 60k/ngày mỗi nhóm.
 

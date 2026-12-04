@@ -1,0 +1,284 @@
+{
+  "account_id": "814094494973387",
+  "page_id": "693218564214489",
+  "source_adset": "120254996798190057",
+  "name": "YBDS | 2026-12-04 | Messenger 17 mau | 900k/ngay",
+  "groups": {
+    "1": {
+      "name": "MSG | Bata | Gom3Mau | 60k",
+      "ads": {
+        "B01": {
+          "name": "MSG | Bata | Gom3Mau | XanhNgoc V2",
+          "post_id": "693218564214489_1471813661831241",
+          "creative": "1022833146891084",
+          "id": "120255078258730057"
+        },
+        "B02": {
+          "name": "MSG | Bata | Gom3Mau | Do V2",
+          "post_id": "693218564214489_1471814508497823",
+          "creative": "1170032642236016",
+          "id": "120255078261640057"
+        },
+        "B03": {
+          "name": "MSG | Bata | Gom3Mau | Bac V2",
+          "post_id": "693218564214489_1471815451831062",
+          "creative": "1715030056621058",
+          "id": "120255078266610057"
+        }
+      },
+      "id": "120255078256830057"
+    },
+    "2": {
+      "name": "MSG | Winbro F50 | XanhLa | 60k",
+      "ads": {
+        "W01": {
+          "name": "MSG | Winbro F50 | XanhLa | V1",
+          "post_id": "693218564214489_1471824565163484",
+          "creative": "2276795419913156",
+          "id": "120255078270830057"
+        },
+        "W02": {
+          "name": "MSG | Winbro F50 | XanhLa | V2",
+          "post_id": "693218564214489_1471825895163351",
+          "creative": "1176194538231974",
+          "id": "120255078275620057"
+        }
+      },
+      "id": "120255078267140057"
+    },
+    "3": {
+      "name": "MSG | Winbro F50 | DoHong | 60k",
+      "ads": {
+        "W03": {
+          "name": "MSG | Winbro F50 | DoHong | V2",
+          "post_id": "693218564214489_1471826748496599",
+          "creative": "2394882484591086",
+          "id": "120255078280870057"
+        }
+      },
+      "id": "120255078276380057"
+    },
+    "4": {
+      "name": "MSG | Winbro Vapor16 | TrangCam | 60k",
+      "ads": {
+        "W04": {
+          "name": "MSG | Winbro Vapor16 | TrangCam | V1",
+          "post_id": "693218564214489_1471827301829877",
+          "creative": "1518465536815811",
+          "id": "120255078287110057"
+        },
+        "W05": {
+          "name": "MSG | Winbro Vapor16 | TrangCam | V2",
+          "post_id": "693218564214489_1471828101829797",
+          "creative": "28723602717341905",
+          "id": "120255078289750057"
+        }
+      },
+      "id": "120255078283490057"
+    },
+    "5": {
+      "name": "MSG | Winbro Vapor16 | TrangTim | 60k",
+      "ads": {
+        "W06": {
+          "name": "MSG | Winbro Vapor16 | TrangTim | V1",
+          "post_id": "693218564214489_1471828521829755",
+          "creative": "2235769870710920",
+          "id": "120255078291980057"
+        },
+        "W07": {
+          "name": "MSG | Winbro Vapor16 | TrangTim | V2",
+          "post_id": "693218564214489_1471829378496336",
+          "creative": "2410559243056076",
+          "id": "120255078293500057"
+        }
+      },
+      "id": "120255078290190057"
+    },
+    "6": {
+      "name": "MSG | XStars Vapor17 | TrangVang | 60k",
+      "ads": {
+        "V01": {
+          "name": "MSG | XStars Vapor17 | TrangVang | V1",
+          "post_id": "693218564214489_1471821911830416",
+          "creative": "2260988434482222",
+          "id": "120255078295510057"
+        },
+        "existing_693218564214489_1451611273851480": {
+          "name": "MSG | XStars Vapor17 | TrangVang | V2",
+          "post_id": "693218564214489_1451611273851480",
+          "creative": "1411589607477355",
+          "id": "120255078296210057"
+        }
+      },
+      "id": "120255078293550057"
+    },
+    "7": {
+      "name": "MSG | XStars Vapor17 | HongDen | 60k",
+      "ads": {
+        "V02": {
+          "name": "MSG | XStars Vapor17 | HongDen | V1",
+          "post_id": "693218564214489_1471822635163677",
+          "creative": "1453087356505812",
+          "id": "120255078297520057"
+        },
+        "existing_693218564214489_1451612587184682": {
+          "name": "MSG | XStars Vapor17 | HongDen | V2",
+          "post_id": "693218564214489_1451612587184682",
+          "creative": "4541571199391135",
+          "id": "120255078298330057"
+        }
+      },
+      "id": "120255078296290057"
+    },
+    "8": {
+      "name": "MSG | XStars Vapor17 | XanhNgoc | 60k",
+      "ads": {
+        "V03": {
+          "name": "MSG | XStars Vapor17 | XanhNgoc | V1",
+          "post_id": "693218564214489_1471823281830279",
+          "creative": "971418899173208",
+          "id": "120255078300230057"
+        },
+        "existing_693218564214489_1451613303851277": {
+          "name": "MSG | XStars Vapor17 | XanhNgoc | V2",
+          "post_id": "693218564214489_1451613303851277",
+          "creative": "2320685735159629",
+          "id": "120255078301140057"
+        }
+      },
+      "id": "120255078298420057"
+    },
+    "9": {
+      "name": "MSG | XStars Vapor17 | DoTrang | 60k",
+      "ads": {
+        "V04": {
+          "name": "MSG | XStars Vapor17 | DoTrang | V1",
+          "post_id": "693218564214489_1471823818496892",
+          "creative": "1177240868579883",
+          "id": "120255078303500057"
+        },
+        "existing_693218564214489_1451614123851195": {
+          "name": "MSG | XStars Vapor17 | DoTrang | V2",
+          "post_id": "693218564214489_1451614123851195",
+          "creative": "1103807479381174",
+          "id": "120255078304600057"
+        }
+      },
+      "id": "120255078301720057"
+    },
+    "10": {
+      "name": "MSG | Messi | DenVang | 60k",
+      "ads": {
+        "M01": {
+          "name": "MSG | Messi | DenVang | V3",
+          "post_id": "693218564214489_1471819341830673",
+          "creative": "1631061744885622",
+          "id": "120255078306310057"
+        },
+        "existing_693218564214489_1444202991258975": {
+          "name": "MSG | Messi | DenVang | V2",
+          "post_id": "693218564214489_1444202991258975",
+          "creative": "2551186645699374",
+          "id": "120255078306780057"
+        }
+      },
+      "id": "120255078305000057"
+    },
+    "11": {
+      "name": "MSG | Messi | XanhThanBac | 60k",
+      "ads": {
+        "M02": {
+          "name": "MSG | Messi | XanhThanBac | V3",
+          "post_id": "693218564214489_1471820101830597",
+          "creative": "1172346178734363",
+          "id": "120255078308330057"
+        },
+        "existing_693218564214489_1444200987925842": {
+          "name": "MSG | Messi | XanhThanBac | V2",
+          "post_id": "693218564214489_1444200987925842",
+          "creative": "4571854493056647",
+          "id": "120255078308900057"
+        }
+      },
+      "id": "120255078307140057"
+    },
+    "12": {
+      "name": "MSG | Messi | TrangDo | 60k",
+      "ads": {
+        "M03": {
+          "name": "MSG | Messi | TrangDo | V3",
+          "post_id": "693218564214489_1471820931830514",
+          "creative": "1001351739236465",
+          "id": "120255078310420057"
+        },
+        "existing_693218564214489_1444202004592407": {
+          "name": "MSG | Messi | TrangDo | V2",
+          "post_id": "693218564214489_1444202004592407",
+          "creative": "1877261133598209",
+          "id": "120255078310830057"
+        }
+      },
+      "id": "120255078309050057"
+    },
+    "13": {
+      "name": "MSG | Messi | BacDen | 60k",
+      "ads": {
+        "existing_693218564214489_1444205121258762": {
+          "name": "MSG | Messi | BacDen | V2",
+          "post_id": "693218564214489_1444205121258762",
+          "creative": "1064933649964636",
+          "id": "120255078311740057"
+        }
+      },
+      "id": "120255078310990057"
+    },
+    "14": {
+      "name": "MSG | Messi | XanhBac | 60k",
+      "ads": {
+        "existing_693218564214489_1444203941258880": {
+          "name": "MSG | Messi | XanhBac | V2",
+          "post_id": "693218564214489_1444203941258880",
+          "creative": "1513805260855107",
+          "id": "120255078312670057"
+        }
+      },
+      "id": "120255078312000057"
+    },
+    "15": {
+      "name": "MSG | Messi | TrangHong | 60k",
+      "ads": {
+        "existing_693218564214489_1451610047184936": {
+          "name": "MSG | Messi | TrangHong | V2",
+          "post_id": "693218564214489_1451610047184936",
+          "creative": "1129069346598146",
+          "id": "120255078313480057"
+        }
+      },
+      "id": "120255078312840057"
+    }
+  },
+  "campaign": "120255078256230057",
+  "verified_at": "2026-12-04T13:53:48+07:00",
+  "status": "PAUSED",
+  "objective": "OUTCOME_ENGAGEMENT",
+  "age_range": [
+    18,
+    44
+  ],
+  "audience": "nam, Việt Nam",
+  "daily_budget_total_vnd": 900000,
+  "adset_count": 15,
+  "ads_count": 27,
+  "verification": {
+    "api": "Meta Marketing API v24.0",
+    "messenger_cta_ads": 27,
+    "original_post_matches": 27,
+    "preview_feed": 27,
+    "preview_reels": 27,
+    "spend_and_impressions_at_readback": 0,
+    "messenger_ai_icebreaker_flag_ads": 27,
+    "messenger_questions_in_api_readback": 0,
+    "messenger_recommended_template_verified": false,
+    "ad_status": "PAUSED"
+  }
+}

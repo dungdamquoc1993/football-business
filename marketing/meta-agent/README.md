@@ -4,8 +4,8 @@
   trò chuyện, tư vấn, nhận đặt và chuyển việc cho Dũng. Giữ trong một file để
   đọc và dán trọn bộ.
 - [Product descriptions](product-descriptions.md): mô tả sản phẩm để dùng trong
-  danh mục của Meta Agent. Dùng cùng một mô tả cho mọi phối màu của một dòng
-  giày. Tên và ảnh từng sản phẩm dùng để phân biệt phối màu.
+  danh mục của Meta Agent. Với mỗi màu, dán nội dung dưới tiêu đề mang tên màu
+  đó. Các màu có cùng mô tả và tình trạng size nằm chung một tiêu đề.
 
 Giữ nội dung dán vào ô mô tả dưới 1.000 ký tự, tính cả khoảng trắng và xuống dòng,
 để sửa được trên điện thoại. Đặt danh sách size nhận đặt ở đầu, rồi đến các đặc

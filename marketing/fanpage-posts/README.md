@@ -3,8 +3,14 @@
 Mỗi đợt có một thư mục theo ngày. Marketing chỉ giữ text và metadata; ảnh nằm
 trong `photo-workshop/`, không thêm bản sao ảnh hoặc dữ liệu ảnh base64 vào đây.
 
+Dũng ưu tiên caption bán hàng ngắn. Mở bằng tình huống mua hoặc điều khách
+còn lăn tăn, rồi nêu giá, lợi ích khi mua và lời mời nhắn có mục đích. Ảnh
+đã cho khách thấy phối màu và chi tiết, nên chỉ nhắc đặc điểm ảnh khi nó
+giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12/2026.
+
 ## Mở bài gần đây
 
+- [04/12 — bộ nội dung cho kế hoạch ads 900k, Dũng tự đăng](2026-12-04-ads-900k/README.md).
 - [02/12 — 6 Reel Tiempo](2026-12-02/README.md).
 - [21/11 — 6 bài Tiempo và Messi](2026-11-21/README.md).
 - [15/11 — 6 bài Vapor và Messi trắng–hồng](2026-11-15/README.md).

@@ -196,3 +196,131 @@ Ads đã xác nhận đúng từng link pfbid Dũng gửi qua Page API:
 Hai campaign: Nhiều màu `120254476314060057`, Một màu `120254476321520057`; ad set Messenger tương ứng `120254476317410057` và `120254476340700057`. Tài khoản `814094494973387`.
 
 Log thử CTA/API, screenshot và bản đọc kiểm chứng local cũ đã dọn; ID và kết quả cần giữ nằm trong hồ sơ từng đợt. Không dùng snapshot paused ban đầu để suy rằng ads chưa từng chạy. Meta có thể dùng ID hiển thị riêng cho ads; chưa xác nhận gộp social proof với bài gốc.
+
+## Kết quả camp ảnh Tiempo 480k/ngày — 04/12/2026
+
+Đọc trực tiếp Meta Insights v24.0 lúc khoảng 10:24 giờ Việt Nam, kỳ từ
+29/11 lúc bắt đầu phân phối đến lần đọc 04/12. Camp
+`120254996793030057` còn đủ bốn nhóm ACTIVE, 120.000đ/ngày mỗi nhóm.
+Bài ảnh mới của trắng–vàng và xanh dương–bạc đã PAUSED, bài ảnh cũ của
+cả bốn nhóm vẫn ACTIVE. Chi tiêu dưới đây chưa cộng thuế, phí thẻ.
+
+| Nhóm | Chi tiêu | Lượt bắt đầu hội thoại Meta | Sự kiện tạo đơn Meta | Lượt mua chốt có tạo đơn trong Messenger |
+| --- | ---: | ---: | ---: | ---: |
+| Đỏ–đen | 614.192đ | 72 | 8 | 5 |
+| Xanh nhạt–chanh | 608.798đ | 59 | 6 | 4 |
+| Xanh dương–bạc | 590.744đ | 61 | 11 | 7 |
+| Trắng–vàng | 608.908đ | 68 | 7 | 5 |
+| Toàn camp | 2.422.642đ | 260 | 32 | 21 |
+
+Phân bổ trong từng nhóm, theo thứ tự **chi tiêu / hội thoại Meta / sự
+kiện tạo đơn Meta**:
+
+- Đỏ–đen: ảnh cũ 527.516đ / 65 / 8, ảnh mới 86.676đ / 7 / 0.
+- Xanh nhạt–chanh: ảnh cũ 575.726đ / 57 / 6, ảnh mới 33.072đ / 2 / 0.
+- Xanh dương–bạc: ảnh cũ 537.695đ / 59 / 10, ảnh mới 53.049đ / 2 / 1.
+- Trắng–vàng: ảnh cũ 566.943đ / 66 / 7, ảnh mới 41.965đ / 2 / 0.
+
+Ảnh cũ nhận 2.207.880đ và ảnh mới 214.762đ (8,9% tổng chi tiêu).
+Meta ghi 31 sự kiện tạo đơn ở ảnh cũ và 1 ở ảnh mới. Nhóm xanh
+dương–bạc có chi phí thấp nhất trên lượt mua chốt đối chiếu được
+(84.392đ), cả theo chỉ số sự kiện Meta (53.704đ).
+
+Đối chiếu Page `693218564214489`: 252 inbox duy nhất có referral tới
+tám ads. Đọc 25 hội thoại ứng viên theo tin thông báo tạo đơn, chuyển
+người xử lý hoặc intent đã xác nhận. Trong đó 23 thông báo tạo đơn thuộc
+21 lượt mua có khách chốt và có dấu vết tạo đơn. Hai thông báo lặp thuộc
+lượt mua đã tính. Số theo nhóm lấy theo quảng cáo dẫn hội thoại, có thể
+khác màu khách chọn. Số này là phần nhìn thấy qua nguồn đồng bộ, còn
+trạng thái giao và thu tiền chưa đối chiếu. Báo cáo Admin có 33 lượt
+intent liên quan và chưa có số đơn đã đối soát theo campaign. Có ít nhất
+một hồ sơ SaleNote đã xác minh khớp hội thoại và lượt mua khi rà riêng.
+
+Dũng nhớ giai đoạn chạy ảnh hiệu quả trước đó phân bổ Tiempo
+240.000đ/ngày, Messi 120.000đ/ngày và Vapor 120.000đ/ngày, có những ngày
+được cỡ chục đơn liên tục. Đây là kết quả theo ghi nhận của Dũng, chưa
+đối chiếu lại theo ngày. Dũng muốn xem kết quả hiện tại trước khi điều
+chỉnh và lưu ý bài ít được phân phối cần đủ ngân sách để đo hiệu quả.
+
+## Đối soát SaleNote và vận đơn camp ảnh — 04/12/2026
+
+Dũng yêu cầu dùng đơn thực tế qua SaleNote và vận đơn, bỏ chỉ số sự kiện
+tạo đơn Meta khi đánh giá. Kỳ từ 10:52:30 ngày 29/11, lúc bật camp ảnh,
+tới khoảng 10:32 ngày 04/12, giờ Việt Nam. Đã rà đủ 165 hồ sơ SaleNote,
+gồm 158 hồ sơ đóng. Chọn theo thời điểm khách chốt, ghép hồ sơ với
+referral Messenger và mã vận đơn đã liên kết. Đã làm mới 33 mã SuperAI
+đã biết liên quan đến kỳ rà. Meta chỉ dùng cho chi tiêu và lượt bắt
+đầu hội thoại. Chi tiêu chưa gồm thuế, phí thẻ.
+
+| Nguồn quảng cáo ảnh | Tiêu | Hội thoại | Chốt | Hãng đã nhận | Giao xong | Chi phí/đơn đã gửi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Đỏ trắng móc đen | 615.260đ | 72 | 5 | 5 | 1 | 123.052đ |
+| Trắng móc vàng | 609.320đ | 68 | 5 | 5 | 3 | 121.864đ |
+| Xanh nhạt móc chanh | 610.041đ | 59 | 4 | 4 | 0 | 152.510đ |
+| Xanh dương móc bạc | 591.886đ | 61 | 7 | 6 | 2 | 98.648đ |
+| Tổng camp ảnh | 2.426.507đ | 260 | 21 | 20 | 6 | 121.325đ |
+
+Camp ảnh có 12 kiện tiếp tục giao, 2 kiện khách đã yêu cầu hoàn
+(màu thực gửi đỏ–đen 1, xanh nhạt–chanh 1) và 1 lượt đã chốt rồi hủy
+trước giao. Hai kiện yêu cầu hoàn đều đã bàn giao cho hãng, chưa tính
+là giao xong. Đơn giao xong đọc trạng thái hãng, chưa đối chiếu tiền về.
+Số lượt chốt quy được camp ảnh theo ngày từ 29/11 đến 04/12 lần lượt là
+0, 8, 6, 5, 2, 0. Số đến giữa buổi sáng 04/12 có thể cập nhật tiếp.
+
+Theo màu thực gửi, 20 đơn camp ảnh gồm xanh nhạt–chanh 8, đỏ–đen 6,
+trắng–vàng 4, xanh dương–bạc 2. Trong 8 đơn xanh nhạt–chanh, 4 đến từ
+ads ảnh cùng màu, 3 từ ảnh xanh dương–bạc, 1 từ ảnh trắng–vàng.
+
+Toàn shop cùng kỳ chốt 31 đơn, gồm 30 Tiempo và 1 Vapor. Đã gửi 29 đơn,
+giao xong 12. Chốt/gửi/giao xong theo SKU thực tế: đỏ–đen 10/10/4,
+xanh nhạt–chanh 9/9/1, trắng–vàng 6/5/4, xanh dương–bạc 5/4/3,
+Vapor 1/1/0. Xanh nhạt–chanh còn thêm 1 kiện thay size thuộc lượt mua
+27/11, hãng đã nhận trong kỳ. Tổng thấy 10 kiện xanh nhạt–chanh đã gửi
+trong kỳ, trong đó 9 là đơn mới. Không cộng kiện thay size vào đơn mới.
+
+Khi cân nhắc chỉnh ngân sách đợt này, Dũng chọn so chi tiêu với số đơn hãng
+đã nhận theo nhóm quảng cáo dẫn khách vào. Chi phí trung bình dùng số
+đơn đã gửi làm mẫu số. Chênh lệch trong kỳ: camp ảnh 21 đơn chốt, 20 đã
+gửi. Toàn shop 31 đơn chốt, 29 đã gửi. Mười đơn ngoài camp ảnh gồm ba
+đơn có nguồn liên quan tới camp video (hai đã gửi) và bảy đơn có referral
+từ ads khác (đều đã gửi).
+
+Đối chiếu lại nguồn của bảy đơn ngoài hai camp Tiempo đang chạy: bốn
+hội thoại chỉ có ad Tiempo đỏ–đen cũ `120254658415980057`, một chỉ có
+ad Tiempo xanh nhạt–chanh cũ `120254658415990057`, một chỉ có ad Tiempo
+gom bốn màu `120252988888480732` trên tài khoản phụ, và một có đồng
+thời ad xanh nhạt–chanh cũ với Vapor hồng–đen `120252937286000732` trên
+tài khoản phụ. Sáu trong bảy có hội thoại từ trước lúc chuyển camp
+ảnh. Với đơn còn lại, referral chỉ về ad cũ, còn tin đã đồng bộ bắt
+đầu sau lúc chuyển. Hai ad Tiempo cũ dùng cùng post ID như hai ad
+ảnh cũ đỏ–đen/xanh nhạt–chanh trong camp 29/11, nhưng ad ID khác.
+Chưa có bằng chứng gắn lượt mua nào trong bảy đơn này với ad ID
+của camp 29/11 nên không cộng vào chi phí/đơn theo camp.
+
+Meta Insights theo ngày trên cả hai tài khoản xác nhận ngày 30/11 và
+01/12 chỉ camp ảnh 29/11 có chi tiêu. Từ 02/12 có thêm camp video.
+Ngày chuyển 29/11 còn ghi chi tiêu cho các camp cũ trên tài khoản chính.
+Tài khoản phụ không có chi tiêu từ 29/11 đến mốc đọc 04/12.
+
+## Giảm ngân sách camp ảnh xuống 240.000đ/ngày — 04/12/2026
+
+Dũng duyệt và giao áp dụng mức 240.000đ/ngày cho camp ảnh 120254996793030057.
+Đã ghi ngân sách từng nhóm trên Meta và đọc lại tại 2026-12-04T10:45:21+07:00, giờ Việt Nam.
+
+- Xanh dương móc bạc · ad set 120254996796320057 · 72.000đ/ngày.
+- Đỏ trắng móc đen · ad set 120254996793200057 · 65.000đ/ngày.
+- Trắng móc vàng · ad set 120254996798190057 · 55.000đ/ngày.
+- Xanh nhạt móc chanh · ad set 120254996795090057 · 48.000đ/ngày.
+
+Tổng đúng 240.000đ/ngày. Cả bốn nhóm ACTIVE, ngân sách đặt riêng từng
+nhóm và không có ngày kết thúc. Tên cũ trên Meta vẫn chứa mức 120k.
+Đã đọc lại camp video, hai nhóm đang chạy vẫn có tổng 120.000đ/ngày.
+Sau khoảng ba ngày, mốc đánh giá là chi phí trên mỗi đơn hãng đã nhận,
+đối chiếu số đơn theo nhóm quảng cáo nguồn. Điểm cộng từ ad cũ là giả
+định khi chia ngân sách đợt này, không đưa vào số đơn thực tế.
+
+Dũng giao đổi tên để khớp mức mới. Meta đã xác nhận lúc 2026-12-04T10:46:49+07:00:
+`YBDS | 2026-11-29 | Messenger Tiempo | 4 mau | 240k/ngay` và
+các tên nhóm `MSG | Tiempo | XanhBac | 72k`, `MSG | Tiempo | DoDen | 65k`,
+`MSG | Tiempo | TrangVang | 55k`, `MSG | Tiempo | XanhChanh | 48k`.
+Đối chiếu lại ngân sách, trạng thái và lịch sau thao tác đổi tên đạt.

@@ -1,0 +1,1421 @@
+{
+  "page_id": "693218564214489",
+  "status": "operator_posts_published_verified_campaign_pending",
+  "prepared_at": "2026-12-04T11:23:47+07:00",
+  "daily_group_budget_vnd": 60000,
+  "total_proposed_daily_budget_vnd": 900000,
+  "drafts": [
+    {
+      "id": "B01",
+      "title": "Bata trắng sọc xanh ngọc · V2",
+      "caption_file": "captions/B01.md",
+      "caption_sha256": "8628a25648c507fefbb2191eb4f91e60781fd9b9a967a34f57f9b856b7832f9c",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/01-hero-pair.png",
+          "sha256": "14ca353673d712ddfa71f667f2c2b6197c40f303d97ec474b6040e2080dd3afb"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/02-outside.png",
+          "sha256": "66ad4c1c34fac3a64b6bb8fac7e7294bcff4b1699c5b43751212092f93033153"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/03-top-pair.png",
+          "sha256": "af5b849eefa16680112d9358eb6584d9e326cb2dafaef667c63f2cb22cc2ff64"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/04-material-detail.png",
+          "sha256": "a5062cd321bbaafa1054789b62ea47b16c31e95fd0577e943e540318d144566d"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/05-outsole.png",
+          "sha256": "7a5a61f7a4561e57e9b012213a75e2d33353ffd75e6dba98a3bd4d406331f4eb"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/06-toe-front.png",
+          "sha256": "47c6728056cad3eec13a0351c3f6b48384379a1927a164bbdffcfa65688fab28"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/07-lacing-detail.png",
+          "sha256": "dca902f97cfdbd3d465891f3f1b2e5e864e963d99b8c90b0afd6de5bcd6876a7"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/08-rear-quarter.png",
+          "sha256": "4c5f497288eeef37170a3a82ffb48d3a404be94b527a651efb1921800fb62709"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471813661831241",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471813661831241",
+        "created_time": "2026-12-04T04:26:05+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 8,
+        "photo_ids_in_order": [
+          "1471812435164697",
+          "1471812458498028",
+          "1471812441831363",
+          "1471812611831346",
+          "1471812628498011",
+          "1471812658498008",
+          "1471813001831307",
+          "1471812981831309"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "B02",
+      "title": "Bata trắng sọc đỏ · V2",
+      "caption_file": "captions/B02.md",
+      "caption_sha256": "18813c8b97dba318064974a352f399dff5aea60984dd6fa4a3e56e9c862ed386",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/01-hero-pair.png",
+          "sha256": "a2adc6860ca120ecc21ef77f2e7df82f78e8b684c452a8a7efb26ae074d2b006"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/02-outside.png",
+          "sha256": "31f57fd05b67bdddd8cad3fdcc91c2cf3e4586c41898f00cbfb8a9d8b7f2e6a2"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/03-top-pair.png",
+          "sha256": "0d3f1369aa68d2d141d08c4f2b8376cfcbc5d0b747d789598829329498893372"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/04-material-detail.png",
+          "sha256": "867c38048adcae5efce87bceab2228237ffc5f85b89d66e20a70f3737473ecb5"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/05-outsole.png",
+          "sha256": "ec10d10a2bd74f93b554cde98a711ae05f2639faa2964a370c1b3bf1693d2875"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/06-toe-front.png",
+          "sha256": "bfac5b36de8db0ab8e679407d01c0be623822d71df3cf3b49de334e6dfdfaa12"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/07-lacing-detail.png",
+          "sha256": "4b9140639fad4a6615ce0abd81b98523a0dfcb333dbb932177dcecbf4ade39bb"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/08-side-seam-detail.png",
+          "sha256": "f03836bb58b941b5bc2c50c955b64ea0cdaef8edb1405003d6bd942ef370f2cd"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471814508497823",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471814508497823",
+        "created_time": "2026-12-04T04:26:34+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 8,
+        "photo_ids_in_order": [
+          "1471814008497873",
+          "1471813991831208",
+          "1471814015164539",
+          "1471814181831189",
+          "1471814195164521",
+          "1471814205164520",
+          "1471814398497834",
+          "1471814381831169"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "B03",
+      "title": "Bata trắng bạc · V2",
+      "caption_file": "captions/B03.md",
+      "caption_sha256": "7d6c71ac98a86379223955754a92437e33555e79844e28829c33913c14311ffa",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/01-hero-pair.png",
+          "sha256": "ea0a200589ec55f93f2b060f12b41b5235d7cd686700c8422d6dcdef34d03e35"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/02-outside.png",
+          "sha256": "720dee819c76b9e14afddfd53506869e2465a84a970d1c5d65efdc7c4181b313"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/03-top-pair.png",
+          "sha256": "e90bcbb093ac590413172c0873851e3c6dd9d0be1fc485fc7d0d767a2c13fb24"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/04-material-detail.png",
+          "sha256": "d680a727cb65f3f16675687764e4f8bcacdf353dc6543bda1e44fec582e76e1e"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/05-outsole.png",
+          "sha256": "982351be8ad8e6008ba230fa1a3c6d7088429803e7b146a8354c9583a56ab768"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/06-toe-front.png",
+          "sha256": "bc7d98724d5be20e897de4990b5e72372be15b870eaa855290b841d9cae8533b"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/07-lacing-detail.png",
+          "sha256": "3414dd896b1c8e8840f246c7f7306a46af208b86871d8967a36ac06b8cebe558"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v2/08-side-seam-detail.png",
+          "sha256": "fdb6741bf9969488d77509d1ccc3ffbbccc2e1146791a555593f1ca80d57f846"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471815451831062",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471815451831062",
+        "created_time": "2026-12-04T04:27:08+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 8,
+        "photo_ids_in_order": [
+          "1471814791831128",
+          "1471814768497797",
+          "1471814801831127",
+          "1471815051831102",
+          "1471815108497763",
+          "1471815115164429",
+          "1471815248497749",
+          "1471815305164410"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "W01",
+      "title": "Winbro F50 xanh lá sọc đen · V1",
+      "caption_file": "captions/W01.md",
+      "caption_sha256": "9914b4a13faeaba37a8e32472698e59af3a0ea689cefb517a4cb84aa70c49ad4",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/01-than-ngang.png",
+          "sha256": "a0d32eb1bc87d2e31e5efde2c801e46c7db3dccb325b9571fd0598f66ee2ff5f"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/02-doi-goc-cheo.png",
+          "sha256": "d6525da0d1388c0be600ed257e2891452b26ceeb6000b08f2142cda5bbfc5398"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/03-doi-lo-de.png",
+          "sha256": "713a2565ccded2828cd6a02fa5ca1a92dbe50de6438273f5b2b6b05c0a76bb8b"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/04-can-than.png",
+          "sha256": "6035779277093b0415333bbe63a13794d32de9bc6ac92cb4748f340be2db1f5d"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471824565163484",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471824565163484",
+        "created_time": "2026-12-04T04:34:49+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 4,
+        "photo_ids_in_order": [
+          "1471824255163515",
+          "1471824241830183",
+          "1471824248496849",
+          "1471824421830165"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "W02",
+      "title": "Winbro F50 xanh lá sọc đen · V2",
+      "caption_file": "captions/W02.md",
+      "caption_sha256": "b2e2061038686936ee32fa14bb171995ad9c7ab524a01a6158e66111f59054de",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/01-green-IMG_3124-imagegen-v01.png",
+          "sha256": "d37272613ca96e2ee1429f089e99b4092c628033e8ed066cd4c4e88829a369c4"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/02-green-IMG_3116-side-profile-wide-a-imagegen-v01.png",
+          "sha256": "ea49ca64100ef32e50652a31407f43486c41aac5abe2e23e025104e0558090e2"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/03-green-IMG_3117-straight-front-a-imagegen-v01.png",
+          "sha256": "ac524af0d3e7a97c6a5f1dfb723b6fbf765af0e121f39c360723fe5262e60dd5"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/04-green-IMG_3118-straight-heel-a-imagegen-v01.png",
+          "sha256": "0beefec46d4af726809e0f75c3be3312a80d4139807388b2370d150a92fb0e49"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/05-green-IMG_3119-full-outsole-a-imagegen-v01.png",
+          "sha256": "f1e2cd95294e8a76767568c76e91ccf257638acbf561142d4d61f0641ee80f2c"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/06-green-IMG_3120-single-overhead-a-imagegen-v01.png",
+          "sha256": "218fc81a843976cdfd7f64ba2b797fd88979f4442aa43b1d4cc9701ff3262b06"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/07-green-IMG_3121-side-profile-close-a-imagegen-v01.png",
+          "sha256": "916128df1c081e7c32b4faaad68109f90731602fe1c67ea46f942869b3a1d8ca"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/08-green-IMG_3122-forefoot-detail-a-imagegen-v01.png",
+          "sha256": "08d9035059275d9ed1686bb5840a4f70fa7d17a77fc408c52ac9b0fe108b7db5"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/09-green-IMG_3123-overhead-pair-a-imagegen-v01.png",
+          "sha256": "3ad130a065872138c6e30f7c25e0cef7c478e37791088cfc89a973938b15a4ce"
+        },
+        {
+          "order": 10,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/10-green-IMG_3125-upper-and-outsole-parallel-a-imagegen-v01.png",
+          "sha256": "5879ca897bad6290018189030c59e762642c350c59cb822ce38329141e16fe1c"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471825895163351",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471825895163351",
+        "created_time": "2026-12-04T04:35:50+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 10,
+        "photo_ids_in_order": [
+          "1471825335163407",
+          "1471825295163411",
+          "1471825301830077",
+          "1471825278496746",
+          "1471825568496717",
+          "1471825631830044",
+          "1471825651830042",
+          "1471825341830073",
+          "1471825308496743",
+          "1471825775163363"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "W03",
+      "title": "Winbro F50 đỏ hồng sọc đen · V2",
+      "caption_file": "captions/W03.md",
+      "caption_sha256": "8d15b0c3901fb8233aa623ad96e989f6f882267db8c19bc2c28758cf7a74b017",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/01-red-IMG_3114-upper-and-outsole-crossed-imagegen-v01.png",
+          "sha256": "67a3f8f3d04dc0226d970f9855307ba88ed2ced969e5594dbda434b690a2db22"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/02-red-IMG_3106-side-profile-wide-imagegen-v01.png",
+          "sha256": "195feb26ec026880e641bced86a0c4aa65e53fd7911008c81ca6760f29c0d548"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/03-red-IMG_3107-straight-front-imagegen-v01.png",
+          "sha256": "99369e3a75e23420bfb74856b0647f030a9d9ffeb03382c0226a9c8bc7d11131"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/04-red-IMG_3108-straight-heel-imagegen-v01.png",
+          "sha256": "a55ccf57b5ea912c1da6ff2619cad539255d1b1287269171892b842400c43a53"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/05-red-IMG_3109-single-overhead-imagegen-v01.png",
+          "sha256": "a362fab26f2d68771ddb01c5e35cd7b4235371841394e3d27f3a278f746fdd0c"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/06-red-IMG_3110-full-outsole-imagegen-v01.png",
+          "sha256": "64dba04064e5b9fed48965bf0422b25548f8e3240f6b43a99fab25bdd43c3925"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/07-red-IMG_3111-side-profile-close-imagegen-v01.png",
+          "sha256": "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/08-red-IMG_3112-forefoot-detail-imagegen-v01.png",
+          "sha256": "c8903fe25d35a2ef4fdbd5b375d8e6154707027c254b4118e10e0a1b0fce7afd"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/09-red-IMG_3113-overhead-pair-imagegen-v01.png",
+          "sha256": "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382"
+        },
+        {
+          "order": 10,
+          "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/10-red-IMG_3115-upper-and-outsole-parallel-imagegen-v01.png",
+          "sha256": "af624f093087a29cfe5950bade1f30e759536cbe8c8a1c17aeb00cc33d7dfbae"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471826748496599",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471826748496599",
+        "created_time": "2026-12-04T04:36:13+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 10,
+        "photo_ids_in_order": [
+          "1471826248496649",
+          "1471826278496646",
+          "1471826191829988",
+          "1471826208496653",
+          "1471826451829962",
+          "1471826515163289",
+          "1471826548496619",
+          "1471826221829985",
+          "1471826215163319",
+          "1471826648496609"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "W04",
+      "title": "Winbro Mercurial Vapor 16 trắng cam đế xanh · V1",
+      "caption_file": "captions/W04.md",
+      "caption_sha256": "fce79a7de5b162077a5f69151c284c85927151746009de22a9be60d291ee3357",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/01-than-ngang.png",
+          "sha256": "6879993b666e467902ac31dbbcaf79c79688e37b073d3658863aea1bb8865ea3"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/02-doi-goc-cheo.png",
+          "sha256": "63b859f9e59e3c39b4f402e1db11ab4ecce7c3944b82f7cd4352b171557fbd3b"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/03-doi-lo-de.png",
+          "sha256": "c9b34214d61ba4515a09aec89fcef1774ee77ea428fd650a6b40b626a8af56d8"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/04-can-than.png",
+          "sha256": "2fcab49b4c4d3314fa660bbcf7bff19de5b87d66030bc39867ad7278978f3ec6"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471827301829877",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471827301829877",
+        "created_time": "2026-12-04T04:36:34+0000",
+        "observed_at": "2026-12-04T11:46:41+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 4,
+        "photo_ids_in_order": [
+          "1471826875163253",
+          "1471826881829919",
+          "1471826888496585",
+          "1471827041829903"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal.",
+        "caption_edit": {
+          "operation_id": "f70ab2d2-7771-41d4-8013-a8805531ceff",
+          "caption_matches": true,
+          "messenger_cta_unchanged": true,
+          "photo_ids_and_order_unchanged": true,
+          "permalink_unchanged": true
+        }
+      },
+      "caption_history": [
+        {
+          "caption_file": "caption-variants/W04-truoc-cap-nhat-co-thun.md",
+          "caption_sha256": "b722b372963aba615c6d6de000205b4df21da73d70a52db2c6deaf9abdfd6dcb",
+          "observed_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "title": "Winbro Mercurial Vapor 16 trắng cam đế xanh · V2",
+      "caption_file": "captions/W05.md",
+      "caption_sha256": "63d32a4d5a94843e112a853c7fc37df03e5f6e485d5796ae2f6b3a78fbd99f71",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/01-IMG_3104-crossed-pair-imagegen-v01.png",
+          "sha256": "8a4e233e58066cb486305b7ef8d72647da3a76a2efae36da75618764404858e9"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/02-IMG_3094-side-wide-imagegen-v01.png",
+          "sha256": "20a19607adc0ee5aeea596d887f2ca8a8e5db18c12328376351f6d0c0ffea461"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/03-IMG_3095-front-imagegen-v01.png",
+          "sha256": "125b8df8e883db73fedc0550d917b8d0555dc7cfe5db79a972c95cb43e8dfcd9"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/04-IMG_3097-heel-imagegen-v01.png",
+          "sha256": "0668a6be35ae15a310605f1fba5351073a9c57de09c98a993b7197e46bd0cfed"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/05-IMG_3098-single-overhead-imagegen-v01.png",
+          "sha256": "0d1514c4a5fd2db385008a7d9128d8a98050b0e8a35e2255b25729f300237606"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/06-IMG_3099-side-close-imagegen-v01.png",
+          "sha256": "e9a13fbfb0a9b611a3fa153eeca06193b3b4d74d15b9b48ba72cd7a45596226d"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/07-IMG_3100-forefoot-detail-imagegen-v01.png",
+          "sha256": "e20e47c810bb7c1c9b43af225a9686b5cdeddf63bbaca143736d8028f85e45c8"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/08-IMG_3101-full-outsole-imagegen-v01.png",
+          "sha256": "3de280882ff5def6f7eb1183cfbf4b775685d2e040fa2251f75f6f570d1631c9"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/09-IMG_3102-overhead-pair-imagegen-v01.png",
+          "sha256": "64bb35b3f6b7537663843c7e8ae55e71ca4f44c4623e8a1a5556c9f5434f1279"
+        },
+        {
+          "order": 10,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/10-IMG_3105-parallel-pair-imagegen-v01.png",
+          "sha256": "3774bc21c82c8db1a22edd411858b00fa307e6d63b1f1703328cb2903a347152"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471828101829797",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471828101829797",
+        "created_time": "2026-12-04T04:37:03+0000",
+        "observed_at": "2026-12-04T11:46:41+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 10,
+        "photo_ids_in_order": [
+          "1471827545163186",
+          "1471827558496518",
+          "1471827551829852",
+          "1471827591829848",
+          "1471827535163187",
+          "1471827858496488",
+          "1471827581829849",
+          "1471827871829820",
+          "1471827905163150",
+          "1471827898496484"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal.",
+        "caption_edit": {
+          "operation_id": "c59732b6-3fb7-4275-a2ed-a87dea457e45",
+          "caption_matches": true,
+          "messenger_cta_unchanged": true,
+          "photo_ids_and_order_unchanged": true,
+          "permalink_unchanged": true
+        }
+      },
+      "caption_history": [
+        {
+          "caption_file": "caption-variants/W05-truoc-cap-nhat-co-thun.md",
+          "caption_sha256": "d3f3c653554846acd71e75c67aba0697877e6d92fcc78f013541d994cacff87a",
+          "observed_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "title": "Winbro Mercurial Vapor 16 trắng móc tím đế xanh · V1",
+      "caption_file": "captions/W06.md",
+      "caption_sha256": "f461b5ddc854638bf947837a4bb48952a90c7b8cc3af36d467edb84f8b75298d",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/01-than-ngang.png",
+          "sha256": "6a043d4ffa4eef4484d925450d27001b3add50d7664bb201f7d6733131f5c7e5"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/02-doi-goc-cheo.png",
+          "sha256": "1849f1e32fa681fb4c255bc9ce77fd0b3d0647937215f275e0d2f9b9edf2f7bb"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/03-doi-lo-de.png",
+          "sha256": "667af4323d19b5ce2932d8f3f196b5db7d828016ff110cacb2d5eb7ea90ee882"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/04-can-than.png",
+          "sha256": "16accfcc66bf1e05189940dcebaee65072e37e60702cc2cc8e7925822539f5fc"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471828521829755",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471828521829755",
+        "created_time": "2026-12-04T04:37:25+0000",
+        "observed_at": "2026-12-04T11:46:41+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 4,
+        "photo_ids_in_order": [
+          "1471828285163112",
+          "1471828271829780",
+          "1471828278496446",
+          "1471828301829777"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal.",
+        "caption_edit": {
+          "operation_id": "986d575a-9273-4f1a-9a07-112ef2818cdd",
+          "caption_matches": true,
+          "messenger_cta_unchanged": true,
+          "photo_ids_and_order_unchanged": true,
+          "permalink_unchanged": true
+        }
+      },
+      "caption_history": [
+        {
+          "caption_file": "caption-variants/W06-truoc-cap-nhat-co-thun.md",
+          "caption_sha256": "a375a90188aa22cdb19b63c7fe920b97ed45a216a6ec0d15efb58e34321fed3c",
+          "observed_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "title": "Winbro Mercurial Vapor 16 trắng móc tím đế xanh · V2",
+      "caption_file": "captions/W07.md",
+      "caption_sha256": "fb52b318da8f6b00680295ebdd60a95ed6a2df99cd673a379c13aa1ba2ffa13a",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/01-IMG_3092-crossed-pair-imagegen-v01.png",
+          "sha256": "84bd9e81b2b2bdc6b5e548a8662df0a7aedb504174a38a43a0161f7b21119df4"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/02-IMG_3083-side-wide-imagegen-v01.png",
+          "sha256": "4bc9f250019da2250072fec2e81f18e6690b51c86bfbff68762891760dbe094a"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/03-IMG_3084-front-imagegen-v01.png",
+          "sha256": "1dc1423434aa263aaeda945584bb0d2a52b58661e10429b0525ff732fbef2877"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/04-IMG_3085-heel-imagegen-v01.png",
+          "sha256": "8e5f241b5ca7d7d38663515381c5e37c9a790971cc51147da1a3c74180590478"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/05-IMG_3086-side-close-imagegen-v01.png",
+          "sha256": "94bb71a1dadaf12a8f13763a0bb1e235b387c610d53eaeba27fb9470a433c146"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/06-IMG_3087-single-overhead-imagegen-v01.png",
+          "sha256": "cea8b55aeac9feb14663512dcc05826031b2b7d883e210c89b7be833d4bfa0c9"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/07-IMG_3088-full-outsole-imagegen-v01.png",
+          "sha256": "1311bd0a4a9fad16ca44e8124a2acc3ac86d1af840793ae836e7397e91e4dd94"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/08-IMG_3089-forefoot-detail-imagegen-v01.png",
+          "sha256": "904243b5d3b8fc1da9cec3e9d8f7c03cb739f3db38c97e521f261cf44856fb9c"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/09-IMG_3090-overhead-pair-imagegen-v01.png",
+          "sha256": "48909b5ee96ab8cd675190130e632e6a40e1453fa756974e295f81d67ea2e1cf"
+        },
+        {
+          "order": 10,
+          "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/10-IMG_3093-parallel-pair-imagegen-v01.png",
+          "sha256": "debe0ba5396ea6ea885dd39f4e45515ea3ad816a38455ada7ccba273875e4708"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471829378496336",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471829378496336",
+        "created_time": "2026-12-04T04:37:54+0000",
+        "observed_at": "2026-12-04T11:46:41+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 10,
+        "photo_ids_in_order": [
+          "1471828808496393",
+          "1471828815163059",
+          "1471828795163061",
+          "1471829131829694",
+          "1471828898496384",
+          "1471829148496359",
+          "1471829178496356",
+          "1471828845163056",
+          "1471828828496391",
+          "1471829311829676"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal.",
+        "caption_edit": {
+          "operation_id": "807a39c0-051e-4647-9a66-c2d9daa124ba",
+          "caption_matches": true,
+          "messenger_cta_unchanged": true,
+          "photo_ids_and_order_unchanged": true,
+          "permalink_unchanged": true
+        }
+      },
+      "caption_history": [
+        {
+          "caption_file": "caption-variants/W07-truoc-cap-nhat-co-thun.md",
+          "caption_sha256": "9c5c3cf4bb73cff5f2a0714a862ef5336626bdb24e4af07ee535a84a4f4cbaae",
+          "observed_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "title": "XStars Vapor trắng vàng · V1",
+      "caption_file": "captions/V01.md",
+      "caption_sha256": "33c837a97fc8cc497c8ea0de99beeb20c682ae130ebf8733428ad84ccc152903",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/01-mat-ngoai.png",
+          "sha256": "6f99283ce1a2bff402b2ecab91c0c915752a7181f40c0316171e827ad5e3a92e"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/02-mat-trong.png",
+          "sha256": "4e1261fc55a32ee554d27f6f79d1d0ed2e1aaef2938fa98e926b21a7eda463b1"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/03-doi-goc-cheo.png",
+          "sha256": "98e34a28b58458eb46ed9a2fea2b9693c021f0a934b547f10679fd47a7d0251b"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/04-nhin-tu-tren.png",
+          "sha256": "0f2f3082295518aae71b9b0a9ef5e8aa338cfdfad965c3404a2c9d29cb112fec"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/05-doi-lo-de.png",
+          "sha256": "20f8554088b54d49ce10cd444f2510373831a5f698b380f76f69d0b2211ea6ce"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471821911830416",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471821911830416",
+        "created_time": "2026-12-04T04:32:40+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 5,
+        "photo_ids_in_order": [
+          "1471821521830455",
+          "1471821515163789",
+          "1471821568497117",
+          "1471821535163787",
+          "1471821545163786"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "V02",
+      "title": "XStars Vapor hồng đen · V1",
+      "caption_file": "captions/V02.md",
+      "caption_sha256": "644b84335c6aae64227c2aa3c36b24eec2e38cdb3639bc197f2fe5f3a9719c4a",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/01-mat-ngoai.png",
+          "sha256": "7f083eb8301afd9ffbf4aad412af1ee6cce6ee29e34eb8831d8a6ea0fbf2c595"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/02-mat-trong.png",
+          "sha256": "5f3bad376374ab613afc51ed38b09ce770cfcc7521218ac35e16ddc70f4641d8"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/03-doi-goc-cheo.png",
+          "sha256": "b997aba106b84070da2e9dce940acaa8fa3204ad882fa5db65016943bbe6c5d7"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/04-nhin-tu-tren.png",
+          "sha256": "1d3d9535165f05c59e2de4dfe7e5c1fe479654fdeb020a0fd949d212a1dfadf2"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/05-doi-lo-de.png",
+          "sha256": "d343a9051c8f00fd564116a521a9352bd49955c1bb2f76b4ee454a3fbf9cfbdc"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471822635163677",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471822635163677",
+        "created_time": "2026-12-04T04:33:13+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 5,
+        "photo_ids_in_order": [
+          "1471822315163709",
+          "1471822298497044",
+          "1471822321830375",
+          "1471822328497041",
+          "1471822335163707"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "V03",
+      "title": "XStars Vapor xanh ngọc tím · V1",
+      "caption_file": "captions/V03.md",
+      "caption_sha256": "44c1a5c0db28a1632e9868a3cf45e71728ad672b3951011f442c56aadba06ee3",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/01-mat-ngoai.png",
+          "sha256": "17955cf9923dae5450ce53246af5de2ed0c6739da02120209357c1a3eb342977"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/02-mat-trong.png",
+          "sha256": "cd66db83473f9d7185ec21c46b6817f31f5c571fcb1bceb4699a0c5c13030d7e"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/03-doi-goc-cheo.png",
+          "sha256": "73c0314eb68ce38dcee8187b55497c79c0a5df74b2f7ba83247185408e926c30"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/04-nhin-tu-tren.png",
+          "sha256": "c3780debe1fa2f1db2d741c670f120cb8a01caaab9bbed303e6140e09aec2feb"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/05-doi-lo-de.png",
+          "sha256": "fe4da53facd7d64b8c4bed3abf00b5e960010e7f6ad8b55b9f639a16a08ae67c"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471823281830279",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471823281830279",
+        "created_time": "2026-12-04T04:33:46+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 5,
+        "photo_ids_in_order": [
+          "1471822968496977",
+          "1471822931830314",
+          "1471822975163643",
+          "1471822955163645",
+          "1471822948496979"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "V04",
+      "title": "XStars Vapor đỏ trắng · V1",
+      "caption_file": "captions/V04.md",
+      "caption_sha256": "4c9b36dab1708f8949871f450e7e86f5ba4993c97eba04eda223a7d34181de20",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/01-mat-ngoai.png",
+          "sha256": "0247fd96444e6f60bbdb5f4ed819dc4f00b1332db555dfacc5e72b33a6cb759e"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/02-mat-trong.png",
+          "sha256": "5d09a1b488ab32bcdec6924d386154601b638798ed487cc2660b099d1bf9b8ac"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/03-doi-goc-cheo.png",
+          "sha256": "b0ab7d59c899cfc79be521c49da5ca4ff4044a534b4febafb4109bdc601a4ee1"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/04-nhin-tu-tren.png",
+          "sha256": "b8f86fb275065245006158b92d691dda6f5b9a1938d6c7dd81301b2247ace94a"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/05-doi-lo-de.png",
+          "sha256": "ab917ea66a24e1abe2cad97804e53b6553412e6ec6928e35004d39dd36514557"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471823818496892",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471823818496892",
+        "created_time": "2026-12-04T04:34:08+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 5,
+        "photo_ids_in_order": [
+          "1471823565163584",
+          "1471823521830255",
+          "1471823541830253",
+          "1471823558496918",
+          "1471823551830252"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "M01",
+      "title": "XStars Messi đen vàng sọc cam · V3",
+      "caption_file": "captions/M01.md",
+      "caption_sha256": "b10be895ae83be6d8c887331fd8dcc8350714e59f858bb1777284f5257c38e9e",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/01-pair-top-v02.png",
+          "sha256": "5f17c69e661ee2d70bfc409521bd0168af4c3a6f839d63f5a3c2b95d83b79064"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/02-outer-silhouette-v01.png",
+          "sha256": "eb010916ee8f5864dbac8f7e96cb597a1087cc6d672379e6f23632ebdc94c98e"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/03-inner-side-v01.png",
+          "sha256": "634dbf33c12416bcb47250f25812a00f067559dd2178ab25e12e8c0261b2dc8f"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/04-sole-and-upper-v01.png",
+          "sha256": "300f3ae20b9eb89ea7e2380f6623742d9f1d2a6c9c6da1d86d22485e81f50368"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/05-full-sole-v01.png",
+          "sha256": "a1410c98f95187f8ef60736949a3886928c84046fe217660cff9d919f658a209"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/06-heel-v01.png",
+          "sha256": "c6d0ed205810460a029c5cff9ea7a93c1ca58003459ee483b7de4dafb95c8774"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/07-toe-detail-v01.png",
+          "sha256": "418efc7f366d979346c4e1208d82949d8037433a0160cc2e96494ef240d7cf12"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/08-tongue-collar-v01.png",
+          "sha256": "bf49173d223962ff819bcf518e6c506eb79880b4240ee36f6a1665545332d33d"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471819341830673",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471819341830673",
+        "created_time": "2026-12-04T04:30:56+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 8,
+        "photo_ids_in_order": [
+          "1471816508497623",
+          "1471816468497627",
+          "1471816451830962",
+          "1471816441830963",
+          "1471816475164293",
+          "1471816845164256",
+          "1471816515164289",
+          "1471816831830924"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "M02",
+      "title": "XStars Messi xanh than bạc sọc cam · V3",
+      "caption_file": "captions/M02.md",
+      "caption_sha256": "4d66c85c08118d4b6aa1abbada48074bad604483f9ae3a23f70977920ecdd270",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/01-pair-top-v01.png",
+          "sha256": "de17a793908ad828f027b517571233fccfc063a64d7ece8a601573c45da7f81a"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/02-outer-silhouette-v01.png",
+          "sha256": "d58640647ace1bf7777dee493d0852f4751d7743c0bde615c0b57e86083fe9bf"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/03-inner-side-v01.png",
+          "sha256": "89f5ecef5afe912d2c4dbb58737d045e04ed13dd710cc6dccba5ff1c5956c992"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/04-sole-and-upper-v01.png",
+          "sha256": "c3f72ed34683804d46c69d3f76a0b50688c1a2a304a7898f180092ff232a0976"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/05-full-sole-v01.png",
+          "sha256": "b271d1a092552627210e4038125ad050202000fefef0140585c39198e9c6e19d"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/06-heel-v01.png",
+          "sha256": "6347e9ac971cc600f1de4754446fa8be2a72bd280471886e41ca6d79bcef75df"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/07-toe-detail-v01.png",
+          "sha256": "fc5db03508a62088f0657deefb7a83d7ab03794391f72ae4503650e3cbd6cceb"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/08-tongue-collar-v01.png",
+          "sha256": "87eac0bcad44b145cd1eb672f2bd8d308595d6a4c84b15f80b9b817b1dfdef84"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471820101830597",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471820101830597",
+        "created_time": "2026-12-04T04:31:27+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 8,
+        "photo_ids_in_order": [
+          "1471819601830647",
+          "1471819595163981",
+          "1471819588497315",
+          "1471819818497292",
+          "1471819578497316",
+          "1471819825163958",
+          "1471819841830623",
+          "1471820011830606"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    },
+    {
+      "id": "M03",
+      "title": "XStars Messi trắng đỏ · V3",
+      "caption_file": "captions/M03.md",
+      "caption_sha256": "31c9a7ba7c3c63a99bcac8560c9d2d308bcbca51f072ea346d2f83bdbd9d47c6",
+      "publication_status": "published_verified",
+      "image_order_basis": "approved_ready_folder_filename_order",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/01-pair-top-v01.png",
+          "sha256": "10e15dd99f7f1899f5c02d132b5e6d0de3165c026e158023cd618598b8d63dca"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/02-outer-silhouette-v01.png",
+          "sha256": "dccf065ae725c4fed75d529046136ed2cc7bdf6b62ac5380172cef597a46f39c"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/03-inner-side-v01.png",
+          "sha256": "119bbebb53f692f2a6039240dddf49dcc5374a6e6194b584d5192b496cb24a96"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/04-sole-and-upper-v01.png",
+          "sha256": "c35d73f136dbf5612a73c010b6f621e3624e131ab25f59b58b4cffd92887d6fa"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/05-full-sole-v01.png",
+          "sha256": "763d1935b4293d6efb45fb5a25c77dfe109dc4ddd38ef4b4285a17d906b05b2c"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/06-heel-v01.png",
+          "sha256": "a5b90bcf038db3b22dc832e34854d1fe148f055837ebca78cf0118adfa2417c8"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/07-toe-detail-v01.png",
+          "sha256": "585f389769ba4a13cefbb48e2c86794f58f9d8f5f95b14ac5e8c16a97e494c22"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/08-tongue-collar-v01.png",
+          "sha256": "412e1967b99497c3b8a8c6a9e8a03b2d1b9bfddcd35565964772a3d8e2bb32fe"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "post_id": "693218564214489_1471820931830514",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1471820931830514",
+        "created_time": "2026-12-04T04:31:54+0000",
+        "observed_at": "2026-12-04T11:40:24+07:00",
+        "source": "live_Meta_Page_via_facebook_get_post",
+        "published_by": "operator",
+        "call_to_action": "MESSAGE_PAGE",
+        "caption_matches": true,
+        "image_count": 8,
+        "photo_ids_in_order": [
+          "1471820288497245",
+          "1471820311830576",
+          "1471820278497246",
+          "1471820441830563",
+          "1471820468497227",
+          "1471820505163890",
+          "1471820631830544",
+          "1471820651830542"
+        ],
+        "image_verification": "Every Meta thumbnail matched the prepared local image at its recorded ordinal."
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Bata · gộp 3 màu",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "existing_posts": []
+    },
+    {
+      "name": "Winbro F50 · Xanh lá sọc đen",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "W01",
+        "W02"
+      ],
+      "existing_posts": []
+    },
+    {
+      "name": "Winbro F50 · Đỏ hồng sọc đen",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "W03"
+      ],
+      "existing_posts": []
+    },
+    {
+      "name": "Winbro Mercurial Vapor 16 · Trắng cam đế xanh",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "W04",
+        "W05"
+      ],
+      "existing_posts": []
+    },
+    {
+      "name": "Winbro Mercurial Vapor 16 · Trắng móc tím đế xanh",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "W06",
+        "W07"
+      ],
+      "existing_posts": []
+    },
+    {
+      "name": "XStars Vapor · Trắng vàng",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "V01"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1451611273851480",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1451611273851480",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Vapor · Hồng đen",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "V02"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1451612587184682",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1451612587184682",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Vapor · Xanh ngọc tím",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "V03"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1451613303851277",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1451613303851277",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Vapor · Đỏ trắng",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "V04"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1451614123851195",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1451614123851195",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Messi · Đen vàng sọc cam",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "M01"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1444202991258975",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1444202991258975",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Messi · Xanh than bạc sọc cam",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "M02"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1444200987925842",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1444200987925842",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Messi · Trắng đỏ",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [
+        "M03"
+      ],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1444202004592407",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1444202004592407",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Messi · Bạc sọc đen",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1444205121258762",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1444205121258762",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Messi · Xanh bạc sọc đen",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1444203941258880",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1444203941258880",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    },
+    {
+      "name": "XStars Messi · Trắng hồng",
+      "daily_budget_vnd": 60000,
+      "draft_ids": [],
+      "existing_posts": [
+        {
+          "post_id": "693218564214489_1451610047184936",
+          "permalink": "https://www.facebook.com/1036915915321020/posts/1451610047184936",
+          "version": "V2",
+          "verified_status": "published",
+          "verified_cta_type": "MESSAGE_PAGE",
+          "verified_at": "2026-12-04T11:40:24+07:00"
+        }
+      ]
+    }
+  ]
+}

@@ -64,3 +64,40 @@ AI Tiempo Dũng đã làm, [mô tả sản phẩm dùng khi tư vấn](../../met
 và [chính sách bán hàng](../../../handbook/chinh_sach_ban_hang.md). Dũng tự tải
 lên rồi gửi link Drive và yêu cầu video qua Zalo. Đơn vị nhận việc chịu trách
 nhiệm đề xuất kịch bản và sản xuất video theo kịch bản duyệt.
+
+## Đo lần đầu — 04/12/2026
+
+Meta Marketing API v24.0, đọc khoảng 10:15 giờ Việt Nam. Kỳ từ lúc
+bắt đầu chạy 02/12 đến thời điểm đọc 04/12. Tổng campaign là **282.689đ**
+chi tiêu phân phối, **19 lượt bắt đầu hội thoại** (14.878đ/lượt) và
+**5 sự kiện tạo đơn Messenger** theo Meta. Chi tiêu theo ngày lần lượt là
+38.599đ, 199.739đ và 44.351đ. Ngày 04/12 đang chạy dở. Chi tiêu chưa cộng
+thuế và phí thẻ.
+
+| Reel | Chi tiêu | Hội thoại Meta | Sự kiện tạo đơn Meta | Đơn thấy trong Messenger | Trạng thái Meta |
+| --- | ---: | ---: | ---: | ---: | --- |
+| T01 Trắng vàng trên sân | 10.563đ | 2 | 0 | 0 | ACTIVE |
+| T02 Trắng vàng cận cảnh | 65.587đ | 7 | 3 | 2 | ACTIVE |
+| T03 Xanh nhạt móc chanh trên sân | 7.043đ | 1 | 0 | 0 | ACTIVE |
+| T04 Xanh nhạt móc chanh cận cảnh | 57.288đ | 2 | 0 | 0 | PAUSED |
+| T05 Đỏ móc đen | 80.377đ | 7 | 2 | 1 | ACTIVE |
+| T06 Xanh dương móc bạc | 61.831đ | 0 | 0 | 0 | PAUSED |
+
+Đã đọc tin trong kỳ của 20 hội thoại duy nhất có referral tới sáu ad.
+Thấy **3 lượt khách chốt và có thông báo shop tạo đơn trong Messenger**.
+Trong ba lượt này, một đơn T02 khớp hồ sơ xác nhận SaleNote ở thời điểm rà.
+Admin trả ba intent liên quan T02 và chưa có số đơn đã đối soát cho campaign.
+Hai sự kiện tạo đơn còn lại trên Meta chưa ghép được với đơn riêng trong
+nguồn Messenger đã đồng bộ. Số hội thoại của Meta và số inbox có referral
+là hai chỉ số theo phạm vi khác nhau. Dùng 19 lượt Meta chia cho 3 đơn
+thấy được thì khoảng 6,3 hội thoại/đơn và 94.230đ tiền ads/đơn. Phép
+tính theo 5 sự kiện Meta là 3,8 hội thoại/sự kiện và 56.538đ/sự kiện.
+Chưa đối soát giao thành công. Lượt này chỉ đọc và ghi kết quả kiểm tra.
+
+## Ngân sách sau khi Dũng giảm — 04/12/2026
+
+Dũng báo đã giảm một nửa ngân sách hoạt động của camp video. Đọc lại
+Meta khoảng 10:24 giờ Việt Nam xác nhận còn hai nhóm đỏ–đen và trắng–vàng
+ACTIVE, 60.000đ/ngày mỗi nhóm, tổng 120.000đ/ngày. Nhóm xanh nhạt–chanh và
+xanh dương–bạc đã tạm dừng. Trắng–vàng còn cả T01 và T02, đỏ–đen còn T05.
+[Kết quả camp ảnh 480k/ngày cùng lượt rà](../2026-11-21-chuyen-tai-khoan/README.md#kết-quả-camp-ảnh-tiempo-480kngày--04122026).
