@@ -4,7 +4,7 @@ Dũng chọn thu gọn nhập hàng, ưu tiên bù size cho mẫu đang bán. Ho
 
 ## Đợt quảng cáo đầu tháng 12
 
-- **Camp ngoài Tiempo 900.000đ/ngày** tiếp tục theo [mốc 3, 5 và 7 ngày đã chốt](marketing/ads/2026-12-04-900k-ngoai-tiempo/checkpoints.md). Kết quả dùng để chọn mẫu giữ và chọn mẫu lên phương án xả.
+- **Camp ngoài Tiempo 900.000đ/ngày** tiếp tục theo [mốc 3, 5 và 7 ngày đã chốt](../../marketing/ads/2026-12-04-900k-ngoai-tiempo/checkpoints.md). Kết quả dùng để chọn mẫu giữ và chọn mẫu lên phương án xả.
 - **Cuối tuần 05–06/12**, Dũng rà đơn thật của camp tin nhắn video AI hiện tại vào thứ Bảy và cân nhắc tắt nếu không ra đơn. Dũng tự làm thêm bốn video cho bốn màu Tiempo và dự kiến chạy camp 320.000đ/ngày, 80.000đ cho mỗi màu, ba creative mỗi màu gồm ảnh và video AI. Sau khi bật, để chạy tới mốc nghiệm thu. Chi tiết ráp ba creative mỗi màu sẽ chốt khi có bài sử dụng.
 - **Video AI thuê ngoài** đang đặt làm, dự kiến tối đa ba video có thể về vào Chủ nhật 06/12. Dũng tiếp tục phần tự làm song song. Video nhận được sẽ thử trong camp riêng, rà ngày 3 rồi ngày 5–7 tính từ khi camp phân phối. Ngân sách camp thuê ngoài chưa được Dũng chốt.
 

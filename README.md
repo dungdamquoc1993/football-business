@@ -27,7 +27,6 @@ bằng skills + MCP. Chưa có quyết định đưa toàn bộ tài liệu ho�
 
 ## Mở theo việc
 
-- **Hướng kinh doanh đang thử:** [Kế hoạch kiểm chứng 04/12](ke-hoach-kiem-chung-2026-12-04.md) ghi đợt ads, quy trình video và livestream, mở sàn và điều kiện thu hồi vốn.
 - **Sổ tay kinh doanh:** [Chính sách bán hàng](handbook/chinh_sach_ban_hang.md), [Chính sách giá](handbook/chinh_sach_gia.md), [Quy trình làm việc hằng ngày và phát sinh](handbook/quy_trinh_lam_viec.md). Hiện Dũng vận hành toàn bộ; quy trình chia theo đầu việc để có thể bàn giao về sau.
 - **Meta Agent:** [hướng dẫn và mô tả sản phẩm](marketing/meta-agent/README.md).
 - **Vận hành qua nhiều hệ thống:** [skill vận hành shop](.agents/skills/shop-operations/SKILL.md)
