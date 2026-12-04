@@ -1,0 +1,58 @@
+{
+  "review_id": "WINBRO-F50-LEGACY-V02",
+  "recorded_at": "2026-12-04T09:09:13+07:00",
+  "status": "pending_user_review",
+  "folder": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02",
+  "comparison": {
+    "path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/00-compare-legacy-imagegen-higgsfield.jpg",
+    "sha256": "b7038867520cbfbedf116d0230e33617237df5449b4a520c35672d4a46d9224d",
+    "dimensions": [
+      3092,
+      1117
+    ]
+  },
+  "columns": [
+    {
+      "label": "03 Legacy",
+      "source_asset_id": "SRC-0059",
+      "file": {
+        "path": "photo-workshop/02-REVIEW/winbro/f50-legacy-comparison-v02/01-legacy-03-doi-lo-de.png",
+        "sha256": "713a2565ccded2828cd6a02fa5ca1a92dbe50de6438273f5b2b6b05c0a76bb8b",
+        "dimensions": [
+          1254,
+          1254
+        ]
+      }
+    },
+    {
+      "label": "ImageGen",
+      "image_id": "IMG-WINBRO-20261204-OA-3124"
+    },
+    {
+      "label": "Higgsfield GPT Image 2.6 Sunburst",
+      "image_id": "IMG-WINBRO-20261204-HF-3124"
+    }
+  ],
+  "published_assets": [],
+  "retired_preview_paths": [
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/light-retouch-v01/01-hero-pair.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/01-top-pair-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/02-side-profile-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/03-straight-front-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/04-upper-and-outsole-pair-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/05-full-outsole-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/06-straight-heel-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/07-forefoot-detail-v01.png",
+    "photo-workshop/02-REVIEW/winbro/turquoise-green/higgsfield-v01/08-laces-and-collar-v01.png",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-03-winbro-light-retouch/comparison-img-3124-higgsfield-v01.jpg"
+  ],
+  "higgsfield": {
+    "initial_requested_model": "nano_banana_pro",
+    "actual_initial_model": "nano_banana_2",
+    "review_model": "gpt_image_2_6",
+    "initial_batch_quoted_credits": 20,
+    "review_batch_quoted_credits": 20,
+    "observed_balance_before": 478.41,
+    "observed_balance_after": 438.41
+  }
+}

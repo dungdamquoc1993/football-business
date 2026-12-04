@@ -15,4 +15,12 @@ Each set includes two side views, a straight front view, a straight heel view, a
 
 Dũng selected F50 green (IMG_3116–IMG_3125) for review. The existing built-in ImageGen pilot and the Higgsfield Seedream 5.5 pilot both use IMG_3124. The Higgsfield review has eight 2048 × 2048 PNGs on a matte light gray background. IMG_3117 supplies a straight front view alongside the clearer side profile IMG_3121. The other three color sets await the user’s choice of workflow.
 
-[Higgsfield review](../../../02-REVIEW/winbro/turquoise-green/higgsfield-v01/) and [IMG_3124 comparison](comparison-img-3124-higgsfield-v01.jpg). Prompts, image hashes and provider job IDs are in runs.jsonl.
+The first review and comparison were retired at Dũng's request on 2026-12-04. Their prompts, image hashes and provider job IDs remain in runs.jsonl.
+
+## F50 legacy-style comparison — 2026-12-04
+
+Dũng requested the brighter classic look of the legacy supplier-photo edit for all F50 samples and noted that the legacy set had generated orders. This is a user observation. The prior review excluded IMG_3116 and IMG_3125. This revision covers all ten green captures with the built-in ImageGen and a matched Higgsfield workflow, plus a ten-view built-in ImageGen legacy set for the red F50 sample from the same shoot. The two white samples are a different design.
+
+Use SRC-0059, the exact WB13 `03-doi-lo-de.png`, for studio background, lighting and tonal reference. Use the original captures for construction, the actual colorway and each pose. Both new green edits in the three-way comparison use IMG_3124. The legacy photograph uses a different arrangement. Model choice and publication approval are pending Dũng's review.
+
+[Active comparison folder](../../../02-REVIEW/winbro/f50-legacy-comparison-v02/) and [comparison record](review-v02.json).
