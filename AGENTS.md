@@ -7,7 +7,7 @@ Phân biệt dữ kiện, giả định, đề xuất và quyết định của 
 
 ## Nguồn đúng theo việc
 
-- Lịch thử bán đa kênh và điều kiện quyết định tiếp hay dừng: [kế hoạch kiểm chứng 04/12](.agents/notes/ke-hoach-kiem-chung-2026-12-04.md).
+- Lịch thử bán đa kênh và điều kiện quyết định tiếp hay dừng: [kế hoạch kiểm chứng 04/12](handbook/ke-hoach-kiem-chung-2026-12-04.md).
 - Ba tài liệu nền tảng là `handbook/chinh_sach_ban_hang.md` (điều kiện bán), `handbook/quy_trinh_lam_viec.md` (checklist vận hành và xử lý phát sinh) và `marketing/meta-agent/instructions.md` (hướng dẫn AI Meta). Đọc phần liên quan khi sửa chính sách, quy trình hoặc prompt và giữ nhất quán giữa ba tài liệu. Hiện Dũng tự vận hành toàn bộ, các đầu việc được tổ chức để có thể bàn giao về sau.
 - Quét hằng ngày, sổ ý định mua/ads, đợt gửi hoặc đối chiếu kho và tiền qua nhiều hệ thống: `.agents/skills/shop-operations/SKILL.md`.
 - Lập kế hoạch nhập hàng: `.agents/skills/weekly-replenishment/SKILL.md`.
