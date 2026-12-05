@@ -40,6 +40,7 @@ bằng skills + MCP. Chưa có quyết định đưa toàn bộ tài liệu ho�
 - **Nhà cung cấp:** [suppliers](suppliers/README.md) — báo giá, ghi chú sản phẩm và điều khoản xưởng. Sản phẩm và tồn hiện hành tra Admin MCP.
 - **Bài Facebook:** [fanpage-posts](marketing/fanpage-posts/README.md) — caption, metadata và lịch sử từng đợt; ảnh tra workshop.
 - **Quảng cáo và nhận diện:** [ads](marketing/ads/README.md), [logo và ảnh bìa](marketing/nhan-dien/README.md).
+- **Prompt và lịch sử video AI:** [Thư viện prompt](marketing/prompt-library/README.md) ghi prompt, đầu vào, bản render và nhận xét theo từng đợt.
 - **Messenger và Facebook:** [skill Facebook](.agents/skills/facebook-workspace/SKILL.md).
 - **Hồ sơ công việc:** [skill SaleNote](.agents/skills/salenote-workspace/SKILL.md).
 - **Catalog, kho và thu chi:** [skill Admin](.agents/skills/admin-workspace/SKILL.md).

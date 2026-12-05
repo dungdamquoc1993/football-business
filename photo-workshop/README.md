@@ -8,6 +8,8 @@ Drop new photos in **01-INBOX** → review in **02-REVIEW** → use approved ima
 - **03-READY/By-campaign:** Frozen campaign selections.
 - **04-WORKSPACE:** Canonical originals, job briefs, prompts, runs, approvals, release and Admin upload records.
 
+2026-12-05: **Tiempo 8 UGC unboxing videos, four colors**. [Local video folder](03-READY/By-product/xstars-tiempo-8/videos/2026-12-05-ugc-unboxing/) and [prompt, references and video notes](../marketing/prompt-library/2026-12-05-tiempo-unboxing.md).
+
 Latest release — 2026-12-04: **Tiempo 8 V4, 4 colors / 36 approved white-background images**. See the four `-v4` folders under [Ready images](03-READY/By-product/xstars-tiempo-8). Release records cover [red-black and sky-blue-lime](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/release-v4-white-background-01.json) and [white-gold and royal-blue-silver](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background-02/release-v4-white-background-02.json). The [first V4 release record](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/release-v4-01.json) links to the retained gray-background images. V1–V3 are retained alongside V4.
 
 2026-11-21: **Tiempo 8, 4 colors / 36 approved images**. [Ready images](03-READY/By-product/xstars-tiempo-8) and [release record](04-WORKSPACE/jobs/2026-11-21-tiempo-8-studio-pilot/release-v01.json).

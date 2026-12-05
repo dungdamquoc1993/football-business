@@ -88,3 +88,10 @@ yeubongdashop-runtime/
 *.[tT][iI][fF]
 *.[tT][iI][fF][fF]
 *.[wW][eE][bB][pP]
+
+# Local video sources and renders
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[mM][4][vV]
+*.[mM][kK][vV]

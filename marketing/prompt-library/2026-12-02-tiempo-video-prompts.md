@@ -2,6 +2,8 @@
 
 Nguồn nguyên văn: bản JSON xuất từ [Dùng Genjutsu thay sản phẩm](https://chatgpt.com/c/6b0f9e1c-8be4-83ec-b3fa-f5fbc0f8e89c).
 
+[Đối chiếu sáu clip với prompt, Reel đã đăng và nhận xét hình ảnh](README.md#02122026--sáu-video-tiempo-gửi-đối-tác).
+
 ## White Gold · Seedance 2.5 · The Ritual
 
 Bản art direction cuối trong chat.
