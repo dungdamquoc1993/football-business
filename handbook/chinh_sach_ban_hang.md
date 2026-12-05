@@ -1,8 +1,9 @@
 # Chính sách bán hàng — Yêu Bóng Đá Shop
 
-Cập nhật ngày 23/11/2026.
+Cập nhật ngày 05/12/2026.
 
 - **Phí giao hàng** — Freeship đơn giày toàn quốc. Giao gấp hoặc giao trong ngày nội thành Hà Nội cần xác nhận riêng thời gian và phí.
+- **Size nhận đặt** — Shop chỉ nhận các size trong danh mục của đúng mẫu và màu. Bata size 46 nằm ngoài danh mục, shop không bán hoặc nhận đặt làm riêng size này.
 - **Kiểm tra hàng** — Khách được kiểm tra trước khi nhận. Hỗ trợ thử giày khi khách yêu cầu cụ thể, mang tất khi thử để giữ giày sạch.
 - **Bảo hành** — Bảo hành đổi mới trong vòng 3 tháng với lỗi như bung hoặc bật đế, sau khi shop kiểm tra và xác nhận lỗi.
 - **Đổi size** — Hỗ trợ đổi khi nhận không vừa. Phí ship đổi do không vừa là 16.000đ theo phương án đã thống nhất với khách.
