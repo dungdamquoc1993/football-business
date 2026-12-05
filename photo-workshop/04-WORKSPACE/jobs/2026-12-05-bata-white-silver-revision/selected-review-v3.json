@@ -1,5 +1,5 @@
 {
-  "status": "released",
+  "status": "released_with_temporary_selection",
   "product": "xstars-bata-air-zoom",
   "color": "white-silver",
   "comparison": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/v3/00-before-after.jpg",
@@ -13,7 +13,9 @@
       "prior_sha256": "ea0a200589ec55f93f2b060f12b41b5235d7cd686700c8422d6dcdef34d03e35",
       "prior_image_id": "IMG-bata-white-silver-complete-v01-01-hero-pair",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/01-hero-pair.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/01-hero-pair.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/01-hero-pair.png",
+      "status": "in_temporary_selection",
+      "current_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/01-hero-pair.png"
     },
     {
       "slot": "02-outside",
@@ -24,7 +26,9 @@
       "prior_sha256": "720dee819c76b9e14afddfd53506869e2465a84a970d1c5d65efdc7c4181b313",
       "prior_image_id": "IMG-bata-white-silver-complete-v01-02-outside",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/02-outside.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/02-outside.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/02-outside.png",
+      "status": "in_temporary_selection",
+      "current_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/02-outside.png"
     },
     {
       "slot": "03-top-pair",
@@ -35,7 +39,9 @@
       "prior_sha256": "e90bcbb093ac590413172c0873851e3c6dd9d0be1fc485fc7d0d767a2c13fb24",
       "prior_image_id": "IMG-bata-white-silver-complete-v01-03-top-pair",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/03-top-pair.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/03-top-pair.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/03-top-pair.png",
+      "status": "withdrawn_from_ready",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/review-history/v3-withdrawn/03-top-pair.png"
     },
     {
       "slot": "04-material-detail",
@@ -46,7 +52,9 @@
       "prior_sha256": "d680a727cb65f3f16675687764e4f8bcacdf353dc6543bda1e44fec582e76e1e",
       "prior_image_id": "IMG-bata-white-silver-complete-v01-04-material-detail",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/04-material-detail.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/04-material-detail.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/04-material-detail.png",
+      "status": "in_temporary_selection",
+      "current_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/04-material-detail.png"
     },
     {
       "slot": "05-outsole",
@@ -57,7 +65,9 @@
       "prior_sha256": "982351be8ad8e6008ba230fa1a3c6d7088429803e7b146a8354c9583a56ab768",
       "prior_image_id": "IMG-bata-white-silver-corrected-v02-05-outsole",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/05-outsole.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/05-outsole.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/05-outsole.png",
+      "status": "withdrawn_from_ready",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/review-history/v3-withdrawn/05-outsole.png"
     },
     {
       "slot": "06-toe-front",
@@ -68,7 +78,9 @@
       "prior_sha256": "bc7d98724d5be20e897de4990b5e72372be15b870eaa855290b841d9cae8533b",
       "prior_image_id": "IMG-bata-white-silver-corrected-v02-06-toe-front",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/06-toe-front.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/06-toe-front.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/06-toe-front.png",
+      "status": "in_temporary_selection",
+      "current_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/03-toe-front.png"
     },
     {
       "slot": "07-lacing-detail",
@@ -79,7 +91,9 @@
       "prior_sha256": "3414dd896b1c8e8840f246c7f7306a46af208b86871d8967a36ac06b8cebe558",
       "prior_image_id": "IMG-bata-white-silver-corrected-v02-07-lacing-detail",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/07-lacing-detail.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/07-lacing-detail.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/07-lacing-detail.png",
+      "status": "withdrawn_from_ready",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/review-history/v3-withdrawn/07-lacing-detail.png"
     },
     {
       "slot": "08-side-seam-detail",
@@ -90,10 +104,13 @@
       "prior_sha256": "fdb6741bf9969488d77509d1ccc3ffbbccc2e1146791a555593f1ca80d57f846",
       "prior_image_id": "IMG-bata-white-silver-corrected-v02-08-side-seam-detail",
       "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/08-side-seam-detail.png",
-      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/08-side-seam-detail.png"
+      "retained_prior_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/retained-releases/2026-11-08-12-colors-v01/white-silver-v2/08-side-seam-detail.png",
+      "status": "withdrawn_from_ready",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/review-history/v3-withdrawn/08-side-seam-detail.png"
     }
   ],
   "approval_reference": "dung-chat-2026-12-05-bata-white-silver-v3",
   "release_id": "2026-12-05-bata-white-silver-v3",
-  "comparison_status": "reproducible_review_derivative_removed"
+  "comparison_status": "reproducible_review_derivative_removed",
+  "working_selection_reference": "dung-chat-2026-12-05-bata-white-silver-v3-prune"
 }
