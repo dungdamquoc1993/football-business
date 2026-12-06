@@ -6,17 +6,17 @@ chứa phần chữ để sao chép vào bài. Giá 398.066đ/đôi đối chi�
 
 ## Ảnh v4
 
-- [A01 — Đỏ trắng móc đen](captions/A01.md).
-- [A02 — Trắng móc vàng](captions/A02.md).
-- [A03 — Xanh dương móc bạc](captions/A03.md).
-- [A04 — Xanh nhạt móc chanh](captions/A04.md).
+- [Đỏ trắng móc đen](captions/do-trang-moc-den-anh-v4.md).
+- [Trắng móc vàng](captions/trang-moc-vang-anh-v4.md).
+- [Xanh dương móc bạc](captions/xanh-duong-moc-bac-anh-v4.md).
+- [Xanh nhạt móc chanh](captions/xanh-nhat-moc-chanh-anh-v4.md).
 
 ## Reel unbox
 
-- [V01 — Đỏ trắng móc đen](captions/V01.md).
-- [V02 — Trắng móc vàng](captions/V02.md).
-- [V03 — Xanh dương móc bạc](captions/V03.md).
-- [V04 — Xanh nhạt móc chanh](captions/V04.md).
+- [Đỏ trắng móc đen](captions/do-trang-moc-den-reel-unbox.md).
+- [Trắng móc vàng](captions/trang-moc-vang-reel-unbox.md).
+- [Xanh dương móc bạc](captions/xanh-duong-moc-bac-reel-unbox.md).
+- [Xanh nhạt móc chanh](captions/xanh-nhat-moc-chanh-reel-unbox.md).
 
 [Nguồn bốn bộ ảnh v4 và bốn clip](../../prompt-library/2026-12-05-tiempo-unboxing.md#ảnh-tham-chiếu-và-bốn-bản-bàn-giao).
 Hồ sơ nguồn ghi vị trí dấu Nike do AI sinh trên hộp của clip xanh nhạt móc chanh.
