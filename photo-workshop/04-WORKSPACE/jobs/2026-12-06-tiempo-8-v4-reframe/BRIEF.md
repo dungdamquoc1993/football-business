@@ -1,17 +1,19 @@
-# Tiempo 8 V4 square framing review
+# Tiempo 8 V4 square framing release
 
 Dung requested consistent placement and scale across the V4 Facebook photo
 albums and selected direct cropping and centering of the 36 existing files.
-The reviewed inputs are the two approved white-background V4 releases from
-December 4. The outputs are separate posting copies under `02-REVIEW`.
+The inputs are the two approved white-background V4 releases from December 4.
+On December 6, Dung approved replacing the V4 sets at their existing paths.
+The [release record](release-v4-reframed.json) maps each current file to the
+retained previous image and its checksum. The review copies and contact sheet
+were removed after verification.
 
-## Review files
+## Current V4 files
 
-- [All four colors at a glance](../../../02-REVIEW/xstars-tiempo-8/v4-reframed/preview-all-colors.png).
-- [Red, white and black](../../../02-REVIEW/xstars-tiempo-8/v4-reframed/red-black/).
-- [White and gold](../../../02-REVIEW/xstars-tiempo-8/v4-reframed/white-gold/).
-- [Royal blue and silver](../../../02-REVIEW/xstars-tiempo-8/v4-reframed/royal-blue-silver/).
-- [Sky blue and lime](../../../02-REVIEW/xstars-tiempo-8/v4-reframed/sky-blue-lime/).
+- [Red, white and black](../../../03-READY/By-product/xstars-tiempo-8/red-black-v4/).
+- [White and gold](../../../03-READY/By-product/xstars-tiempo-8/white-gold-v4/).
+- [Royal blue and silver](../../../03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/).
+- [Sky blue and lime](../../../03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/).
 
 Each color has nine 1254 × 1254 PNGs in original 01–09 order. Full-product
 views use about 84% of the frame along the longest product axis. Heel-only

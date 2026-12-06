@@ -6,7 +6,7 @@ chứa phần chữ để sao chép vào bài. Giá 398.066đ/đôi đối chi�
 
 ## Ảnh v4
 
-[Bộ ảnh v4 đã căn lại khung vuông cho cả bốn màu](../../../photo-workshop/04-WORKSPACE/jobs/2026-12-06-tiempo-8-v4-reframe/BRIEF.md).
+[Bốn bộ ảnh V4 trong thư mục chính, đã căn lại khung vuông](../../../photo-workshop/04-WORKSPACE/jobs/2026-12-06-tiempo-8-v4-reframe/BRIEF.md#current-v4-files).
 
 - [Đỏ trắng móc đen](captions/do-trang-moc-den-anh-v4.md).
 - [Trắng móc vàng](captions/trang-moc-vang-anh-v4.md).
