@@ -50,3 +50,5 @@ Hai cột Vapor ghi tay “trắng” và “xanh” được đối chiếu v�
 Dũng xác nhận xưởng đã báo hết 2 đôi xanh dương móc bạc size 43. Số chốt và thực nhận đều là 23 đôi. Dũng đã thanh toán tiền hàng 4.600.000đ cho 23 đôi, tương ứng 200.000đ/đôi.
 
 Đã kiểm tra phiếu nhập Admin `XSTARS-20261202-NHAN-20261206-23DOI` (ID `119a800c-f030-542a-8772-c1ec8c805803`). Phiếu gồm 23 đôi, tiền hàng 4.600.000đ, cước riêng chưa ghi nhận. Đã tạo bốn SKU size 45 và ghi tồn đầu 0 theo xác nhận của Dũng (phiếu kiểm ID `0b11889f-460b-5847-9edb-bde4a5a9c2b4`). Sau nhập, mỗi màu size 45 có 1 đôi.
+
+Phiếu chi tiền hàng đã ghi và kiểm tra trong Admin (ID `cb03b07c-6feb-57b9-943b-b313cb8a212c`), ngày 06/12 theo ngày Dũng xác nhận đã trả.
