@@ -47,4 +47,6 @@ Hai cột Vapor ghi tay “trắng” và “xanh” được đối chiếu v�
 
 Ảnh bảng kiểm của Dũng ghi 23 đôi. [Đơn gửi xưởng ngày 02/12/2026](../../outputs/nhap-tiempo-20261202/don-dat-xuong-tiempo-8-25-doi.xlsx) ghi 25 đôi (lượt Admin `f3d3c3f4-b9d9-4d9c-9b97-21ea16eb6c0b`). Chênh lệch duy nhất là **Tiempo 8 xanh dương, móc bạc size 43**, đặt 2 đôi, ảnh kiểm ghi 0. Xanh dương kiểm được 3/5 đôi. Đỏ trắng móc đen (12/12), xanh nhạt trắng móc chanh (1/1) và trắng móc vàng (7/7) khớp từng size. Bốn màu đều có đủ 1 đôi size 45.
 
-Chưa có xác nhận của xưởng về 2 đôi size 43 còn thiếu.
+Dũng xác nhận xưởng đã báo hết 2 đôi xanh dương móc bạc size 43. Số chốt và thực nhận đều là 23 đôi. Dũng đã thanh toán tiền hàng 4.600.000đ cho 23 đôi, tương ứng 200.000đ/đôi.
+
+Đã kiểm tra phiếu nhập Admin `XSTARS-20261202-NHAN-20261206-23DOI` (ID `119a800c-f030-542a-8772-c1ec8c805803`). Phiếu gồm 23 đôi, tiền hàng 4.600.000đ, cước riêng chưa ghi nhận. Đã tạo bốn SKU size 45 và ghi tồn đầu 0 theo xác nhận của Dũng (phiếu kiểm ID `0b11889f-460b-5847-9edb-bde4a5a9c2b4`). Sau nhập, mỗi màu size 45 có 1 đôi.
