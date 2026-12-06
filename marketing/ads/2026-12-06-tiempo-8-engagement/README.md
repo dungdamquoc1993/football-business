@@ -1,5 +1,30 @@
 # Tương tác Tiempo 8 V4 và Reel — 06/12/2026
 
+## Bật camp Messenger Tiempo 8 — 07/12/2026
+
+> Bật camp Messenger Tiempo 8 theo hồ sơ bàn giao ngày 07/12, dùng token Meta.
+
+- Dùng `META_ADS_USER_ACCESS_TOKEN` trên tài khoản chính `814094494973387`,
+  Page `693218564214489`. Kiểm tra Meta để tránh dựng trùng nếu camp đã có.
+- Một camp tối ưu **hội thoại Messenger**. Bốn nhóm đỏ trắng móc đen, trắng
+  móc vàng, xanh dương móc bạc và xanh nhạt móc chanh. Đặt ngân sách ở cấp
+  nhóm, **80.000đ/ngày mỗi màu**, tổng **320.000đ/ngày**, tắt chia sẻ ngân
+  sách. Dùng lại đúng [tám ID bài Page](../../fanpage-posts/2026-12-06-tiempo-8/posts.json),
+  mỗi nhóm một album V4 và một Reel mới.
+- Mặc định lấy tệp, vị trí hiển thị, cửa sổ ghi nhận và mẫu mở chat đã
+  dùng ở [camp Messenger Tiempo gần nhất](../2026-12-02-tiempo-video/README.md#dựng-và-bật-campaign-messenger--0212)
+  làm nguồn. Đọc lại cấu hình trên Meta, kiểm đủ tám ID bài và nút Gửi tin
+  nhắn đúng về Messenger của Page trước khi bật.
+- Camp tương tác kết thúc theo lịch lúc **10:23 ngày 07/12, giờ Việt Nam**.
+  Có thể dựng trước để Meta xét duyệt. Đặt giờ phân phối của Messenger từ
+  10:23 trở đi. Nếu giao việc sau mốc đó, đọc lại trạng thái camp tương
+  tác rồi bật camp Messenger ngay khi đã xác minh cấu hình. Camp Messenger
+  chạy liên tục, rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
+- Đọc lại Meta sau khi bật, lưu ID và trạng thái vào hồ sơ ads, rồi đồng bộ
+  ánh xạ tám quảng cáo sang Admin.
+
+## Camp tương tác đã bật — 06/12/2026
+
 Dũng giao dùng token Meta Ads để chạy tương tác cho tám bài đã đăng. Meta
 từ chối mức 20.000đ/nhóm vì ngân sách tối thiểu 25.975đ. Dũng chốt mức
 26.000đ riêng cho mỗi nhóm, tổng 104.000đ trong 24 giờ.
@@ -10,10 +35,9 @@ từ chối mức 20.000đ/nhóm vì ngân sách tối thiểu 25.975đ. Dũng c
 - Bốn nhóm theo màu. Mỗi nhóm dùng đúng hai bài Page hiện có, một album V4
   và một Reel. Tối ưu tương tác bài viết, đặt nam 18–44 tại Việt Nam, vị trí
   Facebook Feed và Reels. [Đối chiếu bài Page và 36 ảnh](../../fanpage-posts/2026-12-06-tiempo-8/posts.json).
-- Sau khi bật, Meta xác nhận campaign và cả bốn nhóm `ACTIVE`. Lần đọc gần
-  nhất có một quảng cáo `ACTIVE` và bảy quảng cáo `PENDING_REVIEW`. Thời
-  điểm này trước giờ bắt đầu đã đặt. [Cấu hình và trạng thái Meta](deployment.json).
+- Sau khi bật, bản kiểm tra lúc lưu cấu hình ghi một quảng cáo `ACTIVE`
+  và bảy quảng cáo `PENDING_REVIEW`. Đọc lại lúc 10:16 xác nhận campaign,
+  bốn nhóm và cả tám quảng cáo đều `ACTIVE`, trước giờ bắt đầu đã đặt.
+  [Bản ghi cấu hình lúc bật](deployment.json).
 - Đã lưu tám ánh xạ bài Page–ad–ad set–campaign trong Admin. Bản dựng thử
   `120255104152480057` đã được chuyển sang `ARCHIVED` khi camp chính hoàn tất.
-
-Camp Messenger 320.000đ/ngày vẫn thuộc kế hoạch lượt sau.
