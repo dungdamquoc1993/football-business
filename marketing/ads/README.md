@@ -15,6 +15,21 @@ Dũng tự tắt ads nếu kết quả không hiệu quả. Mốc ba ngày hoặ
 khác là thời điểm đọc kết quả, không phải lịch dừng. Khi tạo, sao chép hoặc
 sửa ad set, đọc lại Meta để xác nhận lịch chạy không có ngày kết thúc.
 
+## Nguồn so sánh khi chuẩn bị camp Tiempo 8 — 06/12/2026
+
+Đọc trực tiếp Meta Marketing API khoảng 09:19 giờ Việt Nam ngày 06/12.
+Camp ảnh 29/11 `120254996793030057` và camp Reel 02/12
+`120255047103160057` đều có trạng thái `PAUSED` ở cấp campaign.
+
+Insights cấp ad của camp ảnh trong kỳ 02–06/12 tới lúc đọc ghi 927.456đ
+và 99 lượt bắt đầu hội thoại cho bốn bài ảnh cũ, so với 106.506đ và 3 lượt
+cho bốn bài ảnh mới dùng trong **camp ảnh cũ**. Ảnh cũ nhận 89,7% chi tiêu.
+Một số bài ảnh mới đã được tạm dừng trong kỳ. Tỷ trọng mô tả phân phối thực
+tế, chưa xác định ảnh hưởng riêng của tương tác tích lũy. Bài ảnh mới của đợt
+này là bộ v4, có [hồ sơ cùng bốn video unbox](../prompt-library/2026-12-05-tiempo-unboxing.md).
+Chi tiêu chưa cộng thuế/phí. Hội thoại lấy theo Meta. Dũng đang cân nhắc
+cấu hình camp và việc chạy tương tác trước khi chạy Messenger.
+
 ## Kết nối API — kiểm chứng 27/11/2026
 
 - Theo yêu cầu Dũng, đã đổi token ads ngắn hạn mới sang token người dùng dài hạn
