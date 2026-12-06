@@ -13,6 +13,8 @@ chứa phần chữ để sao chép vào bài. Giá 398.066đ/đôi đối chi�
 
 ## Reel unbox
 
+Caption Reel dài hai dòng. Khi đăng, bật `Add AI label` trong Reel settings.
+
 - [Đỏ trắng móc đen](captions/do-trang-moc-den-reel-unbox.md).
 - [Trắng móc vàng](captions/trang-moc-vang-reel-unbox.md).
 - [Xanh dương móc bạc](captions/xanh-duong-moc-bac-reel-unbox.md).
