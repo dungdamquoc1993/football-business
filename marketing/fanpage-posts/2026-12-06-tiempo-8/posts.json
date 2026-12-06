@@ -1,0 +1,353 @@
+{
+  "page_id": "693218564214489",
+  "verified_on": "2026-12-06",
+  "verification": "Live Facebook Page posts and ordered comparison of 36 photo thumbnails to approved local V4 files.",
+  "provided_photo_links": [
+    "https://www.facebook.com/yeubongdashop1234/posts/pfbid02kkWGJG39ewQRLzxrwusJUqzha3rMS7p98GJnCefKA2iGztMBxwHAKRSi68YZhATol",
+    "https://www.facebook.com/yeubongdashop1234/posts/pfbid0RsTSPLD8KnvucLN61uyoL7v8QmEw6kT96CC2WbVHVxKa79tRfmAJV7wXkMZe1sEtl",
+    "https://www.facebook.com/yeubongdashop1234/posts/pfbid02rmkzWPgQafCNXg2w3SYpPShi45tNt19r5CLViqgCja9nanLhWgSDt1d5k4Bv2SHfl",
+    "https://www.facebook.com/yeubongdashop1234/posts/pfbid0X56Th6neUv8gmVzhGap1ZKMcUP599kPGWuQYMJBH1e3bC9eMDt6GwDqy3c78zQB7l"
+  ],
+  "posts": [
+    {
+      "color": "red-black",
+      "format": "photo_album",
+      "caption_file": "captions/do-trang-moc-den-anh-v4.md",
+      "post_id": "693218564214489_1473974971615110",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1473974971615110",
+      "created_at": "2026-12-06T09:47:08+07:00",
+      "cta": "MESSAGE_PAGE",
+      "release_id": "2026-12-06-tiempo-8-v4-reframed",
+      "photos": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/01-hero-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-01",
+          "sha256": "f0bbf44624cbdb7108c1ceadb6eb354d8ec08025b17a5f82993235d6042ed906",
+          "facebook_photo_id": "1473988454947095"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/02-top-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-02",
+          "sha256": "7bc709e64918fbfba839c0545f977573c5e98b129482f3b3ee38d79ef6f03f46",
+          "facebook_photo_id": "1473988471613760"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/03-outer-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-03",
+          "sha256": "ea04d804ca014a948947f91a979e32ad5f025c49ed18b5d31d024f4d2e0db01b",
+          "facebook_photo_id": "1473988434947097"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/04-inner-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-04",
+          "sha256": "9669438a658ec6978e2c9b8ee295c138c30cf3cac698a0602ca311968c944d20",
+          "facebook_photo_id": "1473988578280416"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/05-full-outsole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-05",
+          "sha256": "ab501d2329faa95b19d43fce2ad0a568c3bd7e41dc3a4563b2e62c8b13e92e24",
+          "facebook_photo_id": "1473988588280415"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/06-straight-heel-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-06",
+          "sha256": "11016a69ac53c93ba113e2d6dc06d7e5c28885b06d40cce209e1871af1647770",
+          "facebook_photo_id": "1473988624947078"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/07-collar-and-insole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-07",
+          "sha256": "8a53cbd75e8d73b0b612b77fb0933f831ded289a2057a5c8d50e6d82313f700c",
+          "facebook_photo_id": "1473988808280393"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/08-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-08",
+          "sha256": "ed11eb403eb81b151032d1392bff35ed6cbf10a187674902b3ee4257a4f349e1",
+          "facebook_photo_id": "1473988801613727"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/09-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-RED-BLACK-09",
+          "sha256": "e374c2b8ebc250c8d50aa17a75f779cf9ebf618a387c7d1e1c1a3243ca12ef9d",
+          "facebook_photo_id": "1473988844947056"
+        }
+      ]
+    },
+    {
+      "color": "red-black",
+      "format": "reel",
+      "caption_file": "captions/do-trang-moc-den-reel-unbox.md",
+      "post_id": "693218564214489_1473967328282541",
+      "permalink": "https://www.facebook.com/reel/1174918358244341/",
+      "created_at": "2026-12-06T09:37:40+07:00",
+      "cta": "MESSAGE_PAGE",
+      "video_id": "1174918358244341"
+    },
+    {
+      "color": "white-gold",
+      "format": "photo_album",
+      "caption_file": "captions/trang-moc-vang-anh-v4.md",
+      "post_id": "693218564214489_1473977708281503",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1473977708281503",
+      "created_at": "2026-12-06T09:50:05+07:00",
+      "cta": "MESSAGE_PAGE",
+      "release_id": "2026-12-06-tiempo-8-v4-reframed",
+      "photos": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/01-hero-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-01",
+          "sha256": "8774463bd53099e2c283428d9fb261eb6ea195b40508115e72dd1069694aa320",
+          "facebook_photo_id": "1473989448280329"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/02-top-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-02",
+          "sha256": "5aad85690b60f58b99e069f7df840aceda48ecc4ddac43f3b588e66156dbfe0f",
+          "facebook_photo_id": "1473989508280323"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/03-outer-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-03",
+          "sha256": "9849cd2baf8b0ce546d492ac196b9f217745fa1ef813e8c7917fbc182e44ef61",
+          "facebook_photo_id": "1473989441613663"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/04-inner-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-04",
+          "sha256": "a444de2368a369abf4ce39ccb686c08005cd36ac3076b5723215b712154f13e8",
+          "facebook_photo_id": "1473989574946983"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/05-full-outsole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-05",
+          "sha256": "9a7cc8b35cdb95f026567a02d87b62974bc46188e8f34054ad535cda2f4ceb50",
+          "facebook_photo_id": "1473989588280315"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/06-straight-heel-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-06",
+          "sha256": "ae954e7232380a71782fc9f3ce28587032047fbf7cc69ec2826851be12dc8a7b",
+          "facebook_photo_id": "1473989648280309"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/07-collar-and-insole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-07",
+          "sha256": "606d6fcd7e17346e3a61e7ce9f7510de2ff5581f92fc3cf9b8f0f8873e961eab",
+          "facebook_photo_id": "1473989831613624"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/08-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-08",
+          "sha256": "d1059563260a529367960117042f1fe636e35cbca311eb3dac50ad72674eb58b",
+          "facebook_photo_id": "1473989864946954"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/09-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-WHITE-GOLD-09",
+          "sha256": "043f529a2894b2fa348f00db50a17f43da2392f7651e3b6fc9ef795c81994cf3",
+          "facebook_photo_id": "1473989918280282"
+        }
+      ]
+    },
+    {
+      "color": "white-gold",
+      "format": "reel",
+      "caption_file": "captions/trang-moc-vang-reel-unbox.md",
+      "post_id": "693218564214489_1473969618282312",
+      "permalink": "https://www.facebook.com/reel/1645555443183562/",
+      "created_at": "2026-12-06T09:40:47+07:00",
+      "cta": "MESSAGE_PAGE",
+      "video_id": "1645555443183562"
+    },
+    {
+      "color": "royal-blue-silver",
+      "format": "photo_album",
+      "caption_file": "captions/xanh-duong-moc-bac-anh-v4.md",
+      "post_id": "693218564214489_1473991161613491",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1473991161613491",
+      "created_at": "2026-12-06T10:04:08+07:00",
+      "cta": "MESSAGE_PAGE",
+      "release_id": "2026-12-06-tiempo-8-v4-reframed",
+      "photos": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/01-hero-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-01",
+          "sha256": "d861f846574db77a6256af9e9b0dfa3692dc90fb0138416e91f22633c54ea112",
+          "facebook_photo_id": "1473990734946867"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/02-top-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-02",
+          "sha256": "53b9c0d9a1fec9fbb09cb0776d3e3de0ff3045be84c3bd4a257cc9ee7a50a12b",
+          "facebook_photo_id": "1473990754946865"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/03-outer-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-03",
+          "sha256": "8c47534fc691632028498b31e8fb2235b0d67133b36b4a7644512e11d681e249",
+          "facebook_photo_id": "1473990741613533"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/04-inner-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-04",
+          "sha256": "507eafb410150a1702b434768872dcfae7b53b669610e73e213523cd8300113a",
+          "facebook_photo_id": "1473990808280193"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/05-full-outsole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-05",
+          "sha256": "8fe26300cc8878e9626fdddf15043904ff3dd64b524f181295c8f122525c5b1c",
+          "facebook_photo_id": "1473990814946859"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/06-straight-heel-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-06",
+          "sha256": "f841d14dad943ad40f782365ad124409c93c4fba41a3be82f81fb1081ac80c9f",
+          "facebook_photo_id": "1473990831613524"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/07-collar-and-insole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-07",
+          "sha256": "3e30314c762dfb03908d6ad867ff3f1a9b4aecb171b9790e62b92781a39dc032",
+          "facebook_photo_id": "1473990971613510"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/08-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-08",
+          "sha256": "6d0381d68049586299d8c872a0111d4f6f1c1c284ab80d7cd7600a7805341171",
+          "facebook_photo_id": "1473990948280179"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/09-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-ROYAL-BLUE-SILVER-09",
+          "sha256": "ab82e83c36229ffe40435f6d4fe594d247a3798a3616c4acbdfeac7ab4dbad86",
+          "facebook_photo_id": "1473990978280176"
+        }
+      ]
+    },
+    {
+      "color": "royal-blue-silver",
+      "format": "reel",
+      "caption_file": "captions/xanh-duong-moc-bac-reel-unbox.md",
+      "post_id": "693218564214489_1473971701615437",
+      "permalink": "https://www.facebook.com/reel/982396704666870/",
+      "created_at": "2026-12-06T09:42:56+07:00",
+      "cta": "MESSAGE_PAGE",
+      "video_id": "982396704666870"
+    },
+    {
+      "color": "sky-blue-lime",
+      "format": "photo_album",
+      "caption_file": "captions/xanh-nhat-moc-chanh-anh-v4.md",
+      "post_id": "693218564214489_1473992178280056",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1473992178280056",
+      "created_at": "2026-12-06T10:04:51+07:00",
+      "cta": "MESSAGE_PAGE",
+      "release_id": "2026-12-06-tiempo-8-v4-reframed",
+      "photos": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/01-hero-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-01",
+          "sha256": "68eb202087a2d0f373583dd4ab377f212309d1876b71d89a0c45d825ac195c68",
+          "facebook_photo_id": "1473991474946793"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/02-top-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-02",
+          "sha256": "681ea39b07662750cafec45c5787143bd54d720c1ab1e711804a874b12371826",
+          "facebook_photo_id": "1473991498280124"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/03-outer-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-03",
+          "sha256": "1b9eb5f92f9601c02920059f3a690be057aba273fd8d480a4c5b5622ce50e5b5",
+          "facebook_photo_id": "1473991481613459"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/04-inner-side-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-04",
+          "sha256": "57eff65d8efbb3d1fd5461bd6ebb210afa5e66c75a363b6af4385286ec92f010",
+          "facebook_photo_id": "1473991571613450"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/05-full-outsole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-05",
+          "sha256": "30a31f637a2f44262030d77a1c458ee5e34d0442f4ec270de35f8f2b8ec8df16",
+          "facebook_photo_id": "1473991581613449"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/06-straight-heel-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-06",
+          "sha256": "2b16a8f69ed78721dc916ddafcc504a18d76098272ac3d558cf05298f9984779",
+          "facebook_photo_id": "1473991614946779"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/07-collar-and-insole-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-07",
+          "sha256": "40bd02d53f1ce4812fb1025becff5170838945732efa3667e3a518a4850faacc",
+          "facebook_photo_id": "1473991734946767"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/08-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-08",
+          "sha256": "f0b896f5aa994d3b99f3cd0f33c0959e2df780de9427d25f152d58839e4f7a90",
+          "facebook_photo_id": "1473991751613432"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/09-alternate-pair-v4.png",
+          "image_id": "IMG-T8-V4-REFRAMED-SKY-BLUE-LIME-09",
+          "sha256": "8e3b49d42b395c504ab74fc7dccb023a208d9a10cf4a6150f508d8a43c65b959",
+          "facebook_photo_id": "1473991778280096"
+        }
+      ]
+    },
+    {
+      "color": "sky-blue-lime",
+      "format": "reel",
+      "caption_file": "captions/xanh-nhat-moc-chanh-reel-unbox.md",
+      "post_id": "693218564214489_1473972341615373",
+      "permalink": "https://www.facebook.com/reel/1476829987899635/",
+      "created_at": "2026-12-06T09:43:43+07:00",
+      "cta": "MESSAGE_PAGE",
+      "video_id": "1476829987899635"
+    }
+  ]
+}

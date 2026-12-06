@@ -1,0 +1,421 @@
+{
+  "campaign_id": "120255104190700057",
+  "name": "YBDS | 2026-12-06 | Tuong tac Tiempo 8 V4 + Reel | 104k 24h",
+  "account_id": "814094494973387",
+  "page_id": "693218564214489",
+  "superseded_paused_draft": "120255104152480057",
+  "schedule_start": "2026-12-06T10:23:00+07:00",
+  "schedule_end": "2026-12-07T10:23:00+07:00",
+  "adsets": {
+    "red-black": {
+      "id": "120255104191030057",
+      "name": "PPE | Tiempo 8 | DoDen | 26k 24h",
+      "ads": {
+        "AnhV4": {
+          "post_id": "693218564214489_1473974971615110",
+          "name": "PPE | Tiempo 8 | DoDen | AnhV4",
+          "creative_id": "1167047959203353",
+          "id": "120255104192130057"
+        },
+        "Reel": {
+          "post_id": "693218564214489_1473967328282541",
+          "name": "PPE | Tiempo 8 | DoDen | Reel",
+          "creative_id": "1185629923902191",
+          "id": "120255104192960057"
+        }
+      }
+    },
+    "white-gold": {
+      "id": "120255104193400057",
+      "name": "PPE | Tiempo 8 | TrangVang | 26k 24h",
+      "ads": {
+        "AnhV4": {
+          "post_id": "693218564214489_1473977708281503",
+          "name": "PPE | Tiempo 8 | TrangVang | AnhV4",
+          "creative_id": "1472962911608461",
+          "id": "120255104193640057"
+        },
+        "Reel": {
+          "post_id": "693218564214489_1473969618282312",
+          "name": "PPE | Tiempo 8 | TrangVang | Reel",
+          "creative_id": "1300787955593436",
+          "id": "120255104193780057"
+        }
+      }
+    },
+    "royal-blue-silver": {
+      "id": "120255104193950057",
+      "name": "PPE | Tiempo 8 | XanhBac | 26k 24h",
+      "ads": {
+        "AnhV4": {
+          "post_id": "693218564214489_1473991161613491",
+          "name": "PPE | Tiempo 8 | XanhBac | AnhV4",
+          "creative_id": "2219648055617399",
+          "id": "120255104194210057"
+        },
+        "Reel": {
+          "post_id": "693218564214489_1473971701615437",
+          "name": "PPE | Tiempo 8 | XanhBac | Reel",
+          "creative_id": "1633673761197624",
+          "id": "120255104194320057"
+        }
+      }
+    },
+    "sky-blue-lime": {
+      "id": "120255104194430057",
+      "name": "PPE | Tiempo 8 | XanhChanh | 26k 24h",
+      "ads": {
+        "AnhV4": {
+          "post_id": "693218564214489_1473992178280056",
+          "name": "PPE | Tiempo 8 | XanhChanh | AnhV4",
+          "creative_id": "1861246198549401",
+          "id": "120255104195100057"
+        },
+        "Reel": {
+          "post_id": "693218564214489_1473972341615373",
+          "name": "PPE | Tiempo 8 | XanhChanh | Reel",
+          "creative_id": "1925299078887275",
+          "id": "120255104195650057"
+        }
+      }
+    }
+  },
+  "activated_at": "2026-12-06T10:12:57+07:00",
+  "verified_at": "2026-12-06T10:13:46+07:00",
+  "live_verification": {
+    "id": "120255104190700057",
+    "name": "YBDS | 2026-12-06 | Tuong tac Tiempo 8 V4 + Reel | 104k 24h",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "objective": "OUTCOME_ENGAGEMENT",
+    "buying_type": "AUCTION",
+    "is_adset_budget_sharing_enabled": false,
+    "adsets": [
+      {
+        "id": "120255104194430057",
+        "name": "PPE | Tiempo 8 | XanhChanh | 26k 24h",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "lifetime_budget": "26000",
+        "daily_budget": "0",
+        "start_time": "2026-12-06T10:23:00+0700",
+        "end_time": "2026-12-07T10:23:00+0700",
+        "optimization_goal": "POST_ENGAGEMENT",
+        "billing_event": "IMPRESSIONS",
+        "destination_type": "ON_POST",
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed",
+            "facebook_reels"
+          ],
+          "device_platforms": [
+            "mobile",
+            "desktop"
+          ]
+        }
+      },
+      {
+        "id": "120255104193950057",
+        "name": "PPE | Tiempo 8 | XanhBac | 26k 24h",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "lifetime_budget": "26000",
+        "daily_budget": "0",
+        "start_time": "2026-12-06T10:23:00+0700",
+        "end_time": "2026-12-07T10:23:00+0700",
+        "optimization_goal": "POST_ENGAGEMENT",
+        "billing_event": "IMPRESSIONS",
+        "destination_type": "ON_POST",
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed",
+            "facebook_reels"
+          ],
+          "device_platforms": [
+            "mobile",
+            "desktop"
+          ]
+        }
+      },
+      {
+        "id": "120255104193400057",
+        "name": "PPE | Tiempo 8 | TrangVang | 26k 24h",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "lifetime_budget": "26000",
+        "daily_budget": "0",
+        "start_time": "2026-12-06T10:23:00+0700",
+        "end_time": "2026-12-07T10:23:00+0700",
+        "optimization_goal": "POST_ENGAGEMENT",
+        "billing_event": "IMPRESSIONS",
+        "destination_type": "ON_POST",
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed",
+            "facebook_reels"
+          ],
+          "device_platforms": [
+            "mobile",
+            "desktop"
+          ]
+        }
+      },
+      {
+        "id": "120255104191030057",
+        "name": "PPE | Tiempo 8 | DoDen | 26k 24h",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "lifetime_budget": "26000",
+        "daily_budget": "0",
+        "start_time": "2026-12-06T10:23:00+0700",
+        "end_time": "2026-12-07T10:23:00+0700",
+        "optimization_goal": "POST_ENGAGEMENT",
+        "billing_event": "IMPRESSIONS",
+        "destination_type": "ON_POST",
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed",
+            "facebook_reels"
+          ],
+          "device_platforms": [
+            "mobile",
+            "desktop"
+          ]
+        }
+      }
+    ],
+    "ads": [
+      {
+        "id": "120255104192130057",
+        "name": "PPE | Tiempo 8 | DoDen | AnhV4",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "adset_id": "120255104191030057",
+        "creative": {
+          "id": "1167047959203353",
+          "object_story_id": "693218564214489_1473974971615110",
+          "effective_object_story_id": "693218564214489_1473974971615110",
+          "object_type": "STATUS"
+        }
+      },
+      {
+        "id": "120255104192960057",
+        "name": "PPE | Tiempo 8 | DoDen | Reel",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104191030057",
+        "creative": {
+          "id": "1185629923902191",
+          "object_story_id": "693218564214489_1473967328282541",
+          "effective_object_story_id": "693218564214489_1473967328282541",
+          "object_type": "VIDEO"
+        }
+      },
+      {
+        "id": "120255104193640057",
+        "name": "PPE | Tiempo 8 | TrangVang | AnhV4",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104193400057",
+        "creative": {
+          "id": "1472962911608461",
+          "object_story_id": "693218564214489_1473977708281503",
+          "effective_object_story_id": "693218564214489_1473977708281503",
+          "object_type": "STATUS"
+        }
+      },
+      {
+        "id": "120255104193780057",
+        "name": "PPE | Tiempo 8 | TrangVang | Reel",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104193400057",
+        "creative": {
+          "id": "1300787955593436",
+          "object_story_id": "693218564214489_1473969618282312",
+          "effective_object_story_id": "693218564214489_1473969618282312",
+          "object_type": "VIDEO"
+        }
+      },
+      {
+        "id": "120255104194210057",
+        "name": "PPE | Tiempo 8 | XanhBac | AnhV4",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104193950057",
+        "creative": {
+          "id": "2219648055617399",
+          "object_story_id": "693218564214489_1473991161613491",
+          "effective_object_story_id": "693218564214489_1473991161613491",
+          "object_type": "STATUS"
+        }
+      },
+      {
+        "id": "120255104194320057",
+        "name": "PPE | Tiempo 8 | XanhBac | Reel",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104193950057",
+        "creative": {
+          "id": "1633673761197624",
+          "object_story_id": "693218564214489_1473971701615437",
+          "effective_object_story_id": "693218564214489_1473971701615437",
+          "object_type": "VIDEO"
+        }
+      },
+      {
+        "id": "120255104195100057",
+        "name": "PPE | Tiempo 8 | XanhChanh | AnhV4",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104194430057",
+        "creative": {
+          "id": "1861246198549401",
+          "object_story_id": "693218564214489_1473992178280056",
+          "effective_object_story_id": "693218564214489_1473992178280056",
+          "object_type": "STATUS"
+        }
+      },
+      {
+        "id": "120255104195650057",
+        "name": "PPE | Tiempo 8 | XanhChanh | Reel",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "adset_id": "120255104194430057",
+        "creative": {
+          "id": "1925299078887275",
+          "object_story_id": "693218564214489_1473972341615373",
+          "effective_object_story_id": "693218564214489_1473972341615373",
+          "object_type": "VIDEO"
+        }
+      }
+    ]
+  },
+  "superseded_draft_verification": {
+    "id": "120255104152480057",
+    "name": "YBDS | 2026-12-06 | Tuong tac Tiempo 8 V4 + Reel | 80k 24h",
+    "status": "ARCHIVED",
+    "effective_status": "ARCHIVED"
+  },
+  "superseded_draft_checked_at": "2026-12-06T10:13:19+07:00",
+  "authorized_total_budget_vnd": 104000,
+  "marketing_api_version": "v24.0",
+  "admin_catalog_receipt": {
+    "ads": [
+      {
+        "ad_id": "120255104192130057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104192960057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104193640057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104193780057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104194210057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104194320057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104195100057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255104195650057",
+        "version": 1
+      }
+    ],
+    "replayed": false,
+    "operation_id": "49a850d8-1d12-59b1-b774-fd45359460d0"
+  }
+}

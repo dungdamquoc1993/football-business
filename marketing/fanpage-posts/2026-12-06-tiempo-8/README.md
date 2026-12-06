@@ -1,8 +1,9 @@
 # Bài Fanpage Tiempo 8 — 06/12/2026
 
-Tám caption dự thảo cho Page Yêu Bóng Đá Shop. Mỗi file trong `captions/`
-chứa phần chữ để sao chép vào bài. Giá 398.066đ/đôi đối chiếu Admin ngày 06/12.
-[Kế hoạch ads Tiempo](../../ads/README.md#phương-án-dũng-dự-định--06122026).
+Dũng đã đăng tám bài trên Page Yêu Bóng Đá Shop ngày 06/12. Đọc lại Meta xác
+nhận cả tám bài công khai, caption khớp và có nút `MESSAGE_PAGE`. Cả 36 ảnh
+trong bốn album khớp bộ V4 đã căn lại theo thứ tự 01–09. [Metadata bài Page](posts.json).
+[Hồ sơ ads Tiempo](../../ads/2026-12-06-tiempo-8-engagement/README.md).
 
 ## Ảnh v4
 

@@ -32,6 +32,7 @@ Chi tiêu chưa cộng thuế/phí. Hội thoại lấy theo Meta.
 ### Phương án Dũng dự định — 06/12/2026
 
 [Bộ tám caption Fanpage Tiempo 8](../fanpage-posts/2026-12-06-tiempo-8/README.md).
+[Đã bật camp tương tác với ngân sách 104.000đ trong 24 giờ](2026-12-06-tiempo-8-engagement/README.md).
 
 - Đăng tám bài mới ngày 06/12, mỗi màu có một bài ảnh v4 và một Reel AI
   unbox làm ngày 05/12.
