@@ -27,8 +27,22 @@ cho bốn bài ảnh mới dùng trong **camp ảnh cũ**. Ảnh cũ nhận 89,7
 Một số bài ảnh mới đã được tạm dừng trong kỳ. Tỷ trọng mô tả phân phối thực
 tế, chưa xác định ảnh hưởng riêng của tương tác tích lũy. Bài ảnh mới của đợt
 này là bộ v4, có [hồ sơ cùng bốn video unbox](../prompt-library/2026-12-05-tiempo-unboxing.md).
-Chi tiêu chưa cộng thuế/phí. Hội thoại lấy theo Meta. Dũng đang cân nhắc
-cấu hình camp và việc chạy tương tác trước khi chạy Messenger.
+Chi tiêu chưa cộng thuế/phí. Hội thoại lấy theo Meta.
+
+### Phương án Dũng dự định — 06/12/2026
+
+- Đăng tám bài mới ngày 06/12, mỗi màu có một bài ảnh v4 và một Reel AI
+  unbox làm ngày 05/12.
+- Chạy tương tác một ngày với một campaign, bốn ad set theo màu, mỗi nhóm
+  gồm đúng hai bài mới và ngân sách 20.000đ/ngày. Tổng 80.000đ/ngày.
+- Sau một ngày, chuyển sang camp Messenger 320.000đ/ngày, bốn nhóm theo màu
+  với ngân sách 80.000đ/nhóm/ngày theo khung đang bàn. Camp chỉ dùng tám bài
+  mới để chúng có cơ hội phân phối khi không có bài ảnh đã chạy lâu trong
+  cùng nhóm.
+
+Agent đề xuất dùng lại đúng ID của tám bài Page khi chuyển camp, lấy ngày 3
+từ lúc Messenger bắt đầu phân phối làm mốc rà chi tiêu theo ad và ý định mua.
+Đây là cấu hình dự kiến. Tình trạng đăng và phân phối cần được đọc lại trên Meta.
 
 ## Kết nối API — kiểm chứng 27/11/2026
 
