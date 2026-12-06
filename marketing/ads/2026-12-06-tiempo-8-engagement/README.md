@@ -8,10 +8,10 @@
   Page `693218564214489`. Kiểm tra Meta để tránh dựng trùng nếu camp đã có.
 - Một camp tối ưu **hội thoại Messenger**. Bốn nhóm đỏ trắng móc đen, trắng
   móc vàng, xanh dương móc bạc và xanh nhạt móc chanh. Đặt ngân sách ở cấp
-  nhóm, **80.000đ/ngày mỗi màu**, tổng **320.000đ/ngày**, tắt chia sẻ ngân
-  sách. Dùng lại đúng [tám ID bài Page](../../fanpage-posts/2026-12-06-tiempo-8/posts.json),
-  mỗi nhóm một album V4 và một Reel mới.
-- Mặc định lấy tệp, vị trí hiển thị, cửa sổ ghi nhận và mẫu mở chat đã
+  nhóm. **80.000đ/ngày là ngân sách chung của một album V4 và một Reel mới
+  trong mỗi màu**, tổng **320.000đ/ngày**, tắt chia sẻ ngân sách giữa nhóm.
+  Dùng lại đúng [tám ID bài Page](../../fanpage-posts/2026-12-06-tiempo-8/posts.json).
+- Giữ tệp, vị trí hiển thị, cửa sổ ghi nhận và mẫu mở chat đã
   dùng ở [camp Messenger Tiempo gần nhất](../2026-12-02-tiempo-video/README.md#dựng-và-bật-campaign-messenger--0212)
   làm nguồn. Đọc lại cấu hình trên Meta, kiểm đủ tám ID bài và nút Gửi tin
   nhắn đúng về Messenger của Page trước khi bật.
@@ -19,7 +19,8 @@
   Có thể dựng trước để Meta xét duyệt. Đặt giờ phân phối của Messenger từ
   10:23 trở đi. Nếu giao việc sau mốc đó, đọc lại trạng thái camp tương
   tác rồi bật camp Messenger ngay khi đã xác minh cấu hình. Camp Messenger
-  chạy liên tục, rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
+  chạy liên tục theo quy ước Dũng chốt. Camp và cả bốn nhóm để trống ngày
+  kết thúc. Rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
 - Đọc lại Meta sau khi bật, lưu ID và trạng thái vào hồ sơ ads, rồi đồng bộ
   ánh xạ tám quảng cáo sang Admin.
 
