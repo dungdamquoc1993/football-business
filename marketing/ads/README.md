@@ -31,6 +31,8 @@ Chi tiêu chưa cộng thuế/phí. Hội thoại lấy theo Meta.
 
 ### Phương án Dũng dự định — 06/12/2026
 
+[Bộ tám caption Fanpage Tiempo 8](../fanpage-posts/2026-12-06-tiempo-8/README.md).
+
 - Đăng tám bài mới ngày 06/12, mỗi màu có một bài ảnh v4 và một Reel AI
   unbox làm ngày 05/12.
 - Chạy tương tác một ngày với một campaign, bốn ad set theo màu, mỗi nhóm
