@@ -42,3 +42,9 @@ So với [Excel đặt xưởng ngày 23/11/2026 trong lịch sử Git](https://
 Hai cột Vapor ghi tay “trắng” và “xanh” được đối chiếu với trắng vàng và xanh ngọc trong Excel. Các dòng còn lại khớp từng size, kể cả Bata ghi size 40 (đặt 2, ghi nhận 2). Xử lý đổi size với xưởng chưa được xác nhận.
 
 Đã kiểm tra phiếu nhập Admin `XSTARS-20261123-NHAN-20261129-94DOI` (ID `43ec8a89-f178-56ce-ac3d-96a5a094c7a6`). Phiếu ghi 94 đôi theo size thực nhận. Dũng xác nhận tồn trước lô bằng 0 cho 11 mã mới. Phiếu chi tiền hàng ngày 29/11 đã ghi và kiểm tra trong Admin (ID `8eea0486-ca03-54c3-9b11-6ac10e880e4a`). Cước trên phiếu nhập là 0đ. Dũng cho rằng xưởng miễn cước cho lô này.
+
+## Đối chiếu lô Tiempo 8 ngày 06/12/2026
+
+Ảnh bảng kiểm của Dũng ghi 23 đôi. [Đơn gửi xưởng ngày 02/12/2026](../../outputs/nhap-tiempo-20261202/don-dat-xuong-tiempo-8-25-doi.xlsx) ghi 25 đôi (lượt Admin `f3d3c3f4-b9d9-4d9c-9b97-21ea16eb6c0b`). Chênh lệch duy nhất là **Tiempo 8 xanh dương, móc bạc size 43**, đặt 2 đôi, ảnh kiểm ghi 0. Xanh dương kiểm được 3/5 đôi. Đỏ trắng móc đen (12/12), xanh nhạt trắng móc chanh (1/1) và trắng móc vàng (7/7) khớp từng size. Bốn màu đều có đủ 1 đôi size 45.
+
+Chưa có xác nhận của xưởng về 2 đôi size 43 còn thiếu.
