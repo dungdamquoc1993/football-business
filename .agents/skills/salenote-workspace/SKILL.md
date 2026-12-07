@@ -57,7 +57,9 @@ làm lịch sử. Việc thủ công/tồn đọng cũ Dũng giao dùng `salenot
 
 Dùng `salenote_save` với `expected_revision` mới nhất và đầy đủ trường. Yêu cầu độc lập mới dùng revision 0. Giữ việc, nguồn, hàng và tiến độ người khác. Bổ sung quan sát độc lập bằng `salenote_progress`. Cả hai có biên nhận thao tác bền vững. Hồ sơ mở cần hành động tiếp theo cụ thể, hồ sơ đóng cần kết quả cụ thể. Mở lại tự bắt đầu chu kỳ mới. Admin và agent có quyền ghi sổ tương đương. Danh tính người ghi lấy từ xác thực.
 
-**Trạng thái SaleNote:** Theo tiến độ thật, chọn `stock` (Chờ hàng về), `create` (Chờ tạo vận đơn), `pack` (Chờ đóng hàng) hoặc `dispatch` (Chờ bàn giao). Tạo vận đơn thành công thì gắn mã và chuyển sang `pack`. Chỉ dùng `closed` khi đã ghi kết quả và hết việc phải xử lý hoặc theo dõi trong đợt. Webhook không tự chuyển các trạng thái này.
+**Trạng thái SaleNote:** Theo tiến độ thật, chọn `stock` (Chờ hàng về), `create` (Chờ tạo vận đơn), `pack` (Chờ đóng hàng) hoặc `dispatch` (Chờ bàn giao). Tạo vận đơn thành công thì gắn mã và chuyển sang `pack`. Webhook không tự chuyển các trạng thái này.
+
+**Phạm vi theo dõi — Dũng chốt 06/12/2026:** SaleNote giữ việc cần người xử lý ngoài phần theo dõi có sẵn trên SuperAI. Khi đã ghi kết quả và chỉ còn xem trạng thái vận đơn, kể cả chờ hãng cập nhật chuyển hoàn, đóng hồ sơ và theo dõi mã trên SuperAI. Mở lại SaleNote khi phát sinh việc cụ thể cần xử lý, như liên hệ khách hoặc làm rõ sai lệch với hãng.
 
 ## Liên kết vận đơn và hậu mãi
 
@@ -93,4 +95,4 @@ Báo riêng yêu cầu mới xác nhận, vận đơn tạo thành công, lý do
 
 Khi được giao rà SaleNote, kiểm cả Messenger và SuperAI để phát hiện đơn hoãn giao cần chăm sóc. Đọc status, phân trang các mã đã biết và xem `mapping_status`/`mapping_status_name`; trạng thái tổng23/Đang Vận Chuyển có thể che mapping14/Hoãn Giao Hàng. Làm mới mã liên quan và chờ kết quả xác minh trước khi kết luận hiện trạng. Đọc events để lấy lý do hãng báo, phân biệt webhook chưa xác thực với trạng thái API và lời khách; không coi lý do hãng là khách đã xác nhận.
 
-Đối chiếu mã vận đơn/create operation với hồ sơ hiện có, đọc điều chỉnh mới nhất. Cùng lần mua thì cập nhật/mở lại hồ sơ cũ cho đợt chăm sóc, giữ kết quả đóng/gửi trước đó; không tạo hồ sơ hay vận đơn trùng. Ghi mã, trạng thái, thời điểm xác minh, lý do và việc cần làm cụ thể. Nếu cần gọi khách vì đơn bị hoãn, ghi việc đó cho Dũng. Trạng thái hãng hết hoãn không tự chứng minh việc chăm sóc đã hoàn tất. Báo phạm vi mã đã biết và phần chưa truy cập; luồng này không tự gửi khách, sửa/hủy/tạo đơn, ghi kho/tiền hoặc lập lịch chạy định kỳ.
+Đối chiếu mã vận đơn/create operation với hồ sơ hiện có, đọc điều chỉnh mới nhất. Khi cùng lần mua phát sinh việc chăm sóc cụ thể, cập nhật hoặc mở lại hồ sơ cũ và giữ kết quả đóng/gửi trước đó. Ghi mã, trạng thái, thời điểm xác minh, lý do và việc cần làm cụ thể. Nếu cần gọi khách vì đơn bị hoãn, ghi việc đó cho Dũng. Trạng thái hãng hết hoãn không tự chứng minh việc chăm sóc đã hoàn tất. Báo phạm vi mã đã biết và phần chưa truy cập; luồng này không tự gửi khách, sửa/hủy/tạo đơn, ghi kho/tiền hoặc lập lịch chạy định kỳ.
