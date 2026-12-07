@@ -36,3 +36,11 @@ Lúc 09:35 Meta ghi 2.515.609đ và 189 lượt bắt đầu hội thoại. Có 
 Nguồn quảng cáo hiện xác minh được ở cấp hội thoại. Chi phí trên đơn liên quan là số dùng để rà hướng xử lý và chưa chứng minh nguồn gây ra từng đơn. Các phối có 0 nghĩa là chưa thấy lượt đặt có liên kết trong phần đã rà. Số chi chưa đối chiếu thuế hoặc phí thẻ.
 
 Đề xuất giữ F50 xanh lá và Vapor 17 hồng đen. Rà đầu tiên F50 đỏ hồng, Winbro Vapor 16 trắng cam và trắng móc tím vì chưa thấy đặt. Giá tin nhắn rẻ của hai phối Vapor 16 chưa chuyển thành lượt đặt được ghi. Giữ nguyên trạng thái Meta khi đọc. Chưa có quyết định mới về thay creative hoặc dồn ngân sách.
+
+## Hướng danh mục Dũng nêu sau đợt rà — 07/12/2026
+
+- Nếu nhập thêm, tập trung bù size cho bốn phối Tiempo 8 đã bán được và Winbro F50 xanh lá sọc đen. Đây là năm phối Dũng xem là chủ lực hiện tại. Chưa chốt số lượng hay đặt xưởng.
+- Các phối còn lại tiếp tục bán từ tồn, chưa xả ngay và không phân thêm ngân sách ads theo cách bán đã thử. Chỉ xét lại khi có cách bán mới như video hoặc livestream. Nếu quyết định đóng shop, ưu tiên thanh lý các phối ngoài nhóm chủ lực.
+- Ba phối Bata là ứng viên nâng danh mục lên tám phối. Bộ ảnh cũ cho tín hiệu tốt (8 lượt đặt liên quan, 10 đôi), nhưng Dũng muốn thử lại bằng ảnh phản ánh đúng hàng. Chỉ đưa vào nhóm chủ lực nếu lần thử mới tiếp tục cho kết quả tốt. Chưa chốt lịch, ngân sách hay lượng nhập Bata.
+
+Đây là hướng Dũng đưa ra để trao đổi, thay cho đề xuất cấp thêm ngân sách để thử riêng Vapor 17 hồng đen. Chưa có thao tác Meta, nhập hàng hoặc thanh lý theo ghi nhận này.
