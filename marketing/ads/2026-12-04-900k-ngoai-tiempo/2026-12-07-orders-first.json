@@ -1,0 +1,361 @@
+{
+  "meta_observed_at": "2026-12-07T09:35:15+07:00",
+  "range": {
+    "from": "2026-12-04",
+    "to": "2026-12-07",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "last_day_partial": true
+  },
+  "scan": {
+    "sequence_from": 23299,
+    "sequence_through": 23864,
+    "events": 566,
+    "conversation_count": 74,
+    "through_observed_at": "2026-12-07T02:35:28.058Z",
+    "covered_message_at": "2026-12-07T02:35:24.000Z",
+    "salenote_collection_revision": 879,
+    "admin_review_revision": 322
+  },
+  "totals": {
+    "all": {
+      "spend_vnd": 2515609,
+      "orders_linked": 19,
+      "ordered_pairs": 21,
+      "cost_per_linked_order_vnd": 132400,
+      "messenger_starts": 189,
+      "cost_per_mes_vnd": 13310
+    },
+    "non_bata": {
+      "spend_vnd": 2384795,
+      "orders_linked": 11,
+      "ordered_pairs": 11,
+      "cost_per_linked_order_vnd": 216800,
+      "messenger_starts": 163,
+      "cost_per_mes_vnd": 14631
+    },
+    "bata": {
+      "spend_vnd": 130814,
+      "orders_linked": 8,
+      "ordered_pairs": 10,
+      "cost_per_linked_order_vnd": 16352,
+      "messenger_starts": 26,
+      "cost_per_mes_vnd": 5031
+    }
+  },
+  "rows": [
+    {
+      "id": "120255078256830057",
+      "ad_ids": [
+        "120255078258730057"
+      ],
+      "label": "Bata · Trắng sọc xanh ngọc",
+      "status": "PAUSED",
+      "spend_vnd": 8434,
+      "orders_linked": 1,
+      "ordered_pairs": 2,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": 8434,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 2,
+      "ad_cost_per_mes_vnd": 4217,
+      "second_message_events": 2
+    },
+    {
+      "id": "120255078256830057",
+      "ad_ids": [
+        "120255078261640057"
+      ],
+      "label": "Bata · Trắng sọc đỏ",
+      "status": "PAUSED",
+      "spend_vnd": 108930,
+      "orders_linked": 7,
+      "ordered_pairs": 8,
+      "orders_same_color": 6,
+      "ad_cost_per_linked_order_vnd": 15561,
+      "ad_cost_per_same_color_order_vnd": 18155,
+      "messenger_starts": 23,
+      "ad_cost_per_mes_vnd": 4736,
+      "second_message_events": 13
+    },
+    {
+      "id": "120255078256830057",
+      "ad_ids": [
+        "120255078266610057"
+      ],
+      "label": "Bata · Ghi sọc bạc",
+      "status": "PAUSED",
+      "spend_vnd": 13450,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 1,
+      "ad_cost_per_mes_vnd": 13450,
+      "second_message_events": 0
+    },
+    {
+      "id": "120255078267140057",
+      "ad_ids": [
+        "120255078270830057",
+        "120255078275620057"
+      ],
+      "label": "Winbro F50 · Xanh lá sọc đen",
+      "status": "ACTIVE",
+      "spend_vnd": 166366,
+      "orders_linked": 4,
+      "ordered_pairs": 4,
+      "orders_same_color": 3,
+      "ad_cost_per_linked_order_vnd": 41592,
+      "ad_cost_per_same_color_order_vnd": 55455,
+      "messenger_starts": 22,
+      "ad_cost_per_mes_vnd": 7562,
+      "second_message_events": 11
+    },
+    {
+      "id": "120255078276380057",
+      "ad_ids": [
+        "120255078280870057"
+      ],
+      "label": "Winbro F50 · Đỏ hồng sọc đen",
+      "status": "ACTIVE",
+      "spend_vnd": 164812,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 6,
+      "ad_cost_per_mes_vnd": 27469,
+      "second_message_events": 0
+    },
+    {
+      "id": "120255078283490057",
+      "ad_ids": [
+        "120255078287110057",
+        "120255078289750057"
+      ],
+      "label": "Winbro Vapor 16 · Trắng cam",
+      "status": "ACTIVE",
+      "spend_vnd": 176948,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 23,
+      "ad_cost_per_mes_vnd": 7693,
+      "second_message_events": 7
+    },
+    {
+      "id": "120255078290190057",
+      "ad_ids": [
+        "120255078291980057",
+        "120255078293500057"
+      ],
+      "label": "Winbro Vapor 16 · Trắng móc tím",
+      "status": "ACTIVE",
+      "spend_vnd": 179016,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 20,
+      "ad_cost_per_mes_vnd": 8951,
+      "second_message_events": 9
+    },
+    {
+      "id": "120255078293550057",
+      "ad_ids": [
+        "120255078295510057",
+        "120255078296210057"
+      ],
+      "label": "XStars Vapor 17 · Trắng vàng",
+      "status": "ACTIVE",
+      "spend_vnd": 161989,
+      "orders_linked": 1,
+      "ordered_pairs": 1,
+      "orders_same_color": 1,
+      "ad_cost_per_linked_order_vnd": 161989,
+      "ad_cost_per_same_color_order_vnd": 161989,
+      "messenger_starts": 10,
+      "ad_cost_per_mes_vnd": 16199,
+      "second_message_events": 2
+    },
+    {
+      "id": "120255078296290057",
+      "ad_ids": [
+        "120255078297520057",
+        "120255078298330057"
+      ],
+      "label": "XStars Vapor 17 · Hồng đen",
+      "status": "ACTIVE",
+      "spend_vnd": 177921,
+      "orders_linked": 2,
+      "ordered_pairs": 2,
+      "orders_same_color": 2,
+      "ad_cost_per_linked_order_vnd": 88961,
+      "ad_cost_per_same_color_order_vnd": 88961,
+      "messenger_starts": 12,
+      "ad_cost_per_mes_vnd": 14827,
+      "second_message_events": 6
+    },
+    {
+      "id": "120255078298420057",
+      "ad_ids": [
+        "120255078300230057",
+        "120255078301140057"
+      ],
+      "label": "XStars Vapor 17 · Xanh ngọc",
+      "status": "ACTIVE",
+      "spend_vnd": 172971,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 8,
+      "ad_cost_per_mes_vnd": 21621,
+      "second_message_events": 3
+    },
+    {
+      "id": "120255078301720057",
+      "ad_ids": [
+        "120255078303500057",
+        "120255078304600057"
+      ],
+      "label": "XStars Vapor 17 · Đỏ trắng",
+      "status": "ACTIVE",
+      "spend_vnd": 163878,
+      "orders_linked": 1,
+      "ordered_pairs": 1,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": 163878,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 7,
+      "ad_cost_per_mes_vnd": 23411,
+      "second_message_events": 5
+    },
+    {
+      "id": "120255078305000057",
+      "ad_ids": [
+        "120255078306310057",
+        "120255078306780057"
+      ],
+      "label": "Messi 19 · Đen vàng cam",
+      "status": "ACTIVE",
+      "spend_vnd": 167576,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 5,
+      "ad_cost_per_mes_vnd": 33515,
+      "second_message_events": 3
+    },
+    {
+      "id": "120255078307140057",
+      "ad_ids": [
+        "120255078308330057",
+        "120255078308900057"
+      ],
+      "label": "Messi 19 · Xanh than bạc",
+      "status": "ACTIVE",
+      "spend_vnd": 166097,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 7,
+      "ad_cost_per_mes_vnd": 23728,
+      "second_message_events": 2
+    },
+    {
+      "id": "120255078309050057",
+      "ad_ids": [
+        "120255078310420057",
+        "120255078310830057"
+      ],
+      "label": "Messi 19 · Đỏ trắng",
+      "status": "ACTIVE",
+      "spend_vnd": 174453,
+      "orders_linked": 1,
+      "ordered_pairs": 1,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": 174453,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 10,
+      "ad_cost_per_mes_vnd": 17445,
+      "second_message_events": 6
+    },
+    {
+      "id": "120255078310990057",
+      "ad_ids": [
+        "120255078311740057"
+      ],
+      "label": "Messi 19 · Bạc móc đen",
+      "status": "ACTIVE",
+      "spend_vnd": 168253,
+      "orders_linked": 1,
+      "ordered_pairs": 1,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": 168253,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 19,
+      "ad_cost_per_mes_vnd": 8855,
+      "second_message_events": 7
+    },
+    {
+      "id": "120255078312000057",
+      "ad_ids": [
+        "120255078312670057"
+      ],
+      "label": "Messi 19 · Xanh biển trắng",
+      "status": "ACTIVE",
+      "spend_vnd": 171312,
+      "orders_linked": 1,
+      "ordered_pairs": 1,
+      "orders_same_color": 1,
+      "ad_cost_per_linked_order_vnd": 171312,
+      "ad_cost_per_same_color_order_vnd": 171312,
+      "messenger_starts": 6,
+      "ad_cost_per_mes_vnd": 28552,
+      "second_message_events": 3
+    },
+    {
+      "id": "120255078312840057",
+      "ad_ids": [
+        "120255078313480057"
+      ],
+      "label": "Messi 19 · Trắng hồng",
+      "status": "ACTIVE",
+      "spend_vnd": 173203,
+      "orders_linked": 0,
+      "ordered_pairs": 0,
+      "orders_same_color": 0,
+      "ad_cost_per_linked_order_vnd": null,
+      "ad_cost_per_same_color_order_vnd": null,
+      "messenger_starts": 8,
+      "ad_cost_per_mes_vnd": 21650,
+      "second_message_events": 6
+    }
+  ],
+  "method": {
+    "cost": "Meta delivery in VND, no tax or card-fee reconciliation",
+    "messages": "Meta messaging_conversation_started_7d",
+    "order": "Admin intent level confirmed based on customer placement. Order episodes deduplicated by verified SaleNote case when present, otherwise by intent episode. Delivery is not a condition.",
+    "ad_source": "Explicit Facebook ad ID at conversation scope. Attribution per purchase episode is unavailable. Zero means no linked placement observed in reviewed data.",
+    "color": "Rows are advertised colors. Same-color placements match the final recorded model and color. Bata spend and chats are at creative level; other rows use ad-set grouping."
+  },
+  "audit": {
+    "salenote_new_cases": 1,
+    "salenote_existing_cases_updated": 5,
+    "intents_added": 3,
+    "existing_intents_updated": 3,
+    "known_shipments_screened": 193,
+    "mapping_14_reverified": 3
+  }
+}

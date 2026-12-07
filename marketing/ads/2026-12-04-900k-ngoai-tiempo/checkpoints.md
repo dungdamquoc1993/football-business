@@ -24,3 +24,15 @@ Meta Marketing API lúc 09:07 giờ Việt Nam ghi **2.486.138đ chi tiêu phân
 - Giữ Winbro F50 xanh lá và XStars Vapor 17 hồng đen ở 60.000đ/ngày. Sổ hiện ghi lần lượt 4 và 2 đôi đúng dòng giày có liên quan đến hai nhóm. Rà thêm Winbro Vapor 16 trắng cam, nhóm có 23 lượt mở chat nhưng sổ chưa có ý định mua gắn nguồn này.
 - Rà đầu tiên Winbro F50 đỏ hồng vì 162.251đ chỉ có 6 lượt mở chat và Meta ghi 0 lượt đạt mốc người dùng gửi tin thứ hai. Admin còn tồn vật lý ở tất cả size 38–43 tại lúc đọc. Ưu tiên xem lời khách, mẫu mở chat và ảnh để tìm chỗ rơi trước khi cân nhắc đổi bài. Messi đen vàng có giá chat cao nhất nhưng sổ đơn theo camp chưa đối soát.
 - Giữ ngân sách các nhóm còn lại và tệp hiện tại đến lượt rà ngày 5, dự kiến chiều 09/12. Đọc lại ý định mua, đơn khớp đúng lượt mua, đơn gửi và vấn đề size trước khi quyết định dồn ngân sách hoặc xả. Agent chỉ đọc Meta trong lượt rà này.
+
+## Dũng đổi thứ tự đánh giá — 07/12/2026
+
+Dũng chọn xem **khách đã đặt và chi phí quảng cáo trên đơn đặt trước**, kể cả chưa giao hoặc còn chờ xử lý. Chỉ dùng số và giá tin nhắn để tìm nguyên nhân khi không thấy đơn hoặc chi phí trên đơn cao. Mốc theo đơn thay cho đề xuất rà tin nhắn trước ở lượt sáng. Giữ cách ghi intent chung của Admin, dùng lời đặt rõ để tính báo cáo này. Đếm lượt đặt duy nhất, lưu thêm số đôi và ghi phối khách chốt cuối để nhận ra lượt mua khác phối quảng cáo.
+
+Đã quét Page chính từ sự kiện 23299 đến 23864, 566 thay đổi trên 74 hội thoại. SaleNote lưu một hồ sơ mới và cập nhật năm hồ sơ có sẵn. Admin thêm ba ý định mua và cập nhật ba dòng cũ. Lượt vận chuyển kiểm 193 mã đã biết và làm mới ba mã đang hoãn. Điều chỉnh COD của kiện đổi đã được xác minh, việc thu hồi theo dõi ở SaleNote.
+
+Lúc 09:35 Meta ghi 2.515.609đ và 189 lượt bắt đầu hội thoại. Có 19 lượt đặt liên quan trong sổ sau khử trùng, gồm 21 đôi. Ngoài Bata có 11 lượt đặt với 2.384.795đ, trong đó bảy lượt đúng phối ads. Bata có tám lượt đặt, mười đôi và 130.814đ chi tiêu. Nhóm Bata đã dừng, dự kiến thử lại với hình ảnh phản ánh đúng hàng theo quyết định cũ. [Số theo mẫu và phối](2026-12-07-orders-first.json).
+
+Nguồn quảng cáo hiện xác minh được ở cấp hội thoại. Chi phí trên đơn liên quan là số dùng để rà hướng xử lý và chưa chứng minh nguồn gây ra từng đơn. Các phối có 0 nghĩa là chưa thấy lượt đặt có liên kết trong phần đã rà. Số chi chưa đối chiếu thuế hoặc phí thẻ.
+
+Đề xuất giữ F50 xanh lá và Vapor 17 hồng đen. Rà đầu tiên F50 đỏ hồng, Winbro Vapor 16 trắng cam và trắng móc tím vì chưa thấy đặt. Giá tin nhắn rẻ của hai phối Vapor 16 chưa chuyển thành lượt đặt được ghi. Giữ nguyên trạng thái Meta khi đọc. Chưa có quyết định mới về thay creative hoặc dồn ngân sách.
