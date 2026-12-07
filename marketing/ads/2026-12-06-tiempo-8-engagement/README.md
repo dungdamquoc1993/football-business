@@ -1,5 +1,21 @@
 # Tương tác Tiempo 8 V4 và Reel — 06/12/2026
 
+## Camp tương tác riêng cho bốn album V4 — 07/12/2026
+
+Dũng giao tách bốn bài ảnh sang camp tương tác riêng, mỗi nhóm một bài gốc.
+Khi đọc Insights cả hai ngày 06–07/12 sau giờ kết thúc camp cũ, Meta ghi
+102.534đ chi tiêu, gồm 119đ cho các album và 102.415đ cho các Reel. Ảnh chụp
+Ads Manager đã gửi dùng khoảng ngày kết thúc 06/12.
+
+- Đã bật campaign `120255116936250057` trên tài khoản chính `814094494973387`.
+  Dùng lại bốn album Page `693218564214489` theo đúng bốn màu và giữ tệp,
+  vị trí hiển thị, tối ưu tương tác bài viết của camp gốc.
+- Ngân sách ngày từng nhóm là 25.975đ, mức tối thiểu Meta báo trên tài khoản
+  VND cho loại cấu hình này. Tổng 103.900đ/ngày, tắt chia sẻ ngân sách.
+  Campaign và cả bốn nhóm để trống ngày kết thúc. Dũng theo dõi và tự tắt.
+- Đã đồng bộ và đọc lại đủ bốn ánh xạ quảng cáo trong Admin.
+  [ID và trạng thái kiểm chứng qua Meta](2026-12-07-photo-engagement.json).
+
 ## Bật camp Messenger Tiempo 8 — 07/12/2026
 
 > Bật camp Messenger Tiempo 8 theo hồ sơ bàn giao ngày 07/12, dùng token Meta.
