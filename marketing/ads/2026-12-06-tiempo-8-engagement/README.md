@@ -15,10 +15,15 @@ Ads Manager đã gửi dùng khoảng ngày kết thúc 06/12.
   Campaign và cả bốn nhóm để trống ngày kết thúc. Dũng theo dõi và tự tắt.
 - Đã đồng bộ và đọc lại đủ bốn ánh xạ quảng cáo trong Admin.
   [ID và trạng thái kiểm chứng qua Meta](2026-12-07-photo-engagement.json).
+- Lúc 11:02 ngày 07/12, Meta trả cả bốn quảng cáo `ACTIVE`. Insights trong
+  ngày chưa có dòng chi tiêu hoặc lượt hiển thị.
 
 ## Bật camp Messenger Tiempo 8 — 07/12/2026
 
-> Bật camp Messenger Tiempo 8 theo hồ sơ bàn giao ngày 07/12, dùng token Meta.
+Dũng đang cân nhắc thời điểm bật Messenger sau khi chạy tương tác cho album,
+vì Reel đã có tương tác trước và có thể tiếp tục nhận phần lớn phân phối nếu
+đặt chung nhóm với album. Tại lượt rà 11:02 ngày 07/12, chưa thấy camp
+Messenger mới trên tài khoản chính. Cấu hình bên dưới là phương án ban đầu.
 
 - Dùng `META_ADS_USER_ACCESS_TOKEN` trên tài khoản chính `814094494973387`,
   Page `693218564214489`. Kiểm tra Meta để tránh dựng trùng nếu camp đã có.
@@ -32,11 +37,9 @@ Ads Manager đã gửi dùng khoảng ngày kết thúc 06/12.
   làm nguồn. Đọc lại cấu hình trên Meta, kiểm đủ tám ID bài và nút Gửi tin
   nhắn đúng về Messenger của Page trước khi bật.
 - Camp tương tác kết thúc theo lịch lúc **10:23 ngày 07/12, giờ Việt Nam**.
-  Có thể dựng trước để Meta xét duyệt. Đặt giờ phân phối của Messenger từ
-  10:23 trở đi. Nếu giao việc sau mốc đó, đọc lại trạng thái camp tương
-  tác rồi bật camp Messenger ngay khi đã xác minh cấu hình. Camp Messenger
-  chạy liên tục theo quy ước Dũng chốt. Camp và cả bốn nhóm để trống ngày
-  kết thúc. Rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
+  Xác nhận thời điểm bật và cách dùng album/Reel theo quyết định mới của Dũng.
+  Camp Messenger chạy liên tục theo quy ước đã chốt. Camp và cả bốn nhóm để
+  trống ngày kết thúc. Rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
 - Đọc lại Meta sau khi bật, lưu ID và trạng thái vào hồ sơ ads, rồi đồng bộ
   ánh xạ tám quảng cáo sang Admin.
 
