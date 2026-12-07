@@ -45,7 +45,7 @@ Hai cột Vapor ghi tay “trắng” và “xanh” được đối chiếu v�
 
 ## Đối chiếu lô Tiempo 8 ngày 06/12/2026
 
-Ảnh bảng kiểm của Dũng ghi 23 đôi. [Đơn gửi xưởng ngày 02/12/2026](../../outputs/nhap-tiempo-20261202/don-dat-xuong-tiempo-8-25-doi.xlsx) ghi 25 đôi (lượt Admin `f3d3c3f4-b9d9-4d9c-9b97-21ea16eb6c0b`). Chênh lệch duy nhất là **Tiempo 8 xanh dương, móc bạc size 43**, đặt 2 đôi, ảnh kiểm ghi 0. Xanh dương kiểm được 3/5 đôi. Đỏ trắng móc đen (12/12), xanh nhạt trắng móc chanh (1/1) và trắng móc vàng (7/7) khớp từng size. Bốn màu đều có đủ 1 đôi size 45.
+Ảnh bảng kiểm của Dũng ghi 23 đôi. Đơn gửi xưởng ngày 02/12/2026 ghi 25 đôi (lượt Admin `f3d3c3f4-b9d9-4d9c-9b97-21ea16eb6c0b`). Chênh lệch duy nhất là **Tiempo 8 xanh dương, móc bạc size 43**, đặt 2 đôi, ảnh kiểm ghi 0. Xanh dương kiểm được 3/5 đôi. Đỏ trắng móc đen (12/12), xanh nhạt trắng móc chanh (1/1) và trắng móc vàng (7/7) khớp từng size. Bốn màu đều có đủ 1 đôi size 45.
 
 Dũng xác nhận xưởng đã báo hết 2 đôi xanh dương móc bạc size 43. Số chốt và thực nhận đều là 23 đôi. Dũng đã thanh toán tiền hàng 4.600.000đ cho 23 đôi, tương ứng 200.000đ/đôi.
 
