@@ -29,6 +29,12 @@ hỏi xác nhận một đơn cụ thể. Đọc câu hỏi ngay trước đó v
 để xác định dấu hiệu đồng ý đang trả lời việc đặt hàng. Nếu tin trống nhưng
 có tệp đính kèm ở đúng vị trí đó, mở tệp để kiểm tra trước khi phân loại.
 
+Khi khách đã chốt trong mạch đặt hàng, lấy phối và size cuối cùng khách chọn
+cùng thông tin giao còn hiệu lực. Giữ trạng thái đã chốt khi AI hỏi lặp lại
+cùng nội dung. Dùng thẻ đơn do shop lập để đối chiếu giá khi thẻ khớp lượt
+mua. Khi Dũng xác nhận đơn đã đủ thông tin để tạo vận đơn, ghi nhận lượt đã
+chốt và chuyển tới bước kiểm trước khi gửi.
+
 Ví dụ khách đã chọn mẫu và size, gửi SĐT và địa chỉ, dặn chỉ nhận nếu đế có
 độ đàn hồi, rồi gửi 👍 khi shop trả lời điều kiện và hỏi xác nhận đơn. Ghi
 đơn vào SaleNote, lưu nguyên điều kiện của khách và giao đầu việc kiểm đế

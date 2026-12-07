@@ -77,3 +77,7 @@ Khi báo kết quả, nêu phần nguồn mới nhất đã xử lý, hồ sơ m
 mua mới/cập nhật, việc từ vận đơn và phần còn dở theo từng nhánh được giao.
 Tách “mới phát hiện” khỏi “phát sinh hôm nay”. Ghi rõ đoạn lịch sử, ảnh hoặc
 kênh chưa được đồng bộ nếu ảnh hưởng kết luận.
+
+Khi báo tổng đơn trong ngày, đối chiếu cả hồ sơ đã ghi trước mốc của lượt quét
+theo ngày khách chốt và cùng Page. Đếm từng lượt mua một lần và cộng số đôi
+đã chốt. Báo riêng số hồ sơ mới phát hiện trong lượt quét nếu cần.
