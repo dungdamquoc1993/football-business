@@ -18,30 +18,36 @@ Ads Manager đã gửi dùng khoảng ngày kết thúc 06/12.
 - Lúc 11:02 ngày 07/12, Meta trả cả bốn quảng cáo `ACTIVE`. Insights trong
   ngày chưa có dòng chi tiêu hoặc lượt hiển thị.
 
-## Bật camp Messenger Tiempo 8 — 07/12/2026
+## Kế hoạch chạy song song từ 08/12/2026
 
-Dũng đang cân nhắc thời điểm bật Messenger sau khi chạy tương tác cho album,
-vì Reel đã có tương tác trước và có thể tiếp tục nhận phần lớn phân phối nếu
-đặt chung nhóm với album. Tại lượt rà 11:02 ngày 07/12, chưa thấy camp
-Messenger mới trên tài khoản chính. Cấu hình bên dưới là phương án ban đầu.
+Dũng dự kiến bật Messenger ngày 08/12, sau lượt đầu chạy tương tác cho album.
+Giữ camp tương tác `120255116936250057` đang chạy. Thêm một quảng cáo dùng Reel
+gốc đúng màu vào **từng nhóm hiện có**. Mỗi nhóm khi đó dùng một album V4 và
+một Reel, chung 25.975đ/ngày. Tổng tương tác 103.900đ/ngày, cộng Messenger
+320.000đ/ngày thành 423.900đ/ngày. Dũng cân nhắc duy trì tương tác khoảng một
+tuần nếu chi phí mỗi đơn vẫn phù hợp.
+
+Đây là kế hoạch Dũng nêu ngày 07/12. Tại lượt rà 11:02 ngày 07/12, chưa thấy
+camp Messenger mới trên tài khoản chính. Dùng [ID nhóm tương tác](2026-12-07-photo-engagement.json)
+và [ID Reel theo màu](deployment.json) để đối chiếu khi ráp.
+
+### Cấu hình Messenger đã bàn
 
 - Dùng `META_ADS_USER_ACCESS_TOKEN` trên tài khoản chính `814094494973387`,
   Page `693218564214489`. Kiểm tra Meta để tránh dựng trùng nếu camp đã có.
-- Một camp tối ưu **hội thoại Messenger**. Bốn nhóm đỏ trắng móc đen, trắng
-  móc vàng, xanh dương móc bạc và xanh nhạt móc chanh. Đặt ngân sách ở cấp
-  nhóm. **80.000đ/ngày là ngân sách chung của một album V4 và một Reel mới
-  trong mỗi màu**, tổng **320.000đ/ngày**, tắt chia sẻ ngân sách giữa nhóm.
-  Dùng lại đúng [tám ID bài Page](../../fanpage-posts/2026-12-06-tiempo-8/posts.json).
+- Một camp tối ưu **hội thoại Messenger**, bốn nhóm theo màu, mỗi nhóm
+  **80.000đ/ngày**, tổng **320.000đ/ngày**, tắt chia sẻ ngân sách giữa nhóm.
+  Phương án ban đầu dùng một album V4 và một Reel theo màu. Agent đề xuất
+  cho album chạy riêng trong lượt Messenger đầu để đọc tín hiệu mua của ảnh.
+  Dùng đúng [ID bài Page gốc](../../fanpage-posts/2026-12-06-tiempo-8/posts.json).
 - Giữ tệp, vị trí hiển thị, cửa sổ ghi nhận và mẫu mở chat đã
   dùng ở [camp Messenger Tiempo gần nhất](../2026-12-02-tiempo-video/README.md#dựng-và-bật-campaign-messenger--0212)
-  làm nguồn. Đọc lại cấu hình trên Meta, kiểm đủ tám ID bài và nút Gửi tin
+  làm nguồn. Đọc lại cấu hình trên Meta, kiểm ID bài dùng và nút Gửi tin
   nhắn đúng về Messenger của Page trước khi bật.
-- Camp tương tác kết thúc theo lịch lúc **10:23 ngày 07/12, giờ Việt Nam**.
-  Xác nhận thời điểm bật và cách dùng album/Reel theo quyết định mới của Dũng.
-  Camp Messenger chạy liên tục theo quy ước đã chốt. Camp và cả bốn nhóm để
+- Camp Messenger chạy liên tục theo quy ước đã chốt. Camp và cả bốn nhóm để
   trống ngày kết thúc. Rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
 - Đọc lại Meta sau khi bật, lưu ID và trạng thái vào hồ sơ ads, rồi đồng bộ
-  ánh xạ tám quảng cáo sang Admin.
+  ánh xạ quảng cáo sang Admin.
 
 ## Camp tương tác đã bật — 06/12/2026
 
