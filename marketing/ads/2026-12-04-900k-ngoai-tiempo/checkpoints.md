@@ -37,10 +37,12 @@ Nguồn quảng cáo hiện xác minh được ở cấp hội thoại. Chi phí
 
 Đề xuất giữ F50 xanh lá và Vapor 17 hồng đen. Rà đầu tiên F50 đỏ hồng, Winbro Vapor 16 trắng cam và trắng móc tím vì chưa thấy đặt. Giá tin nhắn rẻ của hai phối Vapor 16 chưa chuyển thành lượt đặt được ghi. Giữ nguyên trạng thái Meta khi đọc. Chưa có quyết định mới về thay creative hoặc dồn ngân sách.
 
-## Hướng danh mục Dũng nêu sau đợt rà — 07/12/2026
+## Quyết định danh mục sau đợt test
 
-- Nếu nhập thêm, tập trung bù size cho bốn phối Tiempo 8 đã bán được và Winbro F50 xanh lá sọc đen. Đây là năm phối Dũng xem là chủ lực hiện tại. Chưa chốt số lượng hay đặt xưởng.
-- Các phối còn lại tiếp tục bán từ tồn, chưa xả ngay và không phân thêm ngân sách ads theo cách bán đã thử. Chỉ xét lại khi có cách bán mới như video hoặc livestream. Nếu quyết định đóng shop, ưu tiên thanh lý các phối ngoài nhóm chủ lực.
-- Ba phối Bata là ứng viên nâng danh mục lên tám phối. Bộ ảnh cũ cho tín hiệu tốt (8 lượt đặt liên quan, 10 đôi), nhưng Dũng muốn thử lại bằng ảnh phản ánh đúng hàng. Chỉ đưa vào nhóm chủ lực nếu lần thử mới tiếp tục cho kết quả tốt. Chưa chốt lịch, ngân sách hay lượng nhập Bata.
+Dũng chốt ngày 07/12/2026 phạm vi nhập hàng và cấp ngân sách dựa trên kết quả của cách bán đã thử.
 
-Đây là hướng Dũng đưa ra để trao đổi, thay cho đề xuất cấp thêm ngân sách để thử riêng Vapor 17 hồng đen. Chưa có thao tác Meta, nhập hàng hoặc thanh lý theo ghi nhận này.
+- **Năm phối chủ lực đủ tín hiệu bán theo cách hiện tại.** Tiempo 8 Đỏ trắng móc đen, Trắng móc vàng, Xanh dương móc bạc, Xanh nhạt trắng móc chanh và Winbro F50 Xanh lá sọc đen. Nếu nhập thêm, chỉ bù size cho năm phối này. Chưa chốt số lượng hay đặt xưởng.
+- **Các phối ngoài chủ lực chưa đủ hiệu quả để cấp thêm tiền theo cách hiện tại.** Không nhập thêm hoặc cấp thêm ngân sách ads theo cách đã thử, kể cả Vapor 17 Hồng đen. Tiếp tục bán từ hàng tồn, chưa xả. Chỉ xét lại ngân sách khi có cách bán mới như video hoặc livestream. Nếu quyết định đóng shop, đưa các phối ngoài chủ lực vào đợt thanh lý đầu tiên.
+- **Bata là ngoại lệ cần thử lại trước khi xếp vào chủ lực.** Bộ ảnh cũ cho 8 lượt đặt liên quan, 10 đôi, trong đó 7 lượt đặt đến từ nhóm phối trắng sọc đỏ theo nguồn cấp hội thoại. Thử lại với ảnh sát hàng thật và đánh giá đơn đặt, chi phí/đơn từng màu. Phối nào đạt mới vào nhóm chủ lực. Danh mục có thể lên tám nếu cả ba phối đạt. Chưa chốt lịch, ngân sách hay lượng nhập Bata.
+
+Quyết định này thay đề xuất tăng thêm ngân sách cho Vapor 17 Hồng đen. Kết luận về các phối ngoài chủ lực giới hạn ở phương pháp đã thử. Các chỉ số đơn đặt là tín hiệu bán hàng, còn lãi thực nhận cần đối soát giao, hoàn, chi phí và tiền về. Chưa có thao tác Meta, nhập hàng hoặc thanh lý theo ghi nhận này.
