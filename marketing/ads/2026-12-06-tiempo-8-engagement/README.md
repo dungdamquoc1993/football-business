@@ -37,8 +37,7 @@ và [ID Reel theo màu](deployment.json) để đối chiếu khi ráp.
   Page `693218564214489`. Kiểm tra Meta để tránh dựng trùng nếu camp đã có.
 - Một camp tối ưu **hội thoại Messenger**, bốn nhóm theo màu, mỗi nhóm
   **80.000đ/ngày**, tổng **320.000đ/ngày**, tắt chia sẻ ngân sách giữa nhóm.
-  Phương án ban đầu dùng một album V4 và một Reel theo màu. Agent đề xuất
-  cho album chạy riêng trong lượt Messenger đầu để đọc tín hiệu mua của ảnh.
+  Ngày 08/12, Dũng chốt dùng một album V4 và một Reel theo màu.
   Dùng đúng [ID bài Page gốc](../../fanpage-posts/2026-12-06-tiempo-8/posts.json).
 - Giữ tệp, vị trí hiển thị, cửa sổ ghi nhận và mẫu mở chat đã
   dùng ở [camp Messenger Tiempo gần nhất](../2026-12-02-tiempo-video/README.md#dựng-và-bật-campaign-messenger--0212)
@@ -48,6 +47,30 @@ và [ID Reel theo màu](deployment.json) để đối chiếu khi ráp.
   trống ngày kết thúc. Rà chi tiêu và ý định mua ở ngày 3 từ khi bắt đầu phân phối.
 - Đọc lại Meta sau khi bật, lưu ID và trạng thái vào hồ sơ ads, rồi đồng bộ
   ánh xạ quảng cáo sang Admin.
+
+## Bật chạy song song — 08/12/2026
+
+Dũng xác nhận triển khai hôm nay với một album V4 và một Reel đúng màu cho
+mỗi nhóm Messenger. Meta xác nhận đủ tám bài gốc đã đăng trên Page, mỗi album
+có chín ảnh.
+
+- Bật camp **Messenger `120255133406070057`** trên tài khoản chính.
+  Bốn nhóm màu × 80.000đ/ngày, tổng **320.000đ/ngày**. Tối ưu hội thoại
+  Messenger, ghi nhận một ngày sau nhấp, tắt chia sẻ ngân sách và để trống ngày
+  kết thúc. Dùng mẫu mở chat tiếng Việt của Reel trắng–vàng T02 trong camp
+  ngày 02/12 cho cả tám quảng cáo. Kiểm đúng bài gốc, nút Gửi tin nhắn, đích
+  Messenger của Page và 16 bản xem trước trên Facebook Feed di động và Reels.
+- Thêm bốn Reel vào đúng bốn nhóm của camp **tương tác `120255116936250057`**.
+  Mỗi nhóm có một album và một Reel, dùng chung 25.975đ/ngày. Tổng ngân sách
+  tương tác **103.900đ/ngày**. Cộng hai camp là **423.900đ/ngày**.
+- Meta đọc lại lúc **08:50:53 giờ Việt Nam** xác nhận cả hai camp, tám nhóm
+  và các quảng cáo đều bật cấu hình. Trạng thái hiệu lực của tám ads Messenger
+  là 2 `ACTIVE`, 2 `IN_PROCESS` và 4 `PENDING_REVIEW`. Bốn Reel mới ở camp
+  tương tác đều `IN_PROCESS`. Insights lúc 08:51:13 chưa ghi nhận phân phối
+  cho camp Messenger hoặc bốn Reel vừa thêm.
+- Đã lưu và đọc lại đủ 12 ánh xạ quảng cáo mới trong Admin. Rà camp
+  Messenger vào ngày 3 tính từ khi bắt đầu phân phối.
+  [ID, cấu hình và trạng thái kiểm chứng](2026-12-08-parallel-launch.json).
 
 ## Camp tương tác đã bật — 06/12/2026
 

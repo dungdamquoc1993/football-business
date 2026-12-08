@@ -1,0 +1,401 @@
+{
+  "marketing_api_version": "v24.0",
+  "account_id": "814094494973387",
+  "page_id": "693218564214489",
+  "activated_at": "2026-12-08T08:50:52+07:00",
+  "verified_at": "2026-12-08T08:50:53+07:00",
+  "page_posts_verified_published": 8,
+  "messenger_settings_source_campaign_id": "120255047103160057",
+  "messenger_welcome_template_source_ad_id": "120255047106900057",
+  "messenger_preview_formats_verified": [
+    "MOBILE_FEED_STANDARD",
+    "FACEBOOK_REELS_MOBILE"
+  ],
+  "combined_daily_budget_vnd": 423900,
+  "campaigns": {
+    "messenger": {
+      "campaign": {
+        "id": "120255133406070057",
+        "name": "YBDS | 2026-12-08 | Messenger Tiempo 8 | V4 + Reel | 320k",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "OUTCOME_ENGAGEMENT",
+        "buying_type": "AUCTION",
+        "is_adset_budget_sharing_enabled": false
+      },
+      "daily_budget_vnd": 320000,
+      "adsets": {
+        "red-black": {
+          "id": "120255133406150057",
+          "name": "MSG | Tiempo 8 | DoDen | 80k",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "80000",
+          "optimization_goal": "CONVERSATIONS",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "MESSENGER",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "promoted_object": {
+            "page_id": "693218564214489",
+            "smart_pse_enabled": false
+          },
+          "attribution_spec": [
+            {
+              "event_type": "CLICK_THROUGH",
+              "window_days": 1
+            }
+          ],
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133408500057",
+              "name": "MSG | Tiempo 8 | DoDen | Reel",
+              "creative_id": "1601587245057073",
+              "post_id": "693218564214489_1473967328282541",
+              "status": "ACTIVE",
+              "effective_status": "ACTIVE",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            },
+            "photo_album": {
+              "id": "120255133407530057",
+              "name": "MSG | Tiempo 8 | DoDen | AnhV4",
+              "creative_id": "29923470020610496",
+              "post_id": "693218564214489_1473974971615110",
+              "status": "ACTIVE",
+              "effective_status": "ACTIVE",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            }
+          }
+        },
+        "white-gold": {
+          "id": "120255133412380057",
+          "name": "MSG | Tiempo 8 | TrangVang | 80k",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "80000",
+          "optimization_goal": "CONVERSATIONS",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "MESSENGER",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "promoted_object": {
+            "page_id": "693218564214489",
+            "smart_pse_enabled": false
+          },
+          "attribution_spec": [
+            {
+              "event_type": "CLICK_THROUGH",
+              "window_days": 1
+            }
+          ],
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133414160057",
+              "name": "MSG | Tiempo 8 | TrangVang | Reel",
+              "creative_id": "2651132742059917",
+              "post_id": "693218564214489_1473969618282312",
+              "status": "ACTIVE",
+              "effective_status": "PENDING_REVIEW",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            },
+            "photo_album": {
+              "id": "120255133413360057",
+              "name": "MSG | Tiempo 8 | TrangVang | AnhV4",
+              "creative_id": "2392598168166358",
+              "post_id": "693218564214489_1473977708281503",
+              "status": "ACTIVE",
+              "effective_status": "PENDING_REVIEW",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            }
+          }
+        },
+        "royal-blue-silver": {
+          "id": "120255133414480057",
+          "name": "MSG | Tiempo 8 | XanhBac | 80k",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "80000",
+          "optimization_goal": "CONVERSATIONS",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "MESSENGER",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "promoted_object": {
+            "page_id": "693218564214489",
+            "smart_pse_enabled": false
+          },
+          "attribution_spec": [
+            {
+              "event_type": "CLICK_THROUGH",
+              "window_days": 1
+            }
+          ],
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133415810057",
+              "name": "MSG | Tiempo 8 | XanhBac | Reel",
+              "creative_id": "3160367524356529",
+              "post_id": "693218564214489_1473971701615437",
+              "status": "ACTIVE",
+              "effective_status": "PENDING_REVIEW",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            },
+            "photo_album": {
+              "id": "120255133415250057",
+              "name": "MSG | Tiempo 8 | XanhBac | AnhV4",
+              "creative_id": "1456859982760791",
+              "post_id": "693218564214489_1473991161613491",
+              "status": "ACTIVE",
+              "effective_status": "PENDING_REVIEW",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            }
+          }
+        },
+        "sky-blue-lime": {
+          "id": "120255133417670057",
+          "name": "MSG | Tiempo 8 | XanhChanh | 80k",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "80000",
+          "optimization_goal": "CONVERSATIONS",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "MESSENGER",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "promoted_object": {
+            "page_id": "693218564214489",
+            "smart_pse_enabled": false
+          },
+          "attribution_spec": [
+            {
+              "event_type": "CLICK_THROUGH",
+              "window_days": 1
+            }
+          ],
+          "end_time": null,
+          "ads": {
+            "photo_album": {
+              "id": "120255133418200057",
+              "name": "MSG | Tiempo 8 | XanhChanh | AnhV4",
+              "creative_id": "1800542164569700",
+              "post_id": "693218564214489_1473992178280056",
+              "status": "ACTIVE",
+              "effective_status": "IN_PROCESS",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            },
+            "reel": {
+              "id": "120255133419220057",
+              "name": "MSG | Tiempo 8 | XanhChanh | Reel",
+              "creative_id": "1181655271055644",
+              "post_id": "693218564214489_1473972341615373",
+              "status": "ACTIVE",
+              "effective_status": "IN_PROCESS",
+              "call_to_action": "MESSAGE_PAGE",
+              "message_destination": "MESSENGER"
+            }
+          }
+        }
+      }
+    },
+    "engagement": {
+      "campaign": {
+        "id": "120255116936250057",
+        "name": "YBDS | 2026-12-07 | Tuong tac Tiempo 8 | 4 album V4",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "OUTCOME_ENGAGEMENT",
+        "buying_type": "AUCTION",
+        "is_adset_budget_sharing_enabled": false
+      },
+      "daily_budget_vnd": 103900,
+      "adsets": {
+        "red-black": {
+          "id": "120255116936420057",
+          "name": "PPE | Tiempo 8 | DoDen | AnhV4 | Daily",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "25975",
+          "optimization_goal": "POST_ENGAGEMENT",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "ON_POST",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133411220057",
+              "name": "PPE | Tiempo 8 | DoDen | Reel",
+              "creative_id": "1185629923902191",
+              "post_id": "693218564214489_1473967328282541",
+              "status": "ACTIVE",
+              "effective_status": "IN_PROCESS"
+            },
+            "photo_album": {
+              "id": "120255116937320057",
+              "name": "PPE | Tiempo 8 | DoDen | AnhV4",
+              "creative_id": "1167047959203353",
+              "post_id": "693218564214489_1473974971615110",
+              "status": "ACTIVE",
+              "effective_status": "ACTIVE"
+            }
+          }
+        },
+        "white-gold": {
+          "id": "120255116937480057",
+          "name": "PPE | Tiempo 8 | TrangVang | AnhV4 | Daily",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "25975",
+          "optimization_goal": "POST_ENGAGEMENT",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "ON_POST",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133411760057",
+              "name": "PPE | Tiempo 8 | TrangVang | Reel",
+              "creative_id": "1300787955593436",
+              "post_id": "693218564214489_1473969618282312",
+              "status": "ACTIVE",
+              "effective_status": "IN_PROCESS"
+            },
+            "photo_album": {
+              "id": "120255116937850057",
+              "name": "PPE | Tiempo 8 | TrangVang | AnhV4",
+              "creative_id": "1472962911608461",
+              "post_id": "693218564214489_1473977708281503",
+              "status": "ACTIVE",
+              "effective_status": "ACTIVE"
+            }
+          }
+        },
+        "royal-blue-silver": {
+          "id": "120255116937930057",
+          "name": "PPE | Tiempo 8 | XanhBac | AnhV4 | Daily",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "25975",
+          "optimization_goal": "POST_ENGAGEMENT",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "ON_POST",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133411890057",
+              "name": "PPE | Tiempo 8 | XanhBac | Reel",
+              "creative_id": "1633673761197624",
+              "post_id": "693218564214489_1473971701615437",
+              "status": "ACTIVE",
+              "effective_status": "IN_PROCESS"
+            },
+            "photo_album": {
+              "id": "120255116938620057",
+              "name": "PPE | Tiempo 8 | XanhBac | AnhV4",
+              "creative_id": "2219648055617399",
+              "post_id": "693218564214489_1473991161613491",
+              "status": "ACTIVE",
+              "effective_status": "ACTIVE"
+            }
+          }
+        },
+        "sky-blue-lime": {
+          "id": "120255116938710057",
+          "name": "PPE | Tiempo 8 | XanhChanh | AnhV4 | Daily",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "daily_budget": "25975",
+          "optimization_goal": "POST_ENGAGEMENT",
+          "billing_event": "IMPRESSIONS",
+          "destination_type": "ON_POST",
+          "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+          "end_time": null,
+          "ads": {
+            "reel": {
+              "id": "120255133412100057",
+              "name": "PPE | Tiempo 8 | XanhChanh | Reel",
+              "creative_id": "1925299078887275",
+              "post_id": "693218564214489_1473972341615373",
+              "status": "ACTIVE",
+              "effective_status": "IN_PROCESS"
+            },
+            "photo_album": {
+              "id": "120255116939420057",
+              "name": "PPE | Tiempo 8 | XanhChanh | AnhV4",
+              "creative_id": "1861246198549401",
+              "post_id": "693218564214489_1473992178280056",
+              "status": "ACTIVE",
+              "effective_status": "ACTIVE"
+            }
+          }
+        }
+      }
+    }
+  },
+  "admin_catalog_receipt": {
+    "operation_id": "19d8e3f1-e60d-481e-8df3-6ea37b8e2544",
+    "ads": [
+      {
+        "ad_id": "120255133407530057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133408500057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133411220057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133411760057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133411890057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133412100057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133413360057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133414160057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133415250057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133415810057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133418200057",
+        "version": 1
+      },
+      {
+        "ad_id": "120255133419220057",
+        "version": 1
+      }
+    ],
+    "replayed": false,
+    "read_back_count": 12
+  },
+  "delivery_at_verification": {
+    "messenger": [],
+    "engagement_new_reels": [],
+    "verified_at": "2026-12-08T08:51:13+07:00"
+  }
+}
