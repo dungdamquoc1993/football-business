@@ -46,3 +46,12 @@ Dũng chốt ngày 07/12/2026 phạm vi nhập hàng và cấp ngân sách dựa
 - **Bata là ngoại lệ cần thử lại trước khi xếp vào chủ lực.** Bộ ảnh cũ cho 8 lượt đặt liên quan, 10 đôi, trong đó 7 lượt đặt đến từ nhóm phối trắng sọc đỏ theo nguồn cấp hội thoại. Thử lại với ảnh sát hàng thật và đánh giá đơn đặt, chi phí/đơn từng màu. Phối nào đạt mới vào nhóm chủ lực. Danh mục có thể lên tám nếu cả ba phối đạt. Chưa chốt lịch, ngân sách hay lượng nhập Bata.
 
 Quyết định này thay đề xuất tăng thêm ngân sách cho Vapor 17 Hồng đen. Kết luận về các phối ngoài chủ lực giới hạn ở phương pháp đã thử. Các chỉ số đơn đặt là tín hiệu bán hàng, còn lãi thực nhận cần đối soát giao, hoàn, chi phí và tiền về. Chưa có thao tác Meta, nhập hàng hoặc thanh lý theo ghi nhận này.
+
+## Bù Vapor 17 Hồng đen trong lượt đặt XStars ngày 10/12
+
+Dũng chọn bù một lượng nhỏ Vapor 17 Hồng đen trong lượt đặt này vì theo anh
+mẫu bán được nhiều hơn trong vài ngày gần đây. Mức tồn anh nêu là 2 đôi mỗi
+size 40–42 và 1 đôi mỗi size 39, 43. Tồn Admin tại lượt rà có 1 đôi mỗi size
+39–42 và hết 43. Nếu đôi 42 Dũng báo đang về chưa nằm trong tồn và có thể bán,
+lượng đặt để đạt mức trên là 1 đôi mỗi size 40, 41 và 43. Đây là quyết định
+cho lượt bù này. Việc gửi đơn cho xưởng và nhận hàng chưa được xác nhận.
