@@ -55,3 +55,33 @@ size 40–42 và 1 đôi mỗi size 39, 43. Tồn Admin tại lượt rà có 1 
 39–42 và hết 43. Nếu đôi 42 Dũng báo đang về chưa nằm trong tồn và có thể bán,
 lượng đặt để đạt mức trên là 1 đôi mỗi size 40, 41 và 43. Đây là quyết định
 cho lượt bù này. Việc gửi đơn cho xưởng và nhận hàng chưa được xác nhận.
+
+## Rà riêng Winbro F50 xanh lá sọc đen ngày 10/12
+
+Dũng đang cân nhắc tạm dừng nhóm. Meta Insights lúc 09:38 giờ Việt Nam ghi
+**357.000đ** chi tiêu từ 04/12 cho nhóm `120255078267140057`. V1 chi 341.222đ
+và có 35 lượt bắt đầu hội thoại. V2 chi 15.778đ, có 0 lượt bắt đầu hội thoại
+và đang tạm dừng. Nhóm và V1 đang bật, ngân sách nhóm 60.000đ/ngày.
+Admin đã lưu và đọc lại 13 dòng chi tiêu ad/ngày. Thuế và phí thẻ chưa đối chiếu.
+
+Rà sổ và tin gốc Page chính thấy **5 intent đúng phối, 5 đôi**, trong đó
+4 lượt đã chốt. Hai lượt nữa trong các chat gắn nhóm chốt Tiempo xanh nhạt
+và Vapor 17 hồng đen. Nguồn quảng cáo đang biết ở cấp hội thoại.
+Chi trên mỗi intent đúng phối là **71.400đ**, chi trên lượt chốt đúng phối
+là **89.250đ** theo lời khách. Từ 08/12 đến lúc đọc, nhóm chi 118.812đ,
+có 9 lượt mở chat và chưa thấy intent mới gắn nhóm. Có thêm một intent
+đúng phối ngày 08/12 trong chat gắn ad Vapor 17 hồng đen, chưa rõ số đôi.
+
+V1 dùng đúng bộ bốn ảnh của bài P12 đợt 29/10, xác minh qua hash. Hai ads
+riêng WB13 của đợt đó chi **576.759đ**, gồm Messenger `120254476609120057`
+563.455đ và tương tác `120254476324660057` 13.304đ. Bài Winbro nhiều phối
+có WB13 và chi tiêu chung. Hai tài khoản Meta đã rà, tổng chi cho các ad
+chỉ chạy phối này đến thời điểm đọc là **933.759đ**.
+
+Messenger lịch sử có thêm 5 intent đúng phối, 5 đôi trong đợt cuối tháng
+10 và đầu tháng 11, kể cả lượt đã hủy sau khi chốt. Đã cập nhật Admin
+hai màu theo ảnh khách chọn và bổ sung một lượt cũ đã hủy. Cộng cả hai
+đợt, Page chính ghi nhận **11 intent đúng phối, 10 đôi đã biết số lượng
+và một lượt chưa rõ số đôi**. Các lượt cũ chưa đủ ID ads để quy hết về
+những bài chạy riêng. Đề xuất tạm dừng nhóm dựa trên kết quả từ 08/12.
+Dũng chưa chốt và chưa có thao tác đổi trạng thái Meta.
