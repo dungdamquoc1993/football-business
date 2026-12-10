@@ -12,3 +12,10 @@ Hai ảnh nguồn trùng hoàn toàn; chỉ giữ một bản. Màu: bạc, tr�
 Nguồn giá:
 - Bảng báo giá giày  - XSTARS mắc.pdf; trang 6.
 - Bảng báo giá Đại lí cấp 1   - XSTARS.pdf; trang 6.
+
+## Giá Dũng xác nhận cho đơn 10/12/2026
+
+- Bata ráp đế có đinh giữ giá 80.000đ/đôi.
+- Bata đế bẹt trắng sọc đỏ giá 60.000đ/đôi.
+
+Các mức này dùng để tính tiền hàng dự kiến của đơn XStars ngày 10/12, chưa gồm cước.
