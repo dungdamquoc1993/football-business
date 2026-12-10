@@ -17,5 +17,6 @@ Nguồn giá:
 
 - Bata ráp đế có đinh giữ giá 80.000đ/đôi.
 - Bata đế bẹt trắng sọc đỏ giá 60.000đ/đôi.
+- Bata đế bẹt trắng sọc xanh giá 60.000đ/đôi theo ảnh đơn XStars điều chỉnh.
 
 Các mức này dùng để tính tiền hàng dự kiến của đơn XStars ngày 10/12, chưa gồm cước.
