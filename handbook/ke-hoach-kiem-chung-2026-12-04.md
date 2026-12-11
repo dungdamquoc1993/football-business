@@ -33,7 +33,7 @@ Mốc rà dự kiến là **24/01/2027** theo lịch trên. Nếu ba giai đoạ
 
 **Ứng dụng TikTok Shop thứ hai ngày 11/12:** Dũng tạo ứng dụng khác có cấu hình URL chuyển hướng. Ảnh Partner Center xác nhận ứng dụng này đã hiện App Key và App Secret. Chưa xác nhận ủy quyền shop hoặc gọi API shop thật.
 
-**Thử ủy quyền shop TikTok ngày 11/12:** Partner Center lưu callback HTTPS localhost và Toolkit xác nhận ứng dụng đã bật API, có cấu hình thị trường Việt Nam. Bộ nhận trên Mac hoạt động khi kiểm tra cục bộ. Seller Center báo ứng dụng không khả dụng cho thị trường của shop Yêu bóng đá, trước khi trả mã. App hiển thị Bản nháp và checklist Xét duyệt đăng ký đối tác chưa hoàn tất. Chưa xác minh bộ giấy tờ áp dụng cho tài khoản này, chưa nhận token và chưa gọi API shop thật.
+**Thử ủy quyền shop TikTok ngày 11/12:** Partner Center lưu callback HTTPS localhost và Toolkit xác nhận ứng dụng đã bật API, có cấu hình thị trường Việt Nam. Bộ nhận trên Mac hoạt động khi kiểm tra cục bộ. Seller Center báo ứng dụng không khả dụng cho thị trường của shop Yêu bóng đá, trước khi trả mã. App hiển thị Bản nháp và checklist Xét duyệt đăng ký đối tác chưa hoàn tất. Chưa nhận token và chưa gọi API shop thật. Dũng cung cấp phản hồi rằng luồng Seller Developer cho shop cá nhân Việt Nam yêu cầu hồ sơ công ty. Chưa xác minh độc lập các chi tiết về tuổi công ty, hộ kinh doanh hoặc ngoại lệ. Khả năng ủy quyền ứng dụng đối tác cho shop này chưa thử.
 
 ## Điều kiện hoàn tất trước khi chốt
 
