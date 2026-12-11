@@ -12,6 +12,8 @@ Dũng chọn thu gọn nhập hàng, ưu tiên bù size cho mẫu đang bán. Ho
 
 Dũng chọn bắt đầu từ thứ Hai 07/12 theo thứ tự **làm video bán hàng → mở cả Shopee và TikTok Shop → bắt đầu livestream → vận hành cùng lúc để đọc kết quả**. Facebook vẫn bán và xử lý đơn trong suốt các giai đoạn. Video có thể làm bằng AI, quay thật hoặc kết hợp. Khi mở hai sàn và tập livestream, quy trình video tiếp tục chạy theo nhịp đã thiết lập.
 
+**Hướng làm lô video tiếp theo — 08/12:** Tuần này Dũng tập trung vào một mẫu XSTARS Tiempo 8 với bốn phối màu. Dũng chọn quay sản phẩm thật và dựng clip hoàn chỉnh từ cảnh quay thật theo quy trình thủ công. Qua quá trình làm và dựng xong lô này, chỉ đưa AI vào khi thấy một khâu cụ thể phù hợp và có thể đối chiếu với cách đã làm thủ công.
+
 **Cách đo agent đề xuất:** Video tính theo một lô và chia cho số clip đủ chuẩn đăng, gồm cả công và phí của phiên bản bị bỏ. Livestream tính công chuẩn bị, thời gian lên sóng, xử lý chốt đơn và các khoản chi theo buổi. Ghi chi phí ads riêng để đọc tổng chi phí trên đơn giao thành công. Khi rà camp phối hợp ảnh và video, đọc số ở cả cấp nhóm màu và cấp creative theo tiền đã phân phối.
 
 ### Lịch dự kiến và phần việc tăng thêm
@@ -34,6 +36,8 @@ Mốc rà dự kiến là **24/01/2027** theo lịch trên. Nếu ba giai đoạ
 **Ứng dụng TikTok Shop thứ hai ngày 11/12:** Dũng tạo ứng dụng khác có cấu hình URL chuyển hướng. Ảnh Partner Center xác nhận ứng dụng này đã hiện App Key và App Secret. Chưa xác nhận ủy quyền shop hoặc gọi API shop thật.
 
 **Thử ủy quyền shop TikTok ngày 11/12:** Partner Center lưu callback HTTPS localhost và Toolkit xác nhận ứng dụng đã bật API, có cấu hình thị trường Việt Nam. Bộ nhận trên Mac hoạt động khi kiểm tra cục bộ. Seller Center báo ứng dụng không khả dụng cho thị trường của shop Yêu bóng đá, trước khi trả mã. App hiển thị Bản nháp và checklist Xét duyệt đăng ký đối tác chưa hoàn tất. Chưa nhận token và chưa gọi API shop thật. Dũng cung cấp phản hồi rằng luồng Seller Developer cho shop cá nhân Việt Nam yêu cầu hồ sơ công ty. Chưa xác minh độc lập các chi tiết về tuổi công ty, hộ kinh doanh hoặc ngoại lệ. Khả năng ủy quyền ứng dụng đối tác cho shop này chưa thử.
+
+**Kiểm tra API Shopee ngày 11/12:** Dũng chốt chỉ triển khai nếu shop được Shopee cấp quyền Open API trực tiếp. Tại bước Shopee Seller Identification của Open Platform, ảnh tài khoản shop Việt Nam cho thấy Shopee từ chối xác minh, hiển thị hai diện đủ điều kiện là Mall Seller hoặc Preferred Sellers (Shop Yêu Thích). Shop hiện chưa qua bước đăng ký developer theo luồng Shopee Seller. Chưa có app live, key live hoặc kết nối API shop thật. Tạm dừng thử tích hợp Shopee tới khi shop đủ điều kiện để xác minh lại.
 
 ## Điều kiện hoàn tất trước khi chốt
 
