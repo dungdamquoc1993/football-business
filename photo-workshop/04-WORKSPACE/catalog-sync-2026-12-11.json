@@ -207,5 +207,58 @@
         }
       ]
     }
-  ]
+  ],
+  "tiktok_cover_exports": {
+    "plan_id": "c8a9f10c-dc7f-424e-b33b-39f12724ebda",
+    "covers": [
+      {
+        "slug": "xstars-bata-air-zoom",
+        "source_url": "https://media.yeubongda.shop/products/cad5606d-2a1e-4f1e-87ee-a4b7e8fe8b29/3653ab3f-b0ec-4d9b-956f-5c52cd36f081.png",
+        "url": "https://media.yeubongda.shop/products/cad5606d-2a1e-4f1e-87ee-a4b7e8fe8b29/0c85d77b-6995-4e7a-8b21-499e46f2ded7.png",
+        "sha256": "1bb88792d99e9cd7ef51e1f86a99c87da2fc8469ef3730b4c019d99989e018e5",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "slug": "xstars-messi",
+        "source_url": "https://media.yeubongda.shop/products/c772e5ba-209d-423d-a9dd-bcb65c696865/04a3f971-e1cb-4be2-a53e-0800d650a877.png",
+        "url": "https://media.yeubongda.shop/products/c772e5ba-209d-423d-a9dd-bcb65c696865/7941f7cb-04c2-423b-a50f-434c1aeb7df7.png",
+        "sha256": "5fcbae9db948dbb76692bbd1fc74fa1f0ab6445ffc5d5d68a1458aca288cbbb8",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "slug": "winbro-f50-hyperfast",
+        "source_url": "https://media.yeubongda.shop/products/8de6c505-4125-4165-b25c-eaa863483531/591b98cf-5a47-4f74-a7cd-136d3a673bf2.png",
+        "url": "https://media.yeubongda.shop/products/8de6c505-4125-4165-b25c-eaa863483531/37160293-b99c-43f1-bfcf-a645ce4b5259.png",
+        "sha256": "86216b71f1c9827234e23838b88dbfe1ec828c5507bcb0282df8009d7e8286e5",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "slug": "xstars-vapor-elite-17",
+        "source_url": "https://media.yeubongda.shop/products/209c8ca6-776e-4352-b3fa-8e5d0890daa2/e9c496a1-10d8-4b84-9e77-773d30d4e3b1.png",
+        "url": "https://media.yeubongda.shop/products/209c8ca6-776e-4352-b3fa-8e5d0890daa2/e754cc64-92e4-4770-b267-d5d5e8f6d766.png",
+        "sha256": "84f95e017d58a18575b58cb891bfae5f5575e9ee3bc6e466fae9139c1f10744e",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "slug": "xstars-tiempo-8",
+        "source_url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/a8651d4b-a570-42ef-be4a-f0e931f65d0e.png",
+        "url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/84eab84f-8cc3-4dfc-87a4-fcc2e05498c7.png",
+        "sha256": "925b4751ee599c295016bb969a16df929ed601e8d76288f2e0e014e29e457916",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "slug": "winbro-mercurial-vapor-16",
+        "source_url": "https://media.yeubongda.shop/products/e2795ac4-c707-4f5d-81ec-b24b04ed7117/6cd79396-8312-493b-bfbb-643d24fb173d.png",
+        "url": "https://media.yeubongda.shop/products/e2795ac4-c707-4f5d-81ec-b24b04ed7117/91d62ab5-627d-4cb9-a288-8d0b5a9dd1db.png",
+        "sha256": "94ef787dc9f96ee5fc800ef9ba066a14654a280e2e364c875aabe807eb92fdd6",
+        "width": 1200,
+        "height": 1200
+      }
+    ]
+  }
 }
