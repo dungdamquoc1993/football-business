@@ -39,6 +39,8 @@ Mốc rà dự kiến là **24/01/2027** theo lịch trên. Nếu ba giai đoạ
 
 **Kiểm tra API Shopee ngày 11/12:** Dũng chốt chỉ triển khai nếu shop được Shopee cấp quyền Open API trực tiếp. Tại bước Shopee Seller Identification của Open Platform, ảnh tài khoản shop Việt Nam cho thấy Shopee từ chối xác minh, hiển thị hai diện đủ điều kiện là Mall Seller hoặc Preferred Sellers (Shop Yêu Thích). Shop hiện chưa qua bước đăng ký developer theo luồng Shopee Seller. Chưa có app live, key live hoặc kết nối API shop thật. Tạm dừng thử tích hợp Shopee tới khi shop đủ điều kiện để xác minh lại.
 
+**Kiểm tra niêm yết trên hai sàn ngày 11/12:** TikTok Seller Center hiển thị 6 mẫu đã gửi. Bata Vải Ráp Đế TF và Winbro F50 Hyperfast đã lên kệ. XStars Nemeziz Messi 19 TF, XStars Vapor Elite 17, XStars Tiempo Legend 8 Pro TF và Winbro Mercurial Vapor 16 bị từ chối. Chi tiết của mẫu Messi nêu yêu cầu về tính xác thực và quyền sử dụng thương hiệu hoặc tài sản trí tuệ. Chưa kiểm tra chi tiết ba mẫu còn lại. Cùng lượt kiểm tra, gian hàng Shopee có 0 sản phẩm và nút Công cụ xử lý hàng loạt trong mục Sản phẩm.
+
 ## Điều kiện hoàn tất trước khi chốt
 
 Dũng chọn chốt tiếp hay dừng sau khi đã làm đủ các việc, vận hành cùng lúc và có kết quả để đọc lại.
