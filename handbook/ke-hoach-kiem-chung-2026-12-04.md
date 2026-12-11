@@ -27,6 +27,8 @@ Mốc rà dự kiến là **24/01/2027** theo lịch trên. Nếu ba giai đoạ
 
 **Nhịp vận hành agent đề xuất:** Hằng ngày theo ads, chat, đơn, giao/hoàn và cập nhật tồn theo cùng SKU/size trên ba kênh. Trong tuần dành các buổi riêng để làm video theo lô và chuẩn bị, lên sóng, xử lý sau live. Rà mỗi tuần theo từng kênh về số tiền còn lại, hàng bán đi và giờ công. Ưu tiên dùng lại thông tin sản phẩm và nội dung giữa các kênh.
 
+**Mốc 11/12:** Dũng báo đã đăng ký Shopee và TikTok Shop và vào được trang quản trị của cả hai. Dũng mô tả hai gian hàng còn trống.
+
 ## Điều kiện hoàn tất trước khi chốt
 
 Dũng chọn chốt tiếp hay dừng sau khi đã làm đủ các việc, vận hành cùng lúc và có kết quả để đọc lại.
