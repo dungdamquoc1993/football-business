@@ -1,0 +1,211 @@
+{
+  "published_on": "2026-12-11",
+  "destination": "Yêu Bóng Đá Shop catalog",
+  "admin_plan_id": "69e89066-f4d6-4276-bfe7-c1651745c1e2",
+  "products": [
+    {
+      "slug": "xstars-bata-air-zoom",
+      "sets": [
+        {
+          "catalog_color": "Trắng, sọc xanh ngọc",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2",
+          "image_count": 8,
+          "ordered_sha256": [
+            "14ca353673d712ddfa71f667f2c2b6197c40f303d97ec474b6040e2080dd3afb",
+            "66ad4c1c34fac3a64b6bb8fac7e7294bcff4b1699c5b43751212092f93033153",
+            "af5b849eefa16680112d9358eb6584d9e326cb2dafaef667c63f2cb22cc2ff64",
+            "a5062cd321bbaafa1054789b62ea47b16c31e95fd0577e943e540318d144566d",
+            "7a5a61f7a4561e57e9b012213a75e2d33353ffd75e6dba98a3bd4d406331f4eb",
+            "47c6728056cad3eec13a0351c3f6b48384379a1927a164bbdffcfa65688fab28",
+            "dca902f97cfdbd3d465891f3f1b2e5e864e963d99b8c90b0afd6de5bcd6876a7",
+            "4c5f497288eeef37170a3a82ffb48d3a404be94b527a651efb1921800fb62709"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/cad5606d-2a1e-4f1e-87ee-a4b7e8fe8b29/3653ab3f-b0ec-4d9b-956f-5c52cd36f081.png"
+        },
+        {
+          "catalog_color": "Trắng, sọc đỏ",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2",
+          "image_count": 8,
+          "ordered_sha256": [
+            "a2adc6860ca120ecc21ef77f2e7df82f78e8b684c452a8a7efb26ae074d2b006",
+            "31f57fd05b67bdddd8cad3fdcc91c2cf3e4586c41898f00cbfb8a9d8b7f2e6a2",
+            "0d3f1369aa68d2d141d08c4f2b8376cfcbc5d0b747d789598829329498893372",
+            "867c38048adcae5efce87bceab2228237ffc5f85b89d66e20a70f3737473ecb5",
+            "ec10d10a2bd74f93b554cde98a711ae05f2639faa2964a370c1b3bf1693d2875",
+            "bfac5b36de8db0ab8e679407d01c0be623822d71df3cf3b49de334e6dfdfaa12",
+            "4b9140639fad4a6615ce0abd81b98523a0dfcb333dbb932177dcecbf4ade39bb",
+            "f03836bb58b941b5bc2c50c955b64ea0cdaef8edb1405003d6bd942ef370f2cd"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/cad5606d-2a1e-4f1e-87ee-a4b7e8fe8b29/dae08999-5d90-4427-9d29-1d98b21697ac.png"
+        },
+        {
+          "catalog_color": "Trắng bạc",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3",
+          "image_count": 4,
+          "ordered_sha256": [
+            "61e49883dd26e62b478de2c1fa176ae821d20d130dd44a4fa705c294a74298f1",
+            "71ca0316e3659a1ce0389973102e2e33f57a97bf3c9e388f9b42e50d43751b8e",
+            "0ab298cca4706c092b1e4d1d95f8860f0ae73f14d34b26ce99d7cac8b171a60b",
+            "a3a31263e32a194b363b2869f306479f4258ce55d63cd9b8cd87c981f73765b2"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/cad5606d-2a1e-4f1e-87ee-a4b7e8fe8b29/48673db0-5f06-4c90-adc6-07cbb4638aac.png"
+        }
+      ]
+    },
+    {
+      "slug": "winbro-f50-hyperfast",
+      "sets": [
+        {
+          "catalog_color": "Xanh lá sọc đen",
+          "ready_directory": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2",
+          "image_count": 10,
+          "ordered_sha256": [
+            "d37272613ca96e2ee1429f089e99b4092c628033e8ed066cd4c4e88829a369c4",
+            "ea49ca64100ef32e50652a31407f43486c41aac5abe2e23e025104e0558090e2",
+            "ac524af0d3e7a97c6a5f1dfb723b6fbf765af0e121f39c360723fe5262e60dd5",
+            "0beefec46d4af726809e0f75c3be3312a80d4139807388b2370d150a92fb0e49",
+            "f1e2cd95294e8a76767568c76e91ccf257638acbf561142d4d61f0641ee80f2c",
+            "218fc81a843976cdfd7f64ba2b797fd88979f4442aa43b1d4cc9701ff3262b06",
+            "916128df1c081e7c32b4faaad68109f90731602fe1c67ea46f942869b3a1d8ca",
+            "08d9035059275d9ed1686bb5840a4f70fa7d17a77fc408c52ac9b0fe108b7db5",
+            "3ad130a065872138c6e30f7c25e0cef7c478e37791088cfc89a973938b15a4ce",
+            "5879ca897bad6290018189030c59e762642c350c59cb822ce38329141e16fe1c"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/8de6c505-4125-4165-b25c-eaa863483531/591b98cf-5a47-4f74-a7cd-136d3a673bf2.png"
+        },
+        {
+          "catalog_color": "Đỏ hồng sọc đen",
+          "ready_directory": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2",
+          "image_count": 10,
+          "ordered_sha256": [
+            "67a3f8f3d04dc0226d970f9855307ba88ed2ced969e5594dbda434b690a2db22",
+            "195feb26ec026880e641bced86a0c4aa65e53fd7911008c81ca6760f29c0d548",
+            "99369e3a75e23420bfb74856b0647f030a9d9ffeb03382c0226a9c8bc7d11131",
+            "a55ccf57b5ea912c1da6ff2619cad539255d1b1287269171892b842400c43a53",
+            "a362fab26f2d68771ddb01c5e35cd7b4235371841394e3d27f3a278f746fdd0c",
+            "64dba04064e5b9fed48965bf0422b25548f8e3240f6b43a99fab25bdd43c3925",
+            "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2",
+            "c8903fe25d35a2ef4fdbd5b375d8e6154707027c254b4118e10e0a1b0fce7afd",
+            "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382",
+            "af624f093087a29cfe5950bade1f30e759536cbe8c8a1c17aeb00cc33d7dfbae"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/8de6c505-4125-4165-b25c-eaa863483531/c9522316-3b36-4f37-b8fc-dcb7b8757cb5.png"
+        }
+      ]
+    },
+    {
+      "slug": "xstars-tiempo-8",
+      "sets": [
+        {
+          "catalog_color": "Đỏ trắng, móc đen",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4",
+          "image_count": 9,
+          "ordered_sha256": [
+            "f0bbf44624cbdb7108c1ceadb6eb354d8ec08025b17a5f82993235d6042ed906",
+            "7bc709e64918fbfba839c0545f977573c5e98b129482f3b3ee38d79ef6f03f46",
+            "ea04d804ca014a948947f91a979e32ad5f025c49ed18b5d31d024f4d2e0db01b",
+            "9669438a658ec6978e2c9b8ee295c138c30cf3cac698a0602ca311968c944d20",
+            "ab501d2329faa95b19d43fce2ad0a568c3bd7e41dc3a4563b2e62c8b13e92e24",
+            "11016a69ac53c93ba113e2d6dc06d7e5c28885b06d40cce209e1871af1647770",
+            "8a53cbd75e8d73b0b612b77fb0933f831ded289a2057a5c8d50e6d82313f700c",
+            "ed11eb403eb81b151032d1392bff35ed6cbf10a187674902b3ee4257a4f349e1",
+            "e374c2b8ebc250c8d50aa17a75f779cf9ebf618a387c7d1e1c1a3243ca12ef9d"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/a8651d4b-a570-42ef-be4a-f0e931f65d0e.png"
+        },
+        {
+          "catalog_color": "Trắng, móc vàng",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4",
+          "image_count": 9,
+          "ordered_sha256": [
+            "8774463bd53099e2c283428d9fb261eb6ea195b40508115e72dd1069694aa320",
+            "5aad85690b60f58b99e069f7df840aceda48ecc4ddac43f3b588e66156dbfe0f",
+            "9849cd2baf8b0ce546d492ac196b9f217745fa1ef813e8c7917fbc182e44ef61",
+            "a444de2368a369abf4ce39ccb686c08005cd36ac3076b5723215b712154f13e8",
+            "9a7cc8b35cdb95f026567a02d87b62974bc46188e8f34054ad535cda2f4ceb50",
+            "ae954e7232380a71782fc9f3ce28587032047fbf7cc69ec2826851be12dc8a7b",
+            "606d6fcd7e17346e3a61e7ce9f7510de2ff5581f92fc3cf9b8f0f8873e961eab",
+            "d1059563260a529367960117042f1fe636e35cbca311eb3dac50ad72674eb58b",
+            "043f529a2894b2fa348f00db50a17f43da2392f7651e3b6fc9ef795c81994cf3"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/0ab259ff-bb60-4a7a-8832-7320fb1909b7.png"
+        },
+        {
+          "catalog_color": "Xanh dương, móc bạc",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4",
+          "image_count": 9,
+          "ordered_sha256": [
+            "d861f846574db77a6256af9e9b0dfa3692dc90fb0138416e91f22633c54ea112",
+            "53b9c0d9a1fec9fbb09cb0776d3e3de0ff3045be84c3bd4a257cc9ee7a50a12b",
+            "8c47534fc691632028498b31e8fb2235b0d67133b36b4a7644512e11d681e249",
+            "507eafb410150a1702b434768872dcfae7b53b669610e73e213523cd8300113a",
+            "8fe26300cc8878e9626fdddf15043904ff3dd64b524f181295c8f122525c5b1c",
+            "f841d14dad943ad40f782365ad124409c93c4fba41a3be82f81fb1081ac80c9f",
+            "3e30314c762dfb03908d6ad867ff3f1a9b4aecb171b9790e62b92781a39dc032",
+            "6d0381d68049586299d8c872a0111d4f6f1c1c284ab80d7cd7600a7805341171",
+            "ab82e83c36229ffe40435f6d4fe594d247a3798a3616c4acbdfeac7ab4dbad86"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/880df463-6961-4ddd-8d9d-12b6e22a924a.png"
+        },
+        {
+          "catalog_color": "Xanh nhạt trắng, móc chanh",
+          "ready_directory": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4",
+          "image_count": 9,
+          "ordered_sha256": [
+            "68eb202087a2d0f373583dd4ab377f212309d1876b71d89a0c45d825ac195c68",
+            "681ea39b07662750cafec45c5787143bd54d720c1ab1e711804a874b12371826",
+            "1b9eb5f92f9601c02920059f3a690be057aba273fd8d480a4c5b5622ce50e5b5",
+            "57eff65d8efbb3d1fd5461bd6ebb210afa5e66c75a363b6af4385286ec92f010",
+            "30a31f637a2f44262030d77a1c458ee5e34d0442f4ec270de35f8f2b8ec8df16",
+            "2b16a8f69ed78721dc916ddafcc504a18d76098272ac3d558cf05298f9984779",
+            "40bd02d53f1ce4812fb1025becff5170838945732efa3667e3a518a4850faacc",
+            "f0b896f5aa994d3b99f3cd0f33c0959e2df780de9427d25f152d58839e4f7a90",
+            "8e3b49d42b395c504ab74fc7dccb023a208d9a10cf4a6150f508d8a43c65b959"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/cd20713b-7386-4483-a3de-7ddfa65548bd.png"
+        }
+      ]
+    },
+    {
+      "slug": "winbro-mercurial-vapor-16",
+      "sets": [
+        {
+          "catalog_color": "Trắng cam đế xanh",
+          "ready_directory": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2",
+          "image_count": 10,
+          "ordered_sha256": [
+            "8a4e233e58066cb486305b7ef8d72647da3a76a2efae36da75618764404858e9",
+            "20a19607adc0ee5aeea596d887f2ca8a8e5db18c12328376351f6d0c0ffea461",
+            "125b8df8e883db73fedc0550d917b8d0555dc7cfe5db79a972c95cb43e8dfcd9",
+            "0668a6be35ae15a310605f1fba5351073a9c57de09c98a993b7197e46bd0cfed",
+            "0d1514c4a5fd2db385008a7d9128d8a98050b0e8a35e2255b25729f300237606",
+            "e9a13fbfb0a9b611a3fa153eeca06193b3b4d74d15b9b48ba72cd7a45596226d",
+            "e20e47c810bb7c1c9b43af225a9686b5cdeddf63bbaca143736d8028f85e45c8",
+            "3de280882ff5def6f7eb1183cfbf4b775685d2e040fa2251f75f6f570d1631c9",
+            "64bb35b3f6b7537663843c7e8ae55e71ca4f44c4623e8a1a5556c9f5434f1279",
+            "3774bc21c82c8db1a22edd411858b00fa307e6d63b1f1703328cb2903a347152"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/e2795ac4-c707-4f5d-81ec-b24b04ed7117/6cd79396-8312-493b-bfbb-643d24fb173d.png"
+        },
+        {
+          "catalog_color": "Trắng móc tím đế xanh",
+          "ready_directory": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2",
+          "image_count": 10,
+          "ordered_sha256": [
+            "84bd9e81b2b2bdc6b5e548a8662df0a7aedb504174a38a43a0161f7b21119df4",
+            "4bc9f250019da2250072fec2e81f18e6690b51c86bfbff68762891760dbe094a",
+            "1dc1423434aa263aaeda945584bb0d2a52b58661e10429b0525ff732fbef2877",
+            "8e5f241b5ca7d7d38663515381c5e37c9a790971cc51147da1a3c74180590478",
+            "94bb71a1dadaf12a8f13763a0bb1e235b387c610d53eaeba27fb9470a433c146",
+            "cea8b55aeac9feb14663512dcc05826031b2b7d883e210c89b7be833d4bfa0c9",
+            "1311bd0a4a9fad16ca44e8124a2acc3ac86d1af840793ae836e7397e91e4dd94",
+            "904243b5d3b8fc1da9cec3e9d8f7c03cb739f3db38c97e521f261cf44856fb9c",
+            "48909b5ee96ab8cd675190130e632e6a40e1453fa756974e295f81d67ea2e1cf",
+            "debe0ba5396ea6ea885dd39f4e45515ea3ad816a38455ada7ccba273875e4708"
+          ],
+          "cover_url": "https://media.yeubongda.shop/products/e2795ac4-c707-4f5d-81ec-b24b04ed7117/577a9e9d-bc56-4483-959e-4b19549d8a77.png"
+        }
+      ]
+    }
+  ]
+}
