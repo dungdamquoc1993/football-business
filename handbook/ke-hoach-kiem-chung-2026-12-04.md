@@ -29,6 +29,8 @@ Mốc rà dự kiến là **24/01/2027** theo lịch trên. Nếu ba giai đoạ
 
 **Mốc 11/12:** Dũng báo đã đăng ký Shopee và TikTok Shop và vào được trang quản trị của cả hai. Dũng mô tả hai gian hàng còn trống.
 
+**Kiểm tra API TikTok Shop ngày 11/12:** TTS Open Toolkit đăng nhập được Partner Center và đọc được bản nháp tích hợp tại Việt Nam. Toolkit ghi nhận dịch vụ chưa bật API và chưa có App Key. Giao diện hiện yêu cầu hoàn tất đăng ký đối tác. Chưa xác minh yêu cầu giấy tờ áp dụng cho tài khoản này.
+
 ## Điều kiện hoàn tất trước khi chốt
 
 Dũng chọn chốt tiếp hay dừng sau khi đã làm đủ các việc, vận hành cùng lúc và có kết quả để đọc lại.
