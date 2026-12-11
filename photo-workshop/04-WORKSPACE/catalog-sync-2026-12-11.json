@@ -260,5 +260,15 @@
         "height": 1200
       }
     ]
+  },
+  "tiktok_size_chart": {
+    "source": "marketing/meta-agent/instructions.md#2-tư-vấn-size",
+    "basis": "NMS reference measurements used for shop sizing guidance",
+    "product_slug": "xstars-tiempo-8",
+    "admin_plan_id": "7ac0980d-413f-42fe-84d2-fa19e91e8354",
+    "url": "https://media.yeubongda.shop/products/9d8b59e8-2e30-4a9e-b78e-2cd0a30b49c1/30ee07de-c952-4d34-b853-f3e84ddffbd7.png",
+    "sha256": "2a0101f9ad52625e767022a963124b8fbac60c9407a2cb357ac1df54104cd2bd",
+    "width": 1200,
+    "height": 1200
   }
 }
