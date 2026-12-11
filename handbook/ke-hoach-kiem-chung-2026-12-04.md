@@ -31,6 +31,8 @@ Mốc rà dự kiến là **24/01/2027** theo lịch trên. Nếu ba giai đoạ
 
 **Kiểm tra API TikTok Shop ngày 11/12:** TTS Open Toolkit đăng nhập được Partner Center và đọc được bản nháp tích hợp tại Việt Nam. Toolkit ghi nhận dịch vụ chưa bật API và chưa có App Key. Giao diện hiện yêu cầu hoàn tất đăng ký đối tác. Chưa xác minh yêu cầu giấy tờ áp dụng cho tài khoản này.
 
+**Ứng dụng TikTok Shop thứ hai ngày 11/12:** Dũng tạo ứng dụng khác có cấu hình URL chuyển hướng. Ảnh Partner Center xác nhận ứng dụng này đã hiện App Key và App Secret. Chưa xác nhận ủy quyền shop hoặc gọi API shop thật.
+
 ## Điều kiện hoàn tất trước khi chốt
 
 Dũng chọn chốt tiếp hay dừng sau khi đã làm đủ các việc, vận hành cùng lúc và có kết quả để đọc lại.
