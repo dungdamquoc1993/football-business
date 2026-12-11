@@ -2,16 +2,16 @@
 
 Dự toán ngày 11/12/2026 cho đơn một đôi giày. Biên lời tính trên tiền hàng sau giảm giá do shop tài trợ, trước chi phí cố định và công vận hành. Đơn vị trong bảng là đồng.
 
-| Mẫu giày | Giá mua/đôi | Cước nhập/đôi | Giá catalog hiện tại | Biên TikTok ở giá catalog, tắt Extra | Giá đạt 15%, tắt Extra | Giá đạt 15%, bật Extra | Lời/đôi ở giá 15%, tắt Extra |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| XStars Bata vải ráp đế TF | 80.000 | 1.000 | 168.993 | 5,2% | **207.000** | **233.000** | 31.365 |
-| XStars Nemeziz Messi 19 TF | 140.000 | 1.000 | 291.462 | 7,4% | **342.000** | **385.000** | 51.690 |
-| Winbro F50 Hyperfast | 150.000 | 3.902 | 316.000 | 7,4% | **371.000** | **417.000** | 56.043 |
-| XStars Vapor Elite 17 | 160.000 | 1.000 | 327.534 | 7,0% | **387.000** | **435.000** | 58.465 |
-| XStars Tiempo Legend 8 Pro TF | 200.000 | 1.000 | 398.066 | 6,3% | **476.000** | **537.000** | 71.420 |
-| Winbro Mercurial Vapor 16 | 220.000 | 3.902 | 452.088 | 7,6% | **528.000** | **595.000** | 79.458 |
+| Mẫu giày | Giá mua/đôi | Cước nhập/đôi | Giá đạt 15%, tắt Extra | Lời/đôi, tắt Extra | Giá đạt 15%, bật Extra | Lời/đôi, bật Extra |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| XStars Bata vải ráp đế TF | 80.000 | 1.000 | **207.000** | 31.365 | **233.000** | 35.185 |
+| XStars Nemeziz Messi 19 TF | 140.000 | 1.000 | **342.000** | 51.690 | **385.000** | 58.025 |
+| Winbro F50 Hyperfast | 150.000 | 3.902 | **371.000** | 56.043 | **417.000** | 62.563 |
+| XStars Vapor Elite 17 | 160.000 | 1.000 | **387.000** | 58.465 | **435.000** | 65.275 |
+| XStars Tiempo Legend 8 Pro TF | 200.000 | 1.000 | **476.000** | 71.420 | **537.000** | 80.865 |
+| Winbro Mercurial Vapor 16 | 220.000 | 3.902 | **528.000** | 79.458 | **595.000** | 89.573 |
 
-Giá đạt 15% được làm tròn **lên** đến 1.000đ. Giá catalog là mốc so sánh lấy từ Admin. Giá trong hai cột mục tiêu là tiền hàng sau phần giảm do shop chịu. Nếu shop tự giảm thêm 20.000đ/đơn thì giá niêm yết phải cao hơn mốc trong bảng 20.000đ để giữ cùng biên.
+Giá đạt 15% được làm tròn **lên** đến 1.000đ. Giá trong hai cột mục tiêu là tiền hàng sau phần giảm do shop chịu. Nếu shop tự giảm thêm 20.000đ/đơn thì giá niêm yết phải cao hơn mốc trong bảng 20.000đ để giữ cùng biên.
 
 ## Phí và công thức
 
