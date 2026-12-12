@@ -14,6 +14,8 @@ Dũng chọn bắt đầu từ thứ Hai 07/12 theo thứ tự **làm video bán
 
 **Hướng làm lô video tiếp theo — 08/12:** Tuần này Dũng tập trung vào một mẫu XSTARS Tiempo 8 với bốn phối màu. Dũng chọn quay sản phẩm thật và dựng clip hoàn chỉnh từ cảnh quay thật theo quy trình thủ công. Qua quá trình làm và dựng xong lô này, chỉ đưa AI vào khi thấy một khâu cụ thể phù hợp và có thể đối chiếu với cách đã làm thủ công.
 
+**Mốc quay 12/12:** Dũng báo đã quay xong lô Tiempo 8 và chốt để cùng người quay dựng 8 video với giá trọn gói 800.000đ. Chưa ghi nhận bàn giao clip dựng. Dũng dự kiến quay tiếp khoảng 9h ngày 13/12, khoảng hai sản phẩm, đang cân nhắc F50. [Kịch bản và shot list đề xuất](../marketing/video/2026-12-13-f50-va-bata.md) chuẩn bị cho buổi quay.
+
 **Cách đo agent đề xuất:** Video tính theo một lô và chia cho số clip đủ chuẩn đăng, gồm cả công và phí của phiên bản bị bỏ. Livestream tính công chuẩn bị, thời gian lên sóng, xử lý chốt đơn và các khoản chi theo buổi. Ghi chi phí ads riêng để đọc tổng chi phí trên đơn giao thành công. Khi rà camp phối hợp ảnh và video, đọc số ở cả cấp nhóm màu và cấp creative theo tiền đã phân phối.
 
 ### Lịch dự kiến và phần việc tăng thêm
