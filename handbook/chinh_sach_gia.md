@@ -64,7 +64,9 @@ Nếu có chỉ dẫn/ngoại lệ mới thì cập nhật tài liệu này trư
   tính theo số đôi từng mẫu nhân đơn giá tương ứng. Hai đôi ráp đế 350.000đ,
   hai đôi đế bệt 284.000đ, một đôi mỗi mẫu 317.000đ. Giá đã gồm ship.
 - Admin lưu giá lẻ theo SKU. Báo giá nhiều đôi áp dụng ở Messenger và khi chốt
-  đơn, xuất theo đúng từng SKU. Giá chốt ưu tiên hơn giá tính theo hệ số.
+  đơn, xuất theo đúng từng SKU. Trang sản phẩm trên website hiển thị giá lẻ và
+  ghi ưu đãi từ 2 đôi khi đặt qua Messenger. Giá chốt ưu tiên hơn giá tính theo
+  hệ số.
 
 ### Phụ kiện — Dũng chốt 13/11/2026
 
