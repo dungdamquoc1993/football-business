@@ -1,5 +1,21 @@
 # Kế hoạch kiểm chứng Football Business — 04/12/2026
 
+## Phạm vi và mốc quyết định cập nhật 13/12/2026
+
+Đến hết **31/12/2026**, tập trung thử TikTok Shop với gian hàng, video bán hàng,
+quảng cáo TikTok và livestream. Duy trì Facebook trong thời gian thử. Bỏ Shopee
+khỏi đợt kiểm chứng và chỉ nhập để bù size. Lịch sang tháng 1 và các điều kiện
+hoàn tất ngày 04/12 bên dưới được giữ để tra lại kế hoạch ban đầu.
+
+Ngày 31/12, Dũng quyết định có tiếp tục cấp tiền và công sức cho shop dựa trên
+tiền thực thu, chi phí, công vận hành và triển vọng cải thiện trong nhịp mình
+có thể duy trì. Dũng chấp nhận còn câu hỏi chưa có lời đáp để dành thời gian
+cho hướng khác. Nếu phần thu lại thiếu triển vọng so với công và tiền cần bỏ
+ra, chuyển sang xả hàng thu hồi vốn từ **01/01/2027**. Việc theo dõi giao, hoàn
+và đối soát đơn đã phát sinh có thể tiếp tục sau mốc quyết định.
+
+## Kế hoạch ban đầu ngày 04/12 và các mốc đã ghi nhận
+
 Dũng chọn thu gọn nhập hàng, ưu tiên bù size cho mẫu đang bán. Hoàn thành các phép thử về mẫu, sản xuất nội dung và kênh bán trước khi đánh giá có tiếp tục bỏ vốn vào shop. Giữ nhịp làm đầy đủ trong thời gian thử và thu kết quả đến đơn thực giao, hoàn và tiền về.
 
 ## Đợt quảng cáo đầu tháng 12
