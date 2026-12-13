@@ -26,7 +26,6 @@ Thiếu giá C1 hoặc chi phí cần thiết thì làm rõ, không tự lấy g
 
 ## Ngoại lệ và quyền chốt giá
 
-- **Bata ráp đế (`xstars-bata-air-zoom`): hệ số 1,66**, giá mua C1 80k.
 - **Tiempo 8 (`xstars-tiempo-8`): giá bán Dũng chốt 398.066đ**, thay mức tính
   tự động 399.678đ. Giá C1 vẫn 200k, hệ số tham chiếu vẫn 1,8. Không sửa giá mua
   hay hệ số để ép công thức khớp giá bán đã chốt.
@@ -53,6 +52,19 @@ vẫn có thể hiển thị 399.678đ cho Tiempo; đó không phải lệnh ghi
 Nếu có chỉ dẫn/ngoại lệ mới thì cập nhật tài liệu này trước khi coi là policy.
 
 ## Khi thêm hàng hoặc tư vấn tiếp
+
+### Giá Bata — Dũng chốt 13/12/2026
+
+| Mẫu | Đơn 1 đôi | Đơn từ 2 đôi Bata, tính mỗi đôi |
+| --- | ---: | ---: |
+| Bata vải ráp đế TF (`xstars-bata-air-zoom`) | 188.000đ | 175.000đ |
+| Bata đế bệt (`xstars-bata-de-bet`) | 150.000đ | 142.000đ |
+
+- Cộng số đôi của hai mẫu trong cùng đơn để xét ưu đãi. Tổng đơn từ 2 đôi Bata
+  tính theo số đôi từng mẫu nhân đơn giá tương ứng. Hai đôi ráp đế 350.000đ,
+  hai đôi đế bệt 284.000đ, một đôi mỗi mẫu 317.000đ. Giá đã gồm ship.
+- Admin lưu giá lẻ theo SKU. Báo giá nhiều đôi áp dụng ở Messenger và khi chốt
+  đơn, xuất theo đúng từng SKU. Giá chốt ưu tiên hơn giá tính theo hệ số.
 
 ### Phụ kiện — Dũng chốt 13/11/2026
 

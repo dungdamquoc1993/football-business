@@ -16,6 +16,7 @@ Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc �
 
 - [ ] Rà khách thêm một lượt, xử lý tin mới và cập nhật các việc còn chờ.
 - [ ] Chốt danh sách gửi hôm nay. Kiểm đủ thông tin khách, hàng thực có thể gửi, số lượng, giá và COD; thiếu gì xử lý trước khi tạo đơn.
+  Với đơn Bata, kiểm giá theo tổng số đôi Bata trong đơn và đơn giá từng loại đế. [Bảng giá Bata](chinh_sach_gia.md#giá-bata--dũng-chốt-13122026).
 
 ### 17h–18h30 — Tạo đơn, đóng và gửi hàng
 
