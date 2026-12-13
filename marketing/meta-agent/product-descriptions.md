@@ -124,37 +124,7 @@ Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nế
 
 ## XStars Tiempo Legend 8 Pro TF
 
-### Đỏ trắng, móc đen
-
-📏 Size nhận đặt: 38, 39, 40, 41, 42, 43, 44, 45.
-
-- Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
-- Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
-- Gợi ý cho anh em thích điều tiết, kiểm soát bóng, chuyền chọc khe, sút mu và cứa lòng.
-
-Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nếu size khách cần nằm ngoài danh sách, báo rõ và có thể gửi ảnh sản phẩm khác nhận đúng size đó. Không hẹn nhập lại hoặc gợi ý size lệch để chốt đơn. Hàng có sẵn, giữ hàng và ngày giao cần shop xác nhận.
-
-### Trắng, móc vàng
-
-📏 Size nhận đặt: 38, 39, 40, 41, 42, 43, 44, 45.
-
-- Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
-- Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
-- Gợi ý cho anh em thích điều tiết, kiểm soát bóng, chuyền chọc khe, sút mu và cứa lòng.
-
-Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nếu size khách cần nằm ngoài danh sách, báo rõ và có thể gửi ảnh sản phẩm khác nhận đúng size đó. Không hẹn nhập lại hoặc gợi ý size lệch để chốt đơn. Hàng có sẵn, giữ hàng và ngày giao cần shop xác nhận.
-
-### Xanh dương, móc bạc
-
-📏 Size nhận đặt: 38, 39, 40, 41, 42, 43, 44, 45.
-
-- Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
-- Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
-- Gợi ý cho anh em thích điều tiết, kiểm soát bóng, chuyền chọc khe, sút mu và cứa lòng.
-
-Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nếu size khách cần nằm ngoài danh sách, báo rõ và có thể gửi ảnh sản phẩm khác nhận đúng size đó. Không hẹn nhập lại hoặc gợi ý size lệch để chốt đơn. Hàng có sẵn, giữ hàng và ngày giao cần shop xác nhận.
-
-### Xanh nhạt trắng, móc chanh
+### Đỏ trắng, móc đen / Trắng, móc vàng / Xanh dương, móc bạc / Xanh nhạt trắng, móc chanh
 
 📏 Size nhận đặt: 38, 39, 40, 41, 42, 43, 44, 45.
 
