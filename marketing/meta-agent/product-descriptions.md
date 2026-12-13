@@ -68,7 +68,9 @@ Chuyển shop xác nhận đúng màu và size trước khi nhận đặt. Nếu
 
 📏 Size nhận đặt: 39, 40, 41, 42, 43.
 
-- Giày Bata đế cao su bệt. Nếu khách hỏi mẫu đế đinh dăm cho sân cỏ nhân tạo thì giới thiệu Bata ráp đế TF.
+- Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
+- Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
+- Nếu khách cần đế đinh dăm cho sân cỏ nhân tạo, giới thiệu Bata ráp đế TF.
 
 Chỉ tư vấn size trong danh sách. Chuyển shop xác nhận đúng màu, size và số lượng trước khi nhận đặt.
 
