@@ -36,6 +36,8 @@ Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nế
 
 📏 Size nhận đặt: 39, 40, 41, 42. // Đang hết size 43.
 
+Giá đã gồm ship. Mua 1 đôi 188.000đ. Mua từ 2 đôi Bata cùng đơn, ráp đế còn 175.000đ/đôi. Hai đôi ráp đế 350.000đ. Có thể phối 1 ráp đế + 1 đế bệt, tổng 317.000đ.
+
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
@@ -46,6 +48,8 @@ Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nế
 
 📏 Size nhận đặt: 39, 40, 41, 42, 43.
 
+Giá đã gồm ship. Mua 1 đôi 188.000đ. Mua từ 2 đôi Bata cùng đơn, ráp đế còn 175.000đ/đôi. Hai đôi ráp đế 350.000đ. Có thể phối 1 ráp đế + 1 đế bệt, tổng 317.000đ.
+
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
@@ -55,6 +59,8 @@ Chuyển shop xác nhận đúng màu và size trước khi nhận đặt. Nếu
 ### Trắng bạc
 
 📏 Size nhận đặt: 39, 42, 43. // Đang hết size 40, 41.
+
+Giá đã gồm ship. Mua 1 đôi 188.000đ. Mua từ 2 đôi Bata cùng đơn, ráp đế còn 175.000đ/đôi. Hai đôi ráp đế 350.000đ. Có thể phối 1 ráp đế + 1 đế bệt, tổng 317.000đ.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -67,6 +73,8 @@ Chuyển shop xác nhận đúng màu và size trước khi nhận đặt. Nếu
 ### Trắng, sọc xanh / Trắng, sọc đỏ
 
 📏 Size nhận đặt: 39, 40, 41, 42, 43.
+
+Giá đã gồm ship. Mua 1 đôi 150.000đ. Mua từ 2 đôi Bata cùng đơn, đế bệt còn 142.000đ/đôi. Hai đôi đế bệt 284.000đ. Có thể phối 1 ráp đế + 1 đế bệt, tổng 317.000đ.
 
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
