@@ -64,19 +64,11 @@ Chuyển shop xác nhận đúng màu và size trước khi nhận đặt. Nếu
 
 ## Bata đế bệt
 
-### Trắng, sọc xanh
+### Trắng, sọc xanh / Trắng, sọc đỏ
 
 📏 Size nhận đặt: 39, 40, 41, 42, 43.
 
-- Giày Bata trắng sọc xanh, đế cao su bệt. Nếu khách hỏi mẫu đế đinh dăm cho sân cỏ nhân tạo thì giới thiệu Bata ráp đế TF.
-
-Chỉ tư vấn size trong danh sách. Chuyển shop xác nhận đúng màu, size và số lượng trước khi nhận đặt.
-
-### Trắng, sọc đỏ
-
-📏 Size nhận đặt: 39, 40, 41, 42, 43.
-
-- Giày Bata trắng sọc đỏ, đế cao su bệt. Nếu khách hỏi mẫu đế đinh dăm cho sân cỏ nhân tạo thì giới thiệu Bata ráp đế TF.
+- Giày Bata đế cao su bệt. Nếu khách hỏi mẫu đế đinh dăm cho sân cỏ nhân tạo thì giới thiệu Bata ráp đế TF.
 
 Chỉ tư vấn size trong danh sách. Chuyển shop xác nhận đúng màu, size và số lượng trước khi nhận đặt.
 

@@ -4,8 +4,9 @@
   trò chuyện, tư vấn, nhận đặt và chuyển việc cho Dũng. Giữ trong một file để
   đọc và dán trọn bộ.
 - [Product descriptions](product-descriptions.md): mô tả sản phẩm để dùng trong
-  danh mục của Meta Agent. Với mỗi màu, dán nội dung dưới tiêu đề mang tên màu
-  đó. Các màu có cùng mô tả và tình trạng size nằm chung một tiêu đề.
+  danh mục của Meta Agent. Gộp các màu cùng mẫu vào một mô tả khi các màu có
+  cùng size nhận đặt, cách nhận đặt và đặc điểm cần tư vấn. Liệt kê tên màu ở
+  tiêu đề, rồi dán cùng đoạn mô tả đó vào mục của từng màu trên Meta.
 
 Giữ nội dung dán vào ô mô tả dưới 1.000 ký tự, tính cả khoảng trắng và xuống dòng,
 để sửa được trên điện thoại. Đặt danh sách size nhận đặt ở đầu, rồi đến các đặc
