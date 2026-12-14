@@ -17,8 +17,9 @@ và đối soát đơn đã phát sinh có thể tiếp tục sau mốc quyết 
 **Mốc TikTok Shop 14/12:** Dũng báo đã đăng sản phẩm, kết nối tài khoản TikTok
 và đăng các clip review AI của Tiempo. Seller Center hiển thị sáu mẫu trên kệ,
 trong đó XStars Tiempo Legend 8 Pro TF lên kệ lúc 13:36 với giá niêm yết
-398.000đ. Báo cáo chi tiết video khi rà mới đến hết 13/12. Cần kiểm tra giỏ hàng
-trực tiếp trên các clip Tiempo để xác nhận khách bấm được sang đúng sản phẩm.
+398.000đ. Dũng thử từ phía người mua và xác nhận đặt được, tại lần thử có ưu đãi
+6% do TikTok hiển thị. Báo cáo chi tiết video khi rà mới đến hết 13/12. Chưa có
+kết quả giao và đối soát từ lần kiểm tra này.
 
 ## Kế hoạch ban đầu ngày 04/12 và các mốc đã ghi nhận
 
