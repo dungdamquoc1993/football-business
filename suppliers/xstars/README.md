@@ -52,3 +52,21 @@ Dũng xác nhận xưởng đã báo hết 2 đôi xanh dương móc bạc size 
 Đã kiểm tra phiếu nhập Admin `XSTARS-20261202-NHAN-20261206-23DOI` (ID `119a800c-f030-542a-8772-c1ec8c805803`). Phiếu gồm 23 đôi, tiền hàng 4.600.000đ, cước riêng chưa ghi nhận. Đã tạo bốn SKU size 45 và ghi tồn đầu 0 theo xác nhận của Dũng (phiếu kiểm ID `0b11889f-460b-5847-9edb-bde4a5a9c2b4`). Sau nhập, mỗi màu size 45 có 1 đôi.
 
 Phiếu chi tiền hàng đã ghi và kiểm tra trong Admin (ID `cb03b07c-6feb-57b9-943b-b313cb8a212c`), ngày 06/12 theo ngày Dũng xác nhận đã trả.
+
+## Đối chiếu lô hàng về 13/12/2026
+
+Ảnh sổ kiểm `IMG_3207.PNG` khớp từng mẫu, màu và size với ảnh phiếu XStars ngày
+10/12/2026 mà Dũng xác nhận là bản chốt. Tổng 35 đôi gồm 8 Tiempo 8, 13 Bata ráp
+đế, 10 Bata đế bẹt và 4 Vapor hồng. Ô Vapor hồng size 43 ghi 1 đôi cạnh số 0 đã gạch.
+
+Tiền hàng theo ảnh phiếu là 3.880.000đ, khớp số Dũng xác nhận đã thanh toán.
+
+Đã kiểm tra phiếu nhập Admin `XSTARS-20261210-NHAN-20261213-35DOI` (ID
+`729ebff7-7029-5c8d-a5b7-07a94b2aff91`), đủ 35 đôi, 25 dòng SKU và tiền hàng
+3.880.000đ. Cước riêng chưa được xác nhận.
+
+Dũng xác nhận trước lô chưa có Bata đế bẹt. Đã tạo sản phẩm Admin
+`xstars-bata-de-bet` và ghi tồn đầu 0 (phiếu kiểm ID
+`f8c7b79d-8e35-58a6-b1e6-e2322caa363e`). Hai màu trắng sọc xanh và trắng sọc đỏ
+đều nhập một đôi mỗi size 39–43, giá mua 60.000đ/đôi. Sản phẩm lưu dạng nháp,
+chờ Dũng bổ sung giá bán.
