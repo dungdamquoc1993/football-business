@@ -1,0 +1,23 @@
+{
+  "release_id": "2026-12-13-bata-de-bet-product-v01",
+  "product": "xstars-bata-de-bet",
+  "released_at": "2026-12-13T15:49:38+07:00",
+  "approval_reference": "dung-chat-2026-12-13-bata-flat-sole-ready",
+  "approval_source": "Dũng in chat",
+  "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-de-bet",
+  "admin_upload_record": "admin-upload-v01.json",
+  "entries": [
+    {
+      "image_id": "IMG-bata-de-bet-white-blue-stripe-v01-01",
+      "sha256": "cc0ff9863cc7ab5486c1e3fc4f381a0626a1bba96fb42df66f98a9c4126142b2",
+      "color": "white-blue-stripe",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v01/01-side-and-outsole-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-de-bet-white-red-stripe-v01-01",
+      "sha256": "36283de91bb8298886b4970dfbb1f7aa492f92fc02542c3b44442f0446811da2",
+      "color": "white-red-stripe",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v01/01-side-and-outsole-v01.png"
+    }
+  ]
+}

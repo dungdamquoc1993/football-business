@@ -5311,6 +5311,28 @@
       "product_color": null,
       "visual_review": "Inspected from JPEG: Turquoise with green and black Winbro sample. Catalog variant pending verification.",
       "provenance_note": "User self-capture supplied in the Desktop Winbro folder on 2026-12-03. HEIC copy verified byte for byte."
+    },
+    {
+      "asset_id": "SRC-0461",
+      "original_path": "Dũng chat, 2026-12-13 15:44 ICT, attachment 1",
+      "path": "photo-workshop/04-WORKSPACE/sources/supplier-photos/2026-12-13-bata-flat-sole/white-red-stripe-supplier-original.png",
+      "sha256": "3f3e0ccf4904ed169d838bb5116d674e183d6f0fec38c8d6f2e1562542148f89",
+      "bytes": 2007279,
+      "source_type": "supplier-photos",
+      "product_color": "xstars-bata-de-bet/white-red-stripe",
+      "visual_review": "Inspected: white flat-sole Bata with red stripes, lateral side and gum outsole.",
+      "provenance_note": "Supplier-branded photo supplied by Dũng as a chat attachment. Preserved byte for byte from the attachment."
+    },
+    {
+      "asset_id": "SRC-0462",
+      "original_path": "Dũng chat, 2026-12-13 15:44 ICT, attachment 2",
+      "path": "photo-workshop/04-WORKSPACE/sources/supplier-photos/2026-12-13-bata-flat-sole/white-blue-stripe-supplier-original.png",
+      "sha256": "6dd69e16274dec94b0bf81969304f312971a2524b9f7bb0f0ba59b108d80a3e1",
+      "bytes": 1772964,
+      "source_type": "supplier-photos",
+      "product_color": "xstars-bata-de-bet/white-blue-stripe",
+      "visual_review": "Inspected: white flat-sole Bata with blue stripes, lateral side and gum outsole.",
+      "provenance_note": "Supplier-branded photo supplied by Dũng as a chat attachment. Preserved byte for byte from the attachment."
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "product": "xstars-bata-de-bet",
+  "product_id": "4ebdd086-eb24-4022-abc3-208f272d3ea0",
+  "plan_id": "56fbc302-70e7-43e2-b32a-666dc5c43056",
+  "verified_at": "2026-12-13 08:47:06.076471+00:00",
+  "product_status": "draft",
+  "scope": "Temporary catalog gallery and color thumbnails",
+  "default_image_id": "IMG-bata-de-bet-white-blue-stripe-v01-01",
+  "images": [
+    {
+      "image_id": "IMG-bata-de-bet-white-blue-stripe-v01-01",
+      "catalog_color": "Trắng, sọc xanh",
+      "option_value_id": "db0e09f8-7715-44b4-8b09-3d3541c0a3f4",
+      "media_id": "13163427-9945-47ac-898d-4995a2e41c23",
+      "sha256": "cc0ff9863cc7ab5486c1e3fc4f381a0626a1bba96fb42df66f98a9c4126142b2",
+      "sort_order": 0,
+      "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v01/01-side-and-outsole-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-de-bet-white-red-stripe-v01-01",
+      "catalog_color": "Trắng, sọc đỏ",
+      "option_value_id": "06efaecf-1821-47d6-9de1-90e152a7e5fb",
+      "media_id": "dc405dea-8b95-4992-82ca-b7ce3b796f64",
+      "sha256": "36283de91bb8298886b4970dfbb1f7aa492f92fc02542c3b44442f0446811da2",
+      "sort_order": 1,
+      "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v01/01-side-and-outsole-v01.png"
+    }
+  ]
+}

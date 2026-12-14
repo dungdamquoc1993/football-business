@@ -1,0 +1,26 @@
+[
+  {
+    "image_id": "IMG-messi-red-white-two-stripes-v01-01",
+    "submitted_path": "photo-workshop/02-REVIEW/xstars-messi/red-white/two-stripes-v01/01-outer-side-v01.png",
+    "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-14-messi-red-white-two-stripes/review-history/two-stripes-v01/01-outer-side-v01.png",
+    "sha256": "5c35e954bf100ed4e2d511fc6e8fc801484e3f4feb235d073a921c2b73d5e63c"
+  },
+  {
+    "image_id": "IMG-messi-red-white-two-stripes-v01-02",
+    "submitted_path": "photo-workshop/02-REVIEW/xstars-messi/red-white/two-stripes-v01/02-pair-at-angle-v01.png",
+    "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-14-messi-red-white-two-stripes/review-history/two-stripes-v01/02-pair-at-angle-v01.png",
+    "sha256": "c9908e7a5afa6525ef1beb29cdf96839c693b2593e976f74a37b1e9432f4b770"
+  },
+  {
+    "image_id": "IMG-messi-red-white-two-stripes-v01-03",
+    "submitted_path": "photo-workshop/02-REVIEW/xstars-messi/red-white/two-stripes-v01/03-top-view-v01.png",
+    "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-14-messi-red-white-two-stripes/review-history/two-stripes-v01/03-top-view-v01.png",
+    "sha256": "22b47118a4ba91e4933fe0f77b7a7eba27052bcd454e6911afb529c68124ce9d"
+  },
+  {
+    "image_id": "IMG-messi-red-white-two-stripes-v01-04",
+    "submitted_path": "photo-workshop/02-REVIEW/xstars-messi/red-white/two-stripes-v01/04-pair-with-outsole-v01.png",
+    "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-14-messi-red-white-two-stripes/review-history/two-stripes-v01/04-pair-with-outsole-v01.png",
+    "sha256": "d41d3c7f9ee608ff73f91790b281bc8e80dd669438dea6c005567a98e5994651"
+  }
+]

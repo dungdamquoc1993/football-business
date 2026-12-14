@@ -8,6 +8,8 @@ Drop new photos in **01-INBOX** → review in **02-REVIEW** → use approved ima
 - **03-READY/By-campaign:** Frozen campaign selections.
 - **04-WORKSPACE:** Canonical originals, job briefs, prompts, runs, approvals, release and Admin upload records.
 
+2026-12-13: **Bata flat-sole V01, two product photos**. [Ready images](03-READY/By-product/xstars-bata-de-bet) and [release record](04-WORKSPACE/jobs/2026-12-13-bata-flat-sole-temporary/release-v01.json).
+
 2026-12-05: **Tiempo 8 UGC unboxing videos, four colors**. [Local video folder](03-READY/By-product/xstars-tiempo-8/videos/2026-12-05-ugc-unboxing/) and [prompt, references and video notes](../marketing/prompt-library/2026-12-05-tiempo-unboxing.md).
 
 2026-12-05: **Bata white-silver V3, four studio images for temporary use**. [Ready set](03-READY/By-product/xstars-bata-air-zoom/white-silver-v3), [quick preview](03-READY/Preview/bata--white-silver.jpg) and [release record](04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/release-v3.json).
