@@ -14,6 +14,12 @@ cho hướng khác. Nếu phần thu lại thiếu triển vọng so với công
 ra, chuyển sang xả hàng thu hồi vốn từ **01/01/2027**. Việc theo dõi giao, hoàn
 và đối soát đơn đã phát sinh có thể tiếp tục sau mốc quyết định.
 
+**Mốc TikTok Shop 14/12:** Dũng báo đã đăng sản phẩm, kết nối tài khoản TikTok
+và đăng các clip review AI của Tiempo. Seller Center hiển thị sáu mẫu trên kệ,
+trong đó XStars Tiempo Legend 8 Pro TF lên kệ lúc 13:36 với giá niêm yết
+398.000đ. Báo cáo chi tiết video khi rà mới đến hết 13/12. Cần kiểm tra giỏ hàng
+trực tiếp trên các clip Tiempo để xác nhận khách bấm được sang đúng sản phẩm.
+
 ## Kế hoạch ban đầu ngày 04/12 và các mốc đã ghi nhận
 
 Dũng chọn thu gọn nhập hàng, ưu tiên bù size cho mẫu đang bán. Hoàn thành các phép thử về mẫu, sản xuất nội dung và kênh bán trước khi đánh giá có tiếp tục bỏ vốn vào shop. Giữ nhịp làm đầy đủ trong thời gian thử và thu kết quả đến đơn thực giao, hoàn và tiền về.
