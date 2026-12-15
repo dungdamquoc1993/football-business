@@ -2,6 +2,8 @@
 
 Nhập theo từng **màu × size** ở cột **Hàng có sẵn**. Số **0** là đặt hết hàng. Dấu **—** là bỏ qua nếu Seller Center không có biến thể tương ứng.
 
+**Đã áp dụng ngày 15/12/2026, kiểm lại lúc 10:09.** Seller Center báo cập nhật thành công **59 SKU**. Danh sách trên kệ xác nhận Tiempo **54**, Vapor 17 **21**, Winbro Vapor 16 **19**, Messi **54** và Winbro F50 **38** đôi. Bata vẫn hiển thị **1 đôi**. Messi hiện có 36 SKU, toàn bộ thuộc size 38–43. Lượt đọc Admin trước khi tải tệp ghi nhận thêm một đôi Tiempo xanh nhạt size 40, nâng phần chừa Facebook từ **39 lên 40 đôi** tại thời điểm đó.
+
 | Mẫu | Đề xuất nhập TikTok | Cách chia |
 | --- | ---: | --- |
 | XStars Tiempo Legend 8 Pro TF | **54 đôi** | Từ 93 đôi trong Admin, chừa **39 đôi** cho Facebook |
