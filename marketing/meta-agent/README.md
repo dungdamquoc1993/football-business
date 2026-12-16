@@ -63,6 +63,13 @@ lỗi. Ở lượt thử lại lúc 13:40, AI dán URL ảnh `scontent` và xin 
 giao hàng khi Dũng đang yêu cầu xem ảnh. Chưa xác định được nguyên nhân lỗi
 đính kèm.
 
+Ở lượt xem Winbro Mercurial Vapor 16 TF lúc 14:07, hai phối hiện trong
+Messenger với biểu tượng phát và `0:00`. Bản đồng bộ ghi hai tệp `video/mp4`.
+Hai URL `image_link` trong CSV trả ảnh PNG. Chưa đo được thời lượng tệp MP4
+hoặc xác định nguồn Meta dùng để tạo tệp. Tin chữ sau đó vẫn xin thông tin
+giao hàng khi khách đang chọn màu. Chưa có xác nhận bản Instructions mới đã
+được lưu trên Meta ở thời điểm lượt thử này.
+
 Sau khi cập nhật Instructions, dùng
 [Test chat của Meta](https://business.facebook.com/business/learn/messenger-ai-agents)
 để hỏi lần lượt “Cho xem ảnh Tiempo đỏ trắng size 43” và “Cho xem đủ 4 màu
@@ -88,6 +95,19 @@ assets** từ Page có 57 mục. Popup **Products** của AI hiển thị 225 m�
 cho chọn theo catalogue qua **Change catalogue**. Lượt kiểm chỉ đọc, chưa đổi
 kết nối. Thẻ Winbro F50 đã hiện ảnh và nút **View listing** trong lượt Dũng thử.
 CSV cấp ảnh từ `image_link` và trang đích của nút từ `link`.
+
+Khi cập nhật một danh mục đang dùng CSV, sửa các dòng liên quan trong
+[file 23 phối](../../meta-catalog-yeu-bong-da.csv) và giữ `id` cũ. Đưa size
+còn bán được và size đã hết vào `description`. Chỉ chuyển `availability`
+sang `out of stock` khi hết toàn bộ size của phối. Dùng `price` cho giá gốc
+đã chốt và `sale_price` cho giá giảm trực tiếp đang áp dụng, ghi dạng
+`452088 VND`. Khi hết ưu đãi, để trống `sale_price` và bỏ câu mô tả ưu đãi.
+Ưu đãi tính theo số đôi cùng đơn nằm trong Instructions.
+
+Tải lại đủ 23 dòng qua **Commerce Manager → Data sources → nguồn đang cấp
+catalogue cho Agent → Re-upload**. Kiểm lượt nhập và thẻ vừa đổi trong
+Products, rồi thử đúng màu, size và giá đó trong Test chat. Dùng chính nguồn
+này ở các lượt sau để giữ một nơi cập nhật giá và tồn cho Agent.
 
 Đề xuất tạo một catalogue riêng tên **Yêu Bóng Đá Shop – Sản phẩm Messenger**,
 tải [CSV 23 phối](../../meta-catalog-yeu-bong-da.csv) vào một feed thủ công
