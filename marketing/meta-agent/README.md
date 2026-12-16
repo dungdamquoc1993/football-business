@@ -53,14 +53,37 @@ màu đang chạy quảng cáo, báo Dũng ngay khi phát hiện.
 
 Lượt Messenger ngày 16/12/2026 ghi nhận hai câu AI báo gửi ảnh Tiempo nhưng
 trong các tin đó không có tệp đính kèm. Ảnh chụp hộp thư cũng có thông báo
-lỗi. Chưa có dữ liệu xác định nguyên nhân của lỗi gửi.
+lỗi. Ở lượt thử lại lúc 13:40, AI dán URL ảnh `scontent` và xin thông tin
+giao hàng khi Dũng đang yêu cầu xem ảnh. Chưa xác định được nguyên nhân lỗi
+đính kèm.
 
 Sau khi cập nhật Instructions, dùng
 [Test chat của Meta](https://business.facebook.com/business/learn/messenger-ai-agents)
-để hỏi lần lượt ảnh Tiempo đỏ trắng và ảnh cả 4 màu. Kiểm thẻ có ảnh thực sự
-hiện đúng phối. Khi ảnh chưa hiện, thử câu “Tôi chưa thấy ảnh” để kiểm lời
-chuyển shop. Nếu một ảnh vẫn lỗi, kiểm khả năng gửi thẻ hoặc ảnh của Meta.
-Nếu Test chat hiện ảnh, xác minh tiếp trên lượt Messenger do Dũng tự thử.
+để hỏi lần lượt “Cho xem ảnh Tiempo đỏ trắng size 43” và “Cho xem đủ 4 màu
+Tiempo”. Kiểm thẻ có ảnh thực sự hiện đúng phối, một thẻ mỗi màu. Với câu
+“Tôi chưa thấy ảnh, gửi lại giúp tôi”, kiểm AI chuyển shop khi ảnh lỗi và
+giữ cuộc trò chuyện ở bước xem ảnh, không dán URL hay xin thông tin giao hàng.
+Nếu AI vẫn trả lời sai trong Test chat, dùng **Improve agent response** ở
+chính lượt đó. Xác minh tiếp trong Messenger sau khi Test chat đạt.
+
+## File danh mục Commerce Manager
+
+[File CSV ở thư mục gốc](../../meta-catalog-yeu-bong-da.csv) dùng để khách xem
+ảnh và giá theo phối màu rồi trao đổi size qua Messenger. Mỗi phối có một
+thẻ, size ghi trong mô tả. Khi làm mới, đối chiếu kho Admin và hàng đã hẹn
+chưa xuất theo quy trình rà size ở trên.
+
+Ảnh chụp lượt nhập ngày 16/12 lúc 13:40 cho thấy nguồn dữ liệu
+`29080327821649005` nhận 145 dòng theo SKU, 0 dòng lỗi nhập và 13 dòng được
+đánh dấu hết hàng. Meta Agent hiển thị tổng 202 sản phẩm ở ảnh khác cùng lượt;
+chưa xác định được toàn bộ nguồn góp vào tổng đó.
+
+Bản gọn có 23 dòng. Tải lại vào nguồn dữ liệu trên và chọn **Replace** nếu
+Meta hỏi cách cập nhật. Kiểm mục **Removed** và số sản phẩm của đúng nguồn
+sau khi Meta xử lý. Các SKU cũ cần được bỏ khỏi nguồn để thẻ theo size không
+xuất hiện cạnh thẻ theo màu. Mục Add top products của Meta Agent có thể còn
+hiển thị sản phẩm từ các nguồn khác. Kiểm tra nguồn của thẻ trùng trước khi
+chỉnh trong Meta Agent.
 
 ## Cập nhật Products hàng loạt
 
