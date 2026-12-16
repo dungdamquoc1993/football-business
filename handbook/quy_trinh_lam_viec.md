@@ -1,6 +1,6 @@
 # Quy trình làm việc — Yêu Bóng Đá Shop
 
-Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc được giao. Cập nhật ngày 23/11/2026.
+Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc được giao. Cập nhật ngày 16/12/2026.
 
 ## Checklist mỗi ngày
 
@@ -11,12 +11,15 @@ Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc �
   Dùng cùng phần Messenger đã đọc để cập nhật SaleNote và sổ ý định mua. Mỗi
   sổ tiếp nối mốc tiến độ riêng.
 - [ ] Mở SaleNote, làm các việc đến hẹn. Gọi/nhắn khách cần xác nhận, ghi kết quả và hẹn tiếp nếu chưa xong.
+- [ ] Rà size nhận đặt trong Meta Agent theo [cách cập nhật Products](../marketing/meta-agent/README.md#rà-size-mỗi-ngày).
+  Đối chiếu kho với số đôi đã hẹn chưa xuất và cập nhật các màu có size thay đổi.
 
 ### 16h30–17h — Chốt đợt gửi chiều
 
 - [ ] Rà khách thêm một lượt, xử lý tin mới và cập nhật các việc còn chờ.
 - [ ] Chốt danh sách gửi hôm nay. Kiểm đủ thông tin khách, hàng thực có thể gửi, số lượng, giá và COD; thiếu gì xử lý trước khi tạo đơn.
-  Với đơn Bata, kiểm giá theo tổng số đôi Bata trong đơn và đơn giá từng loại đế. [Bảng giá Bata](chinh_sach_gia.md#giá-bata--dũng-chốt-13122026).
+  Với đơn Noel, kiểm đơn giá từng đôi và một bậc giảm trên tổng tiền giày.
+  [Cách tính giá Noel](chinh_sach_gia.md#noel-và-cuối-năm-2026--đơn-messenger).
 
 ### 17h–18h30 — Tạo đơn, đóng và gửi hàng
 

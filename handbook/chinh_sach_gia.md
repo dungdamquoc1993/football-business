@@ -53,6 +53,19 @@ Nếu có chỉ dẫn/ngoại lệ mới thì cập nhật tài liệu này trư
 
 ## Khi thêm hàng hoặc tư vấn tiếp
 
+### Noel và cuối năm 2026 — đơn Messenger
+
+- Dùng [giá Noel đã chốt theo mẫu](thu-hoi-von-2026-12-16.md#giá-ưu-đãi-trực-tiếp-dũng-chốt)
+  cho năm dòng giảm trực tiếp. Giá gốc tiếp tục lưu trong Admin. Tiempo 8 và
+  XStars Vapor Elite 17 dùng giá hiện hành.
+- Cộng tiền giày theo giá sau giảm trực tiếp hoặc giá hiện hành nếu mẫu chỉ có
+  một mức giá. Tính bậc theo số đôi giày cùng đơn, kể cả phối mẫu, màu hoặc size:
+  2 đôi giảm thêm 10%, 3 đôi 15%, từ 4 đôi 20%. Một đôi dùng đơn giá tương ứng.
+  Áp một bậc lên tổng tiền giày rồi làm tròn đến đồng gần nhất.
+- Freeship đơn giày toàn quốc. Tất, túi và quà nằm ngoài số đôi và tổng tiền
+  giày được giảm. Trong đợt Noel tính đơn Bata theo bảng Noel và bậc chung.
+  Giá đã cam kết cho đơn cũ cần được đối chiếu trước khi xác nhận với khách.
+
 ### Giá Bata — Dũng chốt 13/12/2026
 
 | Mẫu | Đơn 1 đôi | Đơn từ 2 đôi Bata, tính mỗi đôi |

@@ -53,11 +53,10 @@ cùng giá ưu đãi và dùng thông điệp mừng Noel hoặc dịp cuối n�
 Giá ưu đãi bằng tổng chi phí nhân hệ số, làm tròn đến đồng. Đây là mức giảm
 trực tiếp trước khi áp dụng bậc ưu đãi theo số đôi trên đơn.
 
-Ngày bắt đầu/kết thúc, kênh áp dụng, cách tính với
-phụ kiện và cách xử lý ưu đãi số lượng Bata hiện có sẽ chốt trước khi công bố.
-Tra [chính sách giá](chinh_sach_gia.md) cho giá đang áp dụng. Đồng bộ bảng giá,
-chính sách bán hàng, quy trình và hướng dẫn Meta Agent theo thể lệ đã chốt khi
-đưa chương trình vào sử dụng.
+Bài Noel trên Facebook đã công bố ngày 16/12. Ưu đãi theo số đôi áp dụng cho
+mọi mẫu giày đặt qua Messenger. Xem [thể lệ tính giá](chinh_sach_gia.md#noel-và-cuối-năm-2026--đơn-messenger)
+và [bản dán cho Meta Agent](../marketing/meta-agent/README.md). Mốc kết thúc
+chờ Dũng xác nhận.
 
 ## Mốc sổ sách sáng 16/12/2026
 
@@ -91,8 +90,7 @@ thu ròng sau phí sàn, đóng gói, giao/hoàn và ads trực tiếp. Ưu tiê
 Messi vì hai mẫu giữ khoảng 25,66 triệu đồng giá vốn. Dùng nhịp bán và lượng công
 thực tế để quyết định lúc chuyển sang bán lô.
 
-Tính giá trực tiếp từ số tiền còn lại ở bậc 20% sau chi phí biến đổi. Giảm sâu
-hơn ở mẫu hoặc size cần thoát nhanh. Giảm nhẹ với Tiempo 8 khi vẫn dùng ads
-và cần bù size. Trong thời gian chạy chương trình, dùng một ưu đãi số lượng
-cho đơn giày, gồm cả Bata, và tính theo số đôi giày. Đây là đề xuất để Dũng
-chốt thể lệ. Trần 5–7 giờ/tuần cho việc thu hồi vốn vẫn là đề xuất.
+Nếu cần điều chỉnh giá ở lượt tiếp theo, tính từ số tiền còn lại ở bậc 20% sau
+chi phí biến đổi. Cân nhắc giảm sâu hơn ở mẫu hoặc size cần thoát nhanh và giảm
+nhẹ với Tiempo 8 khi vẫn dùng ads và cần bù size. Trần 5–7 giờ/tuần cho việc
+thu hồi vốn vẫn là đề xuất.

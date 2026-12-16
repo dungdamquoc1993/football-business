@@ -3,21 +3,40 @@
 - [Instructions](instructions.md): bản Custom Instructions cho AI Meta, gồm cách
   trò chuyện, tư vấn, nhận đặt và chuyển việc cho Dũng. Giữ trong một file để
   đọc và dán trọn bộ.
-- [Product descriptions](product-descriptions.md): mô tả sản phẩm để dùng trong
-  danh mục của Meta Agent. Gộp các màu cùng mẫu vào một mô tả khi các màu có
-  cùng size nhận đặt, cách nhận đặt và đặc điểm cần tư vấn. Liệt kê tên màu ở
-  tiêu đề, rồi dán cùng đoạn mô tả đó vào mục của từng màu trên Meta.
+- [Products](product-descriptions.md): bản dán vào **Price** và **Description**.
+  Dán khối Price cho từng màu của mẫu. Dán riêng đoạn Description đúng tiêu đề
+  màu. Các màu dùng chung đoạn khi có cùng size nhận đặt, cách nhận đặt và
+  đặc điểm tư vấn.
 
 Giữ nội dung dán vào ô mô tả dưới 1.000 ký tự, tính cả khoảng trắng và xuống dòng,
 để sửa được trên điện thoại. Đặt danh sách size nhận đặt ở đầu, rồi đến các đặc
 điểm giúp khách chọn giày. Quy tắc tư vấn chung nằm trong
 [Custom Instructions](instructions.md).
 
-Hai file là bản nguồn Dũng biên soạn. Khi sắp xếp chỉ đổi vị trí/tên, giữ nguyên
-nội dung; sửa câu chữ hoặc cách tư vấn là việc riêng. Các phần chính sách cần
-nhất quán với [chính sách bán hàng](../../handbook/chinh_sach_ban_hang.md) và
-[quy trình làm việc](../../handbook/quy_trinh_lam_viec.md).
+Mức giảm trên từng mẫu nằm trong Price. Bậc giảm theo số đôi nằm ở mục 8
+của Instructions, áp dụng chung khi tính các đơn giày Noel. Đối chiếu
+[chính sách giá](../../handbook/chinh_sach_gia.md#noel-và-cuối-năm-2026--đơn-messenger)
+khi sửa ưu đãi. Hết đợt, thay lại các ô Price có giá Noel và gỡ mục 8 cùng
+tham chiếu ở phần báo giá. Dùng giá và ưu đãi đã xác nhận tại thời điểm đó.
 
 Chỉnh file không tự cập nhật Meta. Chỉ ghi đã áp dụng khi thực sự lưu trên Meta
 và có kết quả xác minh. Lịch sử phiên bản dùng Git. Bản tách theo ngày/màu để
 thao tác chỉ là file tạm, dọn sau khi dùng.
+
+## Rà size mỗi ngày
+
+Trong lượt rà shop hằng ngày, đọc tồn Admin theo mẫu–màu–size rồi đối chiếu
+hàng đã hẹn chưa xuất. Chỉ đưa size còn nhận đặt vào Description, bỏ size
+đã hết và thêm lại sau khi có hàng bán được đã xác nhận. Chỉ trừ lượng
+đã hẹn còn nằm trong số tồn, tránh trừ lần hai khi đã có phiếu xuất. Với tồn
+chưa rõ, chuyển shop xác nhận. Các màu có size khác nhau dùng mô tả riêng.
+
+Tách trạng thái bật bán web khỏi tồn thực. Bata ráp đế sọc đỏ và trắng bạc
+có bài bán qua Messenger và đang tắt bán web ở lượt rà 16/12. Danh sách
+size của hai màu này để tư vấn sơ bộ, shop kiểm màu, size và lượng trước
+khi nhận đặt. XStars Vapor Elite 17 xanh ngọc size 44 có tồn nhưng SKU đang
+tắt bán và nằm ngoài danh sách nhận đặt.
+
+Cập nhật dòng size và mốc kiểm kho trong [Products](product-descriptions.md),
+rồi lưu Description của các màu thay đổi trong Meta Agent. Khi có đơn chốt
+lấy hết một size, cập nhật màu đó ngay nếu đang tiếp tục chạy quảng cáo.
