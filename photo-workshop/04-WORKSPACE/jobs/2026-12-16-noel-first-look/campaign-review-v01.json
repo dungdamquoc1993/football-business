@@ -1,0 +1,1239 @@
+{
+  "revision": "noel-10-posts-v01",
+  "status": "prepared for user review",
+  "albums": [
+    {
+      "album": "01-messi-trang-hong",
+      "name": "Messi trắng hồng",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/01-messi-trang-hong.png",
+        "sha256": "5e2ca496c261a242b6486a623624ae46ddd131ebc3f376da60a5aba21ff27e22"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/01-noel-outer-silhouette-v01.png",
+          "sha256": "66f15d44e8958f6d7e24a35230efe503f059b67eb08f07dd1ae595f059212f49",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/02-outer-silhouette-v01.png",
+          "source_sha256": "d160a0983ae5c9539e73b9943f8f859c81cb83741021dfa5b822416faec8e5f5",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-01-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/02-noel-sole-and-upper-v01.png",
+          "sha256": "83f5248a448ecaa7d9b76895b53c868f9b9062720f9d96bb58e39d19668051d4",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/04-sole-and-upper-v01.png",
+          "source_sha256": "e080b0838936ce4565c9f495e18dc066c59291d90331a260e9fb6cd86deac7a4",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-01-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/03-studio-inner-side-v01.png",
+          "sha256": "be2a07f7edd3c6dacb03f6451b1eca50fd28bdebce668de8761c9513a40aa20d",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/03-inner-side-v01.png",
+          "source_sha256": "be2a07f7edd3c6dacb03f6451b1eca50fd28bdebce668de8761c9513a40aa20d",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/04-studio-toe-detail-v01.png",
+          "sha256": "45f5cd68bdee207adacfa0be6959c80f322d1ce2789c8e29cd08b41ec002b794",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/07-toe-detail-v01.png",
+          "source_sha256": "45f5cd68bdee207adacfa0be6959c80f322d1ce2789c8e29cd08b41ec002b794",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/05-studio-full-sole-v01.png",
+          "sha256": "bcad197deb30e9553e611aafa3c2e7419b9fe372d1cdb95a823c5de5b6de897a",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/05-full-sole-v01.png",
+          "source_sha256": "bcad197deb30e9553e611aafa3c2e7419b9fe372d1cdb95a823c5de5b6de897a",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/06-studio-pair-top-v01.png",
+          "sha256": "aeb9b4145f28dda326e6bb1fd44be505235cc3ce81df80b57b6c811579b72ed0",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/01-pair-top-v01.png",
+          "source_sha256": "aeb9b4145f28dda326e6bb1fd44be505235cc3ce81df80b57b6c811579b72ed0",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/07-studio-heel-v01.png",
+          "sha256": "e40dc1a229b04d96399af4fcb12e452b067f299927aaf282fa7c4196e573a76b",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/06-heel-v01.png",
+          "source_sha256": "e40dc1a229b04d96399af4fcb12e452b067f299927aaf282fa7c4196e573a76b",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/08-studio-tongue-collar-v01.png",
+          "sha256": "45a7f5fe554bb55426ec77d37b8d47b89b50fc5239a7b62608d4fff44e0fdec3",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v2/08-tongue-collar-v01.png",
+          "source_sha256": "45a7f5fe554bb55426ec77d37b8d47b89b50fc5239a7b62608d4fff44e0fdec3",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "02-messi-bac-soc-den",
+      "name": "Messi bạc sọc đen",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/02-messi-bac-soc-den.png",
+        "sha256": "17263aff15cbe331c905e0b544fe531fc0f1b5ee925229b9d3dcc2772e331ed4"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/01-noel-outside.png",
+          "sha256": "09b38463c860d08cee15944aa7e79cd8e5dd475b9ed89240d07e09e4f5b4f064",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/02-outside.png",
+          "source_sha256": "865f60c071c6890a24e088ff753fe23897b7740df77e60d9b310e4ea7b84b05b",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-02-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/02-noel-pair-and-sole.png",
+          "sha256": "0ed475646a0331c6ff7921020475a4928265323befd07a6cd8eb60bc6c1e8981",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/04-pair-and-sole.png",
+          "source_sha256": "2856f7d8c89b6002f1c5543fc69f61a19c95324e04da2f96e2cbd5b7f7dd5132",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-02-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/03-studio-inner-side.png",
+          "sha256": "1ca92a9bc252ac1c7cde184ee6f5d7f4f44f8b93cfec12778b5942c39ef793aa",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/07-inner-side.png",
+          "source_sha256": "1ca92a9bc252ac1c7cde184ee6f5d7f4f44f8b93cfec12778b5942c39ef793aa",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/04-studio-material-detail.png",
+          "sha256": "414f30d492cbbafa67cfd9bf89e6befe88b9dbb74947d07386f29bade21d2655",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/05-material-detail.png",
+          "source_sha256": "414f30d492cbbafa67cfd9bf89e6befe88b9dbb74947d07386f29bade21d2655",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/05-studio-outsole.png",
+          "sha256": "76c8e2a65d6ffde3df0c287afc1fa0c8894bd446b21baa1f2c28933df6b17b6b",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/06-outsole.png",
+          "source_sha256": "76c8e2a65d6ffde3df0c287afc1fa0c8894bd446b21baa1f2c28933df6b17b6b",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/06-studio-hero-pair.png",
+          "sha256": "dbc9f8a8d031b7e8fc29cf27445b111833010044ba3ce442904839dc51d8e208",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/01-hero-pair.png",
+          "source_sha256": "dbc9f8a8d031b7e8fc29cf27445b111833010044ba3ce442904839dc51d8e208",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/07-studio-top-pair.png",
+          "sha256": "44baf2fe02543fec30583242b804b213a5d8c496b84e73f2144d32a3669538e4",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/03-top-pair.png",
+          "source_sha256": "44baf2fe02543fec30583242b804b213a5d8c496b84e73f2144d32a3669538e4",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/08-studio-rear.png",
+          "sha256": "4cd9a42d732d5c066f7849bbc2c5df4f8e4400aebeaf8dbc2002f1f8bb8bb1a8",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v2/08-rear.png",
+          "source_sha256": "4cd9a42d732d5c066f7849bbc2c5df4f8e4400aebeaf8dbc2002f1f8bb8bb1a8",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "03-messi-den-vang",
+      "name": "Messi đen vàng",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/03-messi-den-vang.png",
+        "sha256": "00d361b61d75172fe12a07863c564441733b645f7ea6f12bb2bfb647c65bed74"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/01-noel-outer-silhouette-v01.png",
+          "sha256": "87bb8d734bf176869d16900b2e9b990d9a79a7095e68429bf9ba035cb844d76e",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/02-outer-silhouette-v01.png",
+          "source_sha256": "eb010916ee8f5864dbac8f7e96cb597a1087cc6d672379e6f23632ebdc94c98e",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-03-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/02-noel-sole-and-upper-v01.png",
+          "sha256": "70b534dcbf0f858e638cd105bd4ed8fccf98c022480c1798ced2ce330bb4b73f",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/04-sole-and-upper-v01.png",
+          "source_sha256": "300f3ae20b9eb89ea7e2380f6623742d9f1d2a6c9c6da1d86d22485e81f50368",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-03-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/03-studio-inner-side-v01.png",
+          "sha256": "634dbf33c12416bcb47250f25812a00f067559dd2178ab25e12e8c0261b2dc8f",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/03-inner-side-v01.png",
+          "source_sha256": "634dbf33c12416bcb47250f25812a00f067559dd2178ab25e12e8c0261b2dc8f",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/04-studio-toe-detail-v01.png",
+          "sha256": "418efc7f366d979346c4e1208d82949d8037433a0160cc2e96494ef240d7cf12",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/07-toe-detail-v01.png",
+          "source_sha256": "418efc7f366d979346c4e1208d82949d8037433a0160cc2e96494ef240d7cf12",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/05-studio-full-sole-v01.png",
+          "sha256": "a1410c98f95187f8ef60736949a3886928c84046fe217660cff9d919f658a209",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/05-full-sole-v01.png",
+          "source_sha256": "a1410c98f95187f8ef60736949a3886928c84046fe217660cff9d919f658a209",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/06-studio-pair-top-v02.png",
+          "sha256": "5f17c69e661ee2d70bfc409521bd0168af4c3a6f839d63f5a3c2b95d83b79064",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/01-pair-top-v02.png",
+          "source_sha256": "5f17c69e661ee2d70bfc409521bd0168af4c3a6f839d63f5a3c2b95d83b79064",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/07-studio-heel-v01.png",
+          "sha256": "c6d0ed205810460a029c5cff9ea7a93c1ca58003459ee483b7de4dafb95c8774",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/06-heel-v01.png",
+          "source_sha256": "c6d0ed205810460a029c5cff9ea7a93c1ca58003459ee483b7de4dafb95c8774",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/08-studio-tongue-collar-v01.png",
+          "sha256": "bf49173d223962ff819bcf518e6c506eb79880b4240ee36f6a1665545332d33d",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v3/08-tongue-collar-v01.png",
+          "source_sha256": "bf49173d223962ff819bcf518e6c506eb79880b4240ee36f6a1665545332d33d",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "04-vapor-16-trang-cam",
+      "name": "Vapor 16 trắng cam",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/04-vapor-16-trang-cam.png",
+        "sha256": "284e29571e33b598089594c8ee0b35cfeb636e62c3f32d367e55e10b90b4385a"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/01-noel-IMG_3094-side-wide-imagegen-v01.png",
+          "sha256": "af1e258777981a5b69ad07978b871d82689d53a5974d07061735757860ad5aca",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/02-IMG_3094-side-wide-imagegen-v01.png",
+          "source_sha256": "20a19607adc0ee5aeea596d887f2ca8a8e5db18c12328376351f6d0c0ffea461",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-04-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/02-noel-IMG_3104-crossed-pair-imagegen-v01.png",
+          "sha256": "80317cc4ad4c7b17a87fed8708e67b62be0f680c69a05ab5c564863f565dd910",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/01-IMG_3104-crossed-pair-imagegen-v01.png",
+          "source_sha256": "8a4e233e58066cb486305b7ef8d72647da3a76a2efae36da75618764404858e9",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-04-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/03-studio-IMG_3099-side-close-imagegen-v01.png",
+          "sha256": "e9a13fbfb0a9b611a3fa153eeca06193b3b4d74d15b9b48ba72cd7a45596226d",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/06-IMG_3099-side-close-imagegen-v01.png",
+          "source_sha256": "e9a13fbfb0a9b611a3fa153eeca06193b3b4d74d15b9b48ba72cd7a45596226d",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/04-studio-IMG_3100-forefoot-detail-imagegen-v01.png",
+          "sha256": "e20e47c810bb7c1c9b43af225a9686b5cdeddf63bbaca143736d8028f85e45c8",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/07-IMG_3100-forefoot-detail-imagegen-v01.png",
+          "source_sha256": "e20e47c810bb7c1c9b43af225a9686b5cdeddf63bbaca143736d8028f85e45c8",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/05-studio-IMG_3101-full-outsole-imagegen-v01.png",
+          "sha256": "3de280882ff5def6f7eb1183cfbf4b775685d2e040fa2251f75f6f570d1631c9",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/08-IMG_3101-full-outsole-imagegen-v01.png",
+          "source_sha256": "3de280882ff5def6f7eb1183cfbf4b775685d2e040fa2251f75f6f570d1631c9",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/06-studio-IMG_3095-front-imagegen-v01.png",
+          "sha256": "125b8df8e883db73fedc0550d917b8d0555dc7cfe5db79a972c95cb43e8dfcd9",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/03-IMG_3095-front-imagegen-v01.png",
+          "source_sha256": "125b8df8e883db73fedc0550d917b8d0555dc7cfe5db79a972c95cb43e8dfcd9",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/07-studio-IMG_3097-heel-imagegen-v01.png",
+          "sha256": "0668a6be35ae15a310605f1fba5351073a9c57de09c98a993b7197e46bd0cfed",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/04-IMG_3097-heel-imagegen-v01.png",
+          "source_sha256": "0668a6be35ae15a310605f1fba5351073a9c57de09c98a993b7197e46bd0cfed",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/08-studio-IMG_3098-single-overhead-imagegen-v01.png",
+          "sha256": "0d1514c4a5fd2db385008a7d9128d8a98050b0e8a35e2255b25729f300237606",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/05-IMG_3098-single-overhead-imagegen-v01.png",
+          "source_sha256": "0d1514c4a5fd2db385008a7d9128d8a98050b0e8a35e2255b25729f300237606",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 9,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/09-studio-IMG_3102-overhead-pair-imagegen-v01.png",
+          "sha256": "64bb35b3f6b7537663843c7e8ae55e71ca4f44c4623e8a1a5556c9f5434f1279",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/09-IMG_3102-overhead-pair-imagegen-v01.png",
+          "source_sha256": "64bb35b3f6b7537663843c7e8ae55e71ca4f44c4623e8a1a5556c9f5434f1279",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 10,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/04-vapor-16-trang-cam/10-studio-IMG_3105-parallel-pair-imagegen-v01.png",
+          "sha256": "3774bc21c82c8db1a22edd411858b00fa307e6d63b1f1703328cb2903a347152",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v2/10-IMG_3105-parallel-pair-imagegen-v01.png",
+          "source_sha256": "3774bc21c82c8db1a22edd411858b00fa307e6d63b1f1703328cb2903a347152",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "05-vapor-16-trang-moc-tim",
+      "name": "Vapor 16 trắng móc tím",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/05-vapor-16-trang-moc-tim.png",
+        "sha256": "deecaab117a87dde619d4d6c1c6080d2463fbbe2892d8d0add1a1762ffc7ce3d"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/01-noel-IMG_3083-side-wide-imagegen-v01.png",
+          "sha256": "e92312e91c6cb1caa1d182424372a4573791cabf104fce1f19afab8afc57dcde",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/02-IMG_3083-side-wide-imagegen-v01.png",
+          "source_sha256": "4bc9f250019da2250072fec2e81f18e6690b51c86bfbff68762891760dbe094a",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-05-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/02-noel-IMG_3092-crossed-pair-imagegen-v01.png",
+          "sha256": "5b147fc32d5a9fc8f566108f82adbbd0606c080b1af75ba09fd700a0370a4867",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/01-IMG_3092-crossed-pair-imagegen-v01.png",
+          "source_sha256": "84bd9e81b2b2bdc6b5e548a8662df0a7aedb504174a38a43a0161f7b21119df4",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-05-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/03-studio-IMG_3086-side-close-imagegen-v01.png",
+          "sha256": "94bb71a1dadaf12a8f13763a0bb1e235b387c610d53eaeba27fb9470a433c146",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/05-IMG_3086-side-close-imagegen-v01.png",
+          "source_sha256": "94bb71a1dadaf12a8f13763a0bb1e235b387c610d53eaeba27fb9470a433c146",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/04-studio-IMG_3089-forefoot-detail-imagegen-v01.png",
+          "sha256": "904243b5d3b8fc1da9cec3e9d8f7c03cb739f3db38c97e521f261cf44856fb9c",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/08-IMG_3089-forefoot-detail-imagegen-v01.png",
+          "source_sha256": "904243b5d3b8fc1da9cec3e9d8f7c03cb739f3db38c97e521f261cf44856fb9c",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/05-studio-IMG_3088-full-outsole-imagegen-v01.png",
+          "sha256": "1311bd0a4a9fad16ca44e8124a2acc3ac86d1af840793ae836e7397e91e4dd94",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/07-IMG_3088-full-outsole-imagegen-v01.png",
+          "source_sha256": "1311bd0a4a9fad16ca44e8124a2acc3ac86d1af840793ae836e7397e91e4dd94",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/06-studio-IMG_3084-front-imagegen-v01.png",
+          "sha256": "1dc1423434aa263aaeda945584bb0d2a52b58661e10429b0525ff732fbef2877",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/03-IMG_3084-front-imagegen-v01.png",
+          "source_sha256": "1dc1423434aa263aaeda945584bb0d2a52b58661e10429b0525ff732fbef2877",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/07-studio-IMG_3085-heel-imagegen-v01.png",
+          "sha256": "8e5f241b5ca7d7d38663515381c5e37c9a790971cc51147da1a3c74180590478",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/04-IMG_3085-heel-imagegen-v01.png",
+          "source_sha256": "8e5f241b5ca7d7d38663515381c5e37c9a790971cc51147da1a3c74180590478",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/08-studio-IMG_3087-single-overhead-imagegen-v01.png",
+          "sha256": "cea8b55aeac9feb14663512dcc05826031b2b7d883e210c89b7be833d4bfa0c9",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/06-IMG_3087-single-overhead-imagegen-v01.png",
+          "source_sha256": "cea8b55aeac9feb14663512dcc05826031b2b7d883e210c89b7be833d4bfa0c9",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 9,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/09-studio-IMG_3090-overhead-pair-imagegen-v01.png",
+          "sha256": "48909b5ee96ab8cd675190130e632e6a40e1453fa756974e295f81d67ea2e1cf",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/09-IMG_3090-overhead-pair-imagegen-v01.png",
+          "source_sha256": "48909b5ee96ab8cd675190130e632e6a40e1453fa756974e295f81d67ea2e1cf",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 10,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/05-vapor-16-trang-moc-tim/10-studio-IMG_3093-parallel-pair-imagegen-v01.png",
+          "sha256": "debe0ba5396ea6ea885dd39f4e45515ea3ad816a38455ada7ccba273875e4708",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v2/10-IMG_3093-parallel-pair-imagegen-v01.png",
+          "source_sha256": "debe0ba5396ea6ea885dd39f4e45515ea3ad816a38455ada7ccba273875e4708",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "06-f50-xanh-la",
+      "name": "F50 xanh lá",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la",
+      "visible_grid": [
+        2,
+        2
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/06-f50-xanh-la.png",
+        "sha256": "1ffc27518313baa46e04df9d105140e02088616af9637da7389623bbaaf8a71a"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/01-noel-than-ngang.png",
+          "sha256": "047376825279e24b95dea8b6cf72ed19b175834554fb87c199de21a1277305c4",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/01-than-ngang.png",
+          "source_sha256": "a0d32eb1bc87d2e31e5efde2c801e46c7db3dccb325b9571fd0598f66ee2ff5f",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved pilot edit, reused unchanged",
+          "image_id": "IMG-20261216-NOEL-F50-01",
+          "pilot_path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/01-side-profile-noel.png"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/02-noel-doi-goc-cheo.png",
+          "sha256": "6a43f0d3f1b7b4b6e244435591f5b5807af4288bf77760af40dcfc9a5dc91cb2",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/02-doi-goc-cheo.png",
+          "source_sha256": "d6525da0d1388c0be600ed257e2891452b26ceeb6000b08f2142cda5bbfc5398",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved pilot edit, reused unchanged",
+          "image_id": "IMG-20261216-NOEL-F50-02",
+          "pilot_path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/02-pair-noel.png"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/03-noel-doi-lo-de.png",
+          "sha256": "df1587aac88e7efbce517c2601a6942fa4d7bf5552abc5f8410cdf8e7f12b055",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/03-doi-lo-de.png",
+          "source_sha256": "713a2565ccded2828cd6a02fa5ca1a92dbe50de6438273f5b2b6b05c0a76bb8b",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved pilot edit, reused unchanged",
+          "image_id": "IMG-20261216-NOEL-F50-03",
+          "pilot_path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/03-outsole-noel.png"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/04-noel-green-IMG_3122-forefoot-detail-a-imagegen-v01.png",
+          "sha256": "915fc13f8d58eb63930849ad000466becba2f4ebcd298369dcf89bdeba7e7f43",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/08-green-IMG_3122-forefoot-detail-a-imagegen-v01.png",
+          "source_sha256": "08d9035059275d9ed1686bb5840a4f70fa7d17a77fc408c52ac9b0fe108b7db5",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved pilot edit, reused unchanged",
+          "image_id": "IMG-20261216-NOEL-F50-04",
+          "pilot_path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/04-upper-detail-noel.png"
+        }
+      ]
+    },
+    {
+      "album": "07-f50-do-hong",
+      "name": "F50 đỏ hồng",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/07-f50-do-hong.png",
+        "sha256": "4c089fdb49b92b605111681ea2cebda582c3ac6fe71f4f95ce4f562c45ffaf14"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/01-noel-red-IMG_3106-side-profile-wide-imagegen-v01.png",
+          "sha256": "15b854ecc1b905683596530af64ad6a81197d4af1b46c1ebc33b6513d1f8595b",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/02-red-IMG_3106-side-profile-wide-imagegen-v01.png",
+          "source_sha256": "195feb26ec026880e641bced86a0c4aa65e53fd7911008c81ca6760f29c0d548",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-07-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/02-noel-red-IMG_3114-upper-and-outsole-crossed-imagegen-v01.png",
+          "sha256": "dd9ed367f9da5b80f6afd39001bbafb1b1c8ba8fa201db1fc71eaf0c67e8acfe",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/01-red-IMG_3114-upper-and-outsole-crossed-imagegen-v01.png",
+          "source_sha256": "67a3f8f3d04dc0226d970f9855307ba88ed2ced969e5594dbda434b690a2db22",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-07-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/03-studio-red-IMG_3111-side-profile-close-imagegen-v01.png",
+          "sha256": "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/07-red-IMG_3111-side-profile-close-imagegen-v01.png",
+          "source_sha256": "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/04-studio-red-IMG_3112-forefoot-detail-imagegen-v01.png",
+          "sha256": "c8903fe25d35a2ef4fdbd5b375d8e6154707027c254b4118e10e0a1b0fce7afd",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/08-red-IMG_3112-forefoot-detail-imagegen-v01.png",
+          "source_sha256": "c8903fe25d35a2ef4fdbd5b375d8e6154707027c254b4118e10e0a1b0fce7afd",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/05-studio-red-IMG_3110-full-outsole-imagegen-v01.png",
+          "sha256": "64dba04064e5b9fed48965bf0422b25548f8e3240f6b43a99fab25bdd43c3925",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/06-red-IMG_3110-full-outsole-imagegen-v01.png",
+          "source_sha256": "64dba04064e5b9fed48965bf0422b25548f8e3240f6b43a99fab25bdd43c3925",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/06-studio-red-IMG_3107-straight-front-imagegen-v01.png",
+          "sha256": "99369e3a75e23420bfb74856b0647f030a9d9ffeb03382c0226a9c8bc7d11131",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/03-red-IMG_3107-straight-front-imagegen-v01.png",
+          "source_sha256": "99369e3a75e23420bfb74856b0647f030a9d9ffeb03382c0226a9c8bc7d11131",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/07-studio-red-IMG_3108-straight-heel-imagegen-v01.png",
+          "sha256": "a55ccf57b5ea912c1da6ff2619cad539255d1b1287269171892b842400c43a53",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/04-red-IMG_3108-straight-heel-imagegen-v01.png",
+          "source_sha256": "a55ccf57b5ea912c1da6ff2619cad539255d1b1287269171892b842400c43a53",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/08-studio-red-IMG_3109-single-overhead-imagegen-v01.png",
+          "sha256": "a362fab26f2d68771ddb01c5e35cd7b4235371841394e3d27f3a278f746fdd0c",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/05-red-IMG_3109-single-overhead-imagegen-v01.png",
+          "source_sha256": "a362fab26f2d68771ddb01c5e35cd7b4235371841394e3d27f3a278f746fdd0c",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 9,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/09-studio-red-IMG_3113-overhead-pair-imagegen-v01.png",
+          "sha256": "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/09-red-IMG_3113-overhead-pair-imagegen-v01.png",
+          "source_sha256": "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 10,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/10-studio-red-IMG_3115-upper-and-outsole-parallel-imagegen-v01.png",
+          "sha256": "af624f093087a29cfe5950bade1f30e759536cbe8c8a1c17aeb00cc33d7dfbae",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/10-red-IMG_3115-upper-and-outsole-parallel-imagegen-v01.png",
+          "source_sha256": "af624f093087a29cfe5950bade1f30e759536cbe8c8a1c17aeb00cc33d7dfbae",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "08-bata-de-bet",
+      "name": "Bata đế bệt",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/08-bata-de-bet.png",
+        "sha256": "65af7ebaa50386bf31105fda33b6ea0ce1a25b448028b42ceed1ad2069148b20"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/01-noel-side-left-v02.png",
+          "sha256": "5bad3ac952adbaaf31e9edbbcccc41fc8383fb56f1b0ff0578cbdbd49e7e984a",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/03-side-left-v02.png",
+          "source_sha256": "dda16ec6db184e1f66a881c8906e45eb5147095730905ef8fcf03717ca963012",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-08-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/02-noel-hero-pair-v02.png",
+          "sha256": "826af795fa37bbee4e3082e9445dcf4c891befd9a8974d7f7cdf090f9d3e0ee8",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/01-hero-pair-v02.png",
+          "source_sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-08-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/03-studio-side-left-v02.png",
+          "sha256": "c58b5558c533d6bce6bd1e663d601adce7dff7d856598dbdd1b719c3ea23e6d1",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/03-side-left-v02.png",
+          "source_sha256": "c58b5558c533d6bce6bd1e663d601adce7dff7d856598dbdd1b719c3ea23e6d1",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/04-studio-oblique-pair-v02.png",
+          "sha256": "f196520322c6846e6a141ab788a6eb9c96fa980b56862dcde849e41a63a46182",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/05-oblique-pair-v02.png",
+          "source_sha256": "f196520322c6846e6a141ab788a6eb9c96fa980b56862dcde849e41a63a46182",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/05-studio-outsole-v02.png",
+          "sha256": "7d092a2324100661c28f2272f63c7da9a0f5e14f2681e643330bc52b88479789",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/06-outsole-v02.png",
+          "source_sha256": "7d092a2324100661c28f2272f63c7da9a0f5e14f2681e643330bc52b88479789",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/06-studio-outsole-v02.png",
+          "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/06-outsole-v02.png",
+          "source_sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/07-studio-material-detail-v02.png",
+          "sha256": "e521531bfa20a44406fd522354ad186b5da621d99bc1cd96effd30f27ebb959d",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/09-material-detail-v02.png",
+          "source_sha256": "e521531bfa20a44406fd522354ad186b5da621d99bc1cd96effd30f27ebb959d",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/08-studio-material-detail-v02.png",
+          "sha256": "e90b78580b6ca92894b6623a00e198b52f8223b85f71e74f72acf658237484ca",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/09-material-detail-v02.png",
+          "source_sha256": "e90b78580b6ca92894b6623a00e198b52f8223b85f71e74f72acf658237484ca",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 9,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/09-studio-heels-v02.png",
+          "sha256": "628f60d13668571a1227e3367f6ebf6cc3c26389ff398217b2c3566f77d34ae0",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/07-heels-v02.png",
+          "source_sha256": "628f60d13668571a1227e3367f6ebf6cc3c26389ff398217b2c3566f77d34ae0",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 10,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/10-studio-heels-v02.png",
+          "sha256": "5d20aed97d3059f2a0689d60353e9dfffc97733ebae9990b7a241f3cebaa9573",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/07-heels-v02.png",
+          "source_sha256": "5d20aed97d3059f2a0689d60353e9dfffc97733ebae9990b7a241f3cebaa9573",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "09-bata-rap-de-tf",
+      "name": "Bata ráp đế TF",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/09-bata-rap-de-tf.png",
+        "sha256": "2c337f1e3f453f4bda6bffd20a2ad857930d07aaeaf07f3ae1871cd667460da1"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/01-noel-side-left-v03.png",
+          "sha256": "023762a53a7bacbbdb40617dcf9a61252e188947719f575f865deb376a295ea1",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/03-side-left-v03.png",
+          "source_sha256": "0db54326dcdb68a376c57f2cac8e0b19528cd487f167c94cbac90d956da5f8fb",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-09-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/02-noel-hero-pair-v3.png",
+          "sha256": "f55add3499b9ccd5443aa1f08dbde987cc4a747a093600880c105e0be9569930",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/01-hero-pair-v3.png",
+          "source_sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-09-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/03-studio-hero-pair-v4.png",
+          "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/01-hero-pair-v4.png",
+          "source_sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/04-studio-outsole-v03.png",
+          "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/06-outsole-v03.png",
+          "source_sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/05-studio-side-left-v3.png",
+          "sha256": "083c54ce74affbbac148b9e2d34b94d1072321a5723d4211a983894dea8ff3e9",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/03-side-left-v3.png",
+          "source_sha256": "083c54ce74affbbac148b9e2d34b94d1072321a5723d4211a983894dea8ff3e9",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/06-studio-oblique-pair-v03.png",
+          "sha256": "0e6df9ccf58af426f7781d8152b9f708b5e137b53fa88820d1af3ebaf2fc9c29",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/05-oblique-pair-v03.png",
+          "source_sha256": "0e6df9ccf58af426f7781d8152b9f708b5e137b53fa88820d1af3ebaf2fc9c29",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/07-studio-outsole-v3.png",
+          "sha256": "dec32fb78d63427b0f55bec30724a963d6eb6923fadffc83536bf9ab5bd6d50d",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/06-outsole-v3.png",
+          "source_sha256": "dec32fb78d63427b0f55bec30724a963d6eb6923fadffc83536bf9ab5bd6d50d",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/08-studio-outsole-v4.png",
+          "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/06-outsole-v4.png",
+          "source_sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 9,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/09-studio-side-left-v4.png",
+          "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/03-side-left-v4.png",
+          "source_sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 10,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/10-studio-material-detail-v03.png",
+          "sha256": "6a64ead7b2d88cc95f221f51aa4c8f6b01dfd43adfbfde466857d471f1c4761a",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/09-material-detail-v03.png",
+          "source_sha256": "6a64ead7b2d88cc95f221f51aa4c8f6b01dfd43adfbfde466857d471f1c4761a",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    },
+    {
+      "album": "10-messi-ba-mau",
+      "name": "Messi xanh than bạc, trắng đỏ, xanh bạc",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau",
+      "visible_grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/previews/10-messi-ba-mau.png",
+        "sha256": "169437fc72cbe3470547a4c66fe4772f55a853c4317ff2301b7a85b2e40aa504"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/01-noel-outer-silhouette-v01.png",
+          "sha256": "16fc8d5b436f9be979cc60f57706a59d99359a486be901a0744da92ffce4d959",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/02-outer-silhouette-v01.png",
+          "source_sha256": "d58640647ace1bf7777dee493d0852f4751d7743c0bde615c0b57e86083fe9bf",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL10-10-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/02-noel-sole-and-upper-v01.png",
+          "sha256": "22ede6620908fb7d783fb5046098217e96e1343052f9703242e65e19b4c686bf",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/04-sole-and-upper-v01.png",
+          "source_sha256": "c35d73f136dbf5612a73c010b6f621e3624e131ab25f59b58b4cffd92887d6fa",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved pilot edit, reused unchanged",
+          "image_id": "IMG-20261216-NOEL-MESSI-02",
+          "pilot_path": "photo-workshop/02-REVIEW/xstars-messi/red-white/noel-first-look-v01/02-pair-outsole-noel.png"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/03-studio-outside.png",
+          "sha256": "a2908d6ffe1cd340b6c3adbb982cb488175d62b548cc2325a52edf33b408c010",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v2/02-outside.png",
+          "source_sha256": "a2908d6ffe1cd340b6c3adbb982cb488175d62b548cc2325a52edf33b408c010",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/04-studio-full-sole-v01.png",
+          "sha256": "b271d1a092552627210e4038125ad050202000fefef0140585c39198e9c6e19d",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/05-full-sole-v01.png",
+          "source_sha256": "b271d1a092552627210e4038125ad050202000fefef0140585c39198e9c6e19d",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 5,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/05-studio-toe-detail-v01.png",
+          "sha256": "585f389769ba4a13cefbb48e2c86794f58f9d8f5f95b14ac5e8c16a97e494c22",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/07-toe-detail-v01.png",
+          "source_sha256": "585f389769ba4a13cefbb48e2c86794f58f9d8f5f95b14ac5e8c16a97e494c22",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 6,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/06-studio-sole-and-upper-v01.png",
+          "sha256": "c3f72ed34683804d46c69d3f76a0b50688c1a2a304a7898f180092ff232a0976",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v3/04-sole-and-upper-v01.png",
+          "source_sha256": "c3f72ed34683804d46c69d3f76a0b50688c1a2a304a7898f180092ff232a0976",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 7,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/07-studio-pair-and-sole.png",
+          "sha256": "0bfd0337337376620b461023a1b567f0dfcbd536483b86c6f0ffe8b51ed5543f",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v2/04-pair-and-sole.png",
+          "source_sha256": "0bfd0337337376620b461023a1b567f0dfcbd536483b86c6f0ffe8b51ed5543f",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 8,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/08-studio-outsole.png",
+          "sha256": "baea3d77107c4b18c60fa98c0f8b89a6c0f3ecf104b83c6c03bb3eb3db151391",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v2/06-outsole.png",
+          "source_sha256": "baea3d77107c4b18c60fa98c0f8b89a6c0f3ecf104b83c6c03bb3eb3db151391",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 9,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/09-studio-inner-side-v01.png",
+          "sha256": "119bbebb53f692f2a6039240dddf49dcc5374a6e6194b584d5192b496cb24a96",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/03-inner-side-v01.png",
+          "source_sha256": "119bbebb53f692f2a6039240dddf49dcc5374a6e6194b584d5192b496cb24a96",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        },
+        {
+          "position": 10,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/10-studio-full-sole-v01.png",
+          "sha256": "763d1935b4293d6efb45fb5a25c77dfe109dc4ddd38ef4b4285a17d906b05b2c",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/05-full-sole-v01.png",
+          "source_sha256": "763d1935b4293d6efb45fb5a25c77dfe109dc4ddd38ef4b4285a17d906b05b2c",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "approved studio original"
+        }
+      ]
+    }
+  ]
+}
