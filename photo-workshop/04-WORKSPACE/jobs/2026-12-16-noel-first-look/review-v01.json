@@ -1,0 +1,161 @@
+{
+  "revision": "noel-first-look-v01",
+  "status": "awaiting_review",
+  "sets": {
+    "f50": {
+      "grid": [
+        2,
+        2
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-first-look-v01/f50-green-first-look.png",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "sha256": "1ffc27518313baa46e04df9d105140e02088616af9637da7389623bbaaf8a71a"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "view": "side profile",
+          "path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/01-side-profile-noel.png",
+          "sha256": "047376825279e24b95dea8b6cf72ed19b175834554fb87c199de21a1277305c4",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/01-than-ngang.png",
+          "source_sha256": "a0d32eb1bc87d2e31e5efde2c801e46c7db3dccb325b9571fd0598f66ee2ff5f",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL-F50-01"
+        },
+        {
+          "position": 2,
+          "view": "standing pair",
+          "path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/02-pair-noel.png",
+          "sha256": "6a43f0d3f1b7b4b6e244435591f5b5807af4288bf77760af40dcfc9a5dc91cb2",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/02-doi-goc-cheo.png",
+          "source_sha256": "d6525da0d1388c0be600ed257e2891452b26ceeb6000b08f2142cda5bbfc5398",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL-F50-02"
+        },
+        {
+          "position": 3,
+          "view": "outsole and upper",
+          "path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/03-outsole-noel.png",
+          "sha256": "df1587aac88e7efbce517c2601a6942fa4d7bf5552abc5f8410cdf8e7f12b055",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/03-doi-lo-de.png",
+          "source_sha256": "713a2565ccded2828cd6a02fa5ca1a92dbe50de6438273f5b2b6b05c0a76bb8b",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL-F50-03"
+        },
+        {
+          "position": 4,
+          "view": "forefoot detail",
+          "path": "photo-workshop/02-REVIEW/winbro-f50-hyperfast/turquoise-green-black/noel-first-look-v01/04-upper-detail-noel.png",
+          "sha256": "915fc13f8d58eb63930849ad000466becba2f4ebcd298369dcf89bdeba7e7f43",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v2/08-green-IMG_3122-forefoot-detail-a-imagegen-v01.png",
+          "source_sha256": "08d9035059275d9ed1686bb5840a4f70fa7d17a77fc408c52ac9b0fe108b7db5",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL-F50-04"
+        }
+      ]
+    },
+    "messi": {
+      "grid": [
+        2,
+        3
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-first-look-v01/messi-white-red-first-look.png",
+        "size_px": [
+          1024,
+          852
+        ],
+        "sha256": "ae73d26c0a39163bb4dec268224c5eec690e45d347b21d62abaafa160b6d541b"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "view": "outer side",
+          "path": "photo-workshop/02-REVIEW/xstars-messi/red-white/noel-first-look-v01/01-side-profile-noel.png",
+          "sha256": "8780eff5d40abdb3c114f773c1d233b13b6e98d72086e8477053f19785c24f2a",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/02-outer-silhouette-v01.png",
+          "source_sha256": "dccf065ae725c4fed75d529046136ed2cc7bdf6b62ac5380172cef597a46f39c",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL-MESSI-01"
+        },
+        {
+          "position": 2,
+          "view": "angled pair and outsole",
+          "path": "photo-workshop/02-REVIEW/xstars-messi/red-white/noel-first-look-v01/02-pair-outsole-noel.png",
+          "sha256": "22ede6620908fb7d783fb5046098217e96e1343052f9703242e65e19b4c686bf",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/04-sole-and-upper-v01.png",
+          "source_sha256": "c35d73f136dbf5612a73c010b6f621e3624e131ab25f59b58b4cffd92887d6fa",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background",
+          "image_id": "IMG-20261216-NOEL-MESSI-02"
+        },
+        {
+          "position": 3,
+          "view": "inner side",
+          "path": "photo-workshop/02-REVIEW/xstars-messi/red-white/noel-first-look-v01/03-inner-side-studio.png",
+          "sha256": "119bbebb53f692f2a6039240dddf49dcc5374a6e6194b584d5192b496cb24a96",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/03-inner-side-v01.png",
+          "source_sha256": "119bbebb53f692f2a6039240dddf49dcc5374a6e6194b584d5192b496cb24a96",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "Unedited studio photo"
+        },
+        {
+          "position": 4,
+          "view": "toe detail",
+          "path": "photo-workshop/02-REVIEW/xstars-messi/red-white/noel-first-look-v01/04-upper-detail-studio.png",
+          "sha256": "585f389769ba4a13cefbb48e2c86794f58f9d8f5f95b14ac5e8c16a97e494c22",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/07-toe-detail-v01.png",
+          "source_sha256": "585f389769ba4a13cefbb48e2c86794f58f9d8f5f95b14ac5e8c16a97e494c22",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "Unedited studio photo"
+        },
+        {
+          "position": 5,
+          "view": "full outsole",
+          "path": "photo-workshop/02-REVIEW/xstars-messi/red-white/noel-first-look-v01/05-outsole-studio.png",
+          "sha256": "763d1935b4293d6efb45fb5a25c77dfe109dc4ddd38ef4b4285a17d906b05b2c",
+          "source_path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v3/05-full-sole-v01.png",
+          "source_sha256": "763d1935b4293d6efb45fb5a25c77dfe109dc4ddd38ef4b4285a17d906b05b2c",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "Unedited studio photo"
+        }
+      ]
+    }
+  }
+}
