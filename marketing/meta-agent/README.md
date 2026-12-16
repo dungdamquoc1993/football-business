@@ -47,3 +47,17 @@ sửa Description. Nếu mọi danh sách vẫn khớp, báo hôm đó không c�
 Dũng lưu các mục cần sửa trong Meta Agent. Giữ các mục đã báo mà chưa có xác
 nhận lưu để tiếp tục đối chiếu ở lượt sau. Nếu đơn chốt lấy hết một size của
 màu đang chạy quảng cáo, báo Dũng ngay khi phát hiện.
+
+## Cập nhật Description hàng loạt
+
+1. Mở bảng **Products** của Yêu Bóng Đá Shop và bỏ bộ lọc tìm kiếm.
+2. Dán toàn bộ [script](sync-descriptions.console.js) vào Console của chính tab
+   đó. Trong bảng **Đồng bộ Description**, dán toàn bộ nội dung
+   [Products](product-descriptions.md) rồi bấm **Xem trước**.
+3. Đọc danh sách chênh lệch ở Console. Bấm **Lưu Description** để lưu các thẻ
+   có thay đổi. Script đối chiếu tên của 23 thẻ, chỉ điền ô Description rồi
+   đọc lại bảng sau từng lượt Save. Price và các trường khác giữ nguyên.
+
+Khi cần cập nhật lần sau, dùng file Products vừa rà kho. Nếu script báo dừng,
+kiểm thẻ được nêu, đóng Edit product nếu đang mở và bấm **Xem trước** lại.
+Các Description đã khớp sẽ tự bỏ qua.
