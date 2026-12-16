@@ -8,6 +8,13 @@ Khi cập nhật sổ hoặc làm báo cáo, dùng
 [quy trình ý định mua và đo quảng cáo](../../.agents/skills/shop-operations/references/purchase-intent.md).
 Các mốc bên dưới giữ quyết định và lần kiểm chứng đã ghi.
 
+## Dừng camp Messenger Bata ngày 16/12/2026
+
+Dũng xác nhận đã tắt camp thử Bata sọc đỏ và sọc xanh `120255246212420057`.
+Đọc lại Meta lúc 08:53 giờ Việt Nam: camp `PAUSED`, cả hai nhóm có trạng thái
+phân phối `CAMPAIGN_PAUSED`. Khi tính ngân sách đợt Noel, mức cấu hình
+120.000đ/ngày của camp thử không nằm trong ngân sách đang chạy.
+
 ## Lịch chạy — Dũng chốt 29/11/2026
 
 Để quảng cáo chạy liên tục, không đặt ngày kết thúc ở campaign hoặc ad set.
