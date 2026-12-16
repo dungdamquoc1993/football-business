@@ -1,8 +1,8 @@
 # Meta Agent — hướng dẫn và nội dung sản phẩm
 
-- [Instructions](instructions.md): bản Custom Instructions cho AI Meta, gồm cách
-  trò chuyện, tư vấn, nhận đặt và chuyển việc cho Dũng. Giữ trong một file để
-  đọc và dán trọn bộ.
+- [Instructions](instructions.md): tám mục Custom Instructions cho AI Meta,
+  ưu tiên gửi ảnh, sau đó đến tư vấn, nhận đặt và chuyển việc cho Dũng.
+  Dán nội dung từng mục vào thẻ tương ứng trong Meta, thay nội dung cũ của thẻ.
 - [Products](product-descriptions.md): nội dung đồng bộ **Name**, **Price** và
   **Description**. Bảng Name có một dòng mỗi màu. Khối Price áp dụng cho mọi
   màu của mẫu. Các màu dùng chung Description khi có cùng size còn, size đã
@@ -10,7 +10,8 @@
 
 Giữ nội dung dán vào ô mô tả dưới 1.000 ký tự, tính cả khoảng trắng và xuống dòng,
 để sửa được trên điện thoại. Đặt “Size còn hàng” và “Size đã hết” ở đầu,
-rồi đến các đặc điểm giúp khách chọn giày. Quy tắc tư vấn chung nằm trong
+rồi đến các đặc điểm giúp khách chọn giày và yêu cầu kiểm riêng của màu nếu có.
+Quy tắc trả lời khách nằm trong
 [Custom Instructions](instructions.md).
 
 Mức giảm trên từng mẫu nằm trong Price. Bậc giảm theo số đôi nằm ở mục 8
@@ -47,6 +48,19 @@ sửa Description. Nếu mọi danh sách vẫn khớp, báo hôm đó không c�
 Dũng lưu các mục cần sửa trong Meta Agent. Giữ các mục đã báo mà chưa có xác
 nhận lưu để tiếp tục đối chiếu ở lượt sau. Nếu đơn chốt lấy hết một size của
 màu đang chạy quảng cáo, báo Dũng ngay khi phát hiện.
+
+## Kiểm tra gửi ảnh
+
+Lượt Messenger ngày 16/12/2026 ghi nhận hai câu AI báo gửi ảnh Tiempo nhưng
+trong các tin đó không có tệp đính kèm. Ảnh chụp hộp thư cũng có thông báo
+lỗi. Chưa có dữ liệu xác định nguyên nhân của lỗi gửi.
+
+Sau khi cập nhật Instructions, dùng
+[Test chat của Meta](https://business.facebook.com/business/learn/messenger-ai-agents)
+để hỏi lần lượt ảnh Tiempo đỏ trắng và ảnh cả 4 màu. Kiểm thẻ có ảnh thực sự
+hiện đúng phối. Khi ảnh chưa hiện, thử câu “Tôi chưa thấy ảnh” để kiểm lời
+chuyển shop. Nếu một ảnh vẫn lỗi, kiểm khả năng gửi thẻ hoặc ảnh của Meta.
+Nếu Test chat hiện ảnh, xác minh tiếp trên lượt Messenger do Dũng tự thử.
 
 ## Cập nhật Products hàng loạt
 

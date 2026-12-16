@@ -28,8 +28,6 @@ Size đã hết: 38, 39.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
 - Cổ thấp có lớp lót quanh miệng giày. Dây buộc dọc mu giúp chỉnh độ ôm. Tư vấn size theo chân thực tế và đôi giày khách đang đi vừa.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Đỏ
 
 📏 Size còn hàng: 39, 40, 41, 42, 43.
@@ -39,8 +37,6 @@ Size đã hết: 38.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
 - Cổ thấp có lớp lót quanh miệng giày. Dây buộc dọc mu giúp chỉnh độ ôm. Tư vấn size theo chân thực tế và đôi giày khách đang đi vừa.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Trắng vàng
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
@@ -48,8 +44,6 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
 - Cổ thấp có lớp lót quanh miệng giày. Dây buộc dọc mu giúp chỉnh độ ôm. Tư vấn size theo chân thực tế và đôi giày khách đang đi vừa.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ### Xanh ngọc
 
@@ -59,8 +53,6 @@ Size đã hết: 42, 43.
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
 - Cổ thấp có lớp lót quanh miệng giày. Dây buộc dọc mu giúp chỉnh độ ôm. Tư vấn size theo chân thực tế và đôi giày khách đang đi vừa.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ## Bata vải ráp đế TF
 
@@ -87,8 +79,6 @@ Size đã hết: 43.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Trắng, sọc đỏ
 
 📏 Size còn hàng: 39, 40, 41, 42, 43.
@@ -97,7 +87,7 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao. Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
+Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
 
 ### Trắng bạc
 
@@ -108,7 +98,7 @@ Size đã hết: 40, 41.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao. Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
+Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
 
 ## Bata đế bệt
 
@@ -133,7 +123,7 @@ Giá gốc 150.000đ/đôi. Giá Noel còn 137.592đ/đôi.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
 - Nếu khách cần đế đinh dăm cho sân cỏ nhân tạo, giới thiệu Bata ráp đế TF.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao. Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
+Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
 
 ## XStars Nemeziz Messi 19 TF
 
@@ -162,8 +152,6 @@ Giá gốc 291.462đ/đôi. Giá Noel còn 243.275đ/đôi.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Xanh bạc, sọc đen
 
 📏 Size còn hàng: 38, 39, 40, 41, 43.
@@ -172,8 +160,6 @@ Size đã hết: 42.
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ### Trắng đỏ
 
@@ -184,8 +170,6 @@ Size đã hết: 40, 41.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Xanh than bạc, sọc cam / Trắng hồng
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
@@ -193,8 +177,6 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ## XStars Tiempo Legend 8 Pro TF
 
@@ -221,8 +203,6 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích điều tiết, kiểm soát bóng, chuyền chọc khe, sút mu và cứa lòng.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Trắng, móc vàng
 
 📏 Size còn hàng: 39, 40, 41, 42, 44, 45.
@@ -231,8 +211,6 @@ Size đã hết: 38, 43.
 - Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích điều tiết, kiểm soát bóng, chuyền chọc khe, sút mu và cứa lòng.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ## Winbro F50 Hyperfast TF
 
@@ -257,8 +235,6 @@ Giá gốc 316.000đ/đôi. Giá Noel còn 262.701đ/đôi.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.
 - Gợi ý cho anh em thích giày dáng gọn để rê bóng hoặc tăng tốc đoạn ngắn. Chọn size theo đôi khách đang đi vừa và độ bè bàn chân.
 
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
-
 ### Đỏ hồng sọc đen
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
@@ -266,8 +242,6 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 - Đế TF đinh dăm thấp, cụm đinh góc cạnh ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.
 - Gợi ý cho anh em thích giày dáng gọn để rê bóng hoặc tăng tốc đoạn ngắn. Chọn size theo đôi khách đang đi vừa và độ bè bàn chân.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ## Winbro Mercurial Vapor 16 TF
 
@@ -291,5 +265,3 @@ Giá gốc 452.088đ/đôi. Giá Noel còn 368.109đ/đôi.
 - Đế TF đinh dăm thấp dạng khối, rải ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thuôn, thân có vân mịn. Lưỡi gà liền với cổ thun nên khi xỏ giày, phần cổ vẫn ôm chân ngay cả lúc chưa buộc dây. Giày có dây để chỉnh độ ôm ở mu bàn chân khi ra sân.
 - Gợi ý cho anh em thích kiểu giày gọn khi rê dắt và đổi hướng. Với khách chân bè hoặc mu cao, hỏi thêm về độ ôm của đôi đang mang trước khi gợi ý size.
-
-Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
