@@ -37,6 +37,12 @@ size của hai màu này để tư vấn sơ bộ, shop kiểm màu, size và l�
 khi nhận đặt. Dũng xác nhận nhận đặt XStars Vapor Elite 17 xanh ngọc size 44
 qua Messenger khi còn tồn. SKU này đang tắt bán trên web ở lượt rà 16/12.
 
-Cập nhật dòng size và mốc kiểm kho trong [Products](product-descriptions.md),
-rồi lưu Description của các màu thay đổi trong Meta Agent. Khi có đơn chốt
-lấy hết một size, cập nhật màu đó ngay nếu đang tiếp tục chạy quảng cáo.
+Đối chiếu danh sách size mới với Description đã xác nhận trên Meta. Cập nhật
+dòng size và mốc kiểm kho trong [Products](product-descriptions.md), rồi báo
+Dũng tên mẫu, màu, size cần thêm hoặc bỏ và đưa nguyên dòng “Size nhận đặt” mới
+để dán. Lượng tồn thay đổi mà danh sách size vẫn như cũ thì không cần sửa
+Description. Nếu mọi danh sách vẫn khớp, báo hôm đó không có mục cần sửa.
+
+Dũng lưu các mục cần sửa trong Meta Agent. Giữ các mục đã báo mà chưa có xác
+nhận lưu để tiếp tục đối chiếu ở lượt sau. Nếu đơn chốt lấy hết một size của
+màu đang chạy quảng cáo, báo Dũng ngay khi phát hiện.
