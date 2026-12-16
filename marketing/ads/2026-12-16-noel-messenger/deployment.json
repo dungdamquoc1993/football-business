@@ -2,7 +2,7 @@
   "platform": "Meta Marketing API v24.0",
   "verified_before_activation_at": "2026-12-16T09:54:35+07:00",
   "activated_at": "2026-12-16T09:54:35+07:00",
-  "observed_at": "2026-12-16T09:55:06+07:00",
+  "observed_at": "2026-12-16T09:56:23+07:00",
   "campaign": {
     "id": "120255256963380057",
     "account_id": "814094494973387",
@@ -324,7 +324,7 @@
         "campaign_id": "120255256963380057",
         "adset_id": "120255256967560057",
         "status": "ACTIVE",
-        "effective_status": "PENDING_REVIEW",
+        "effective_status": "ACTIVE",
         "creative": {
           "id": "1899879881181550"
         }
@@ -488,7 +488,7 @@
         "campaign_id": "120255256963380057",
         "adset_id": "120255256972460057",
         "status": "ACTIVE",
-        "effective_status": "PENDING_REVIEW",
+        "effective_status": "ACTIVE",
         "creative": {
           "id": "1537401435157817"
         }
@@ -570,7 +570,7 @@
         "campaign_id": "120255256963380057",
         "adset_id": "120255256973000057",
         "status": "ACTIVE",
-        "effective_status": "PENDING_REVIEW",
+        "effective_status": "ACTIVE",
         "creative": {
           "id": "1178719631643068"
         }
@@ -652,7 +652,7 @@
         "campaign_id": "120255256963380057",
         "adset_id": "120255256973420057",
         "status": "ACTIVE",
-        "effective_status": "PENDING_REVIEW",
+        "effective_status": "ACTIVE",
         "creative": {
           "id": "1152111467602010"
         }
@@ -734,7 +734,7 @@
         "campaign_id": "120255256963380057",
         "adset_id": "120255256973750057",
         "status": "ACTIVE",
-        "effective_status": "PENDING_REVIEW",
+        "effective_status": "ACTIVE",
         "creative": {
           "id": "1008745071882326"
         }
@@ -816,7 +816,7 @@
         "campaign_id": "120255256963380057",
         "adset_id": "120255256974170057",
         "status": "ACTIVE",
-        "effective_status": "PENDING_REVIEW",
+        "effective_status": "ACTIVE",
         "creative": {
           "id": "3339158449608936"
         }
