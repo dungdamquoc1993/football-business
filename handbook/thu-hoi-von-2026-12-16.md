@@ -8,9 +8,36 @@ công việc chính. Dũng cho biết shop đã chiếm hơn 60 giờ/tuần so 
 dự tính, tình hình tài chính đang âm theo đánh giá của anh, và việc chuyển
 liên tục giữa bán lẻ và kỹ thuật làm mất đà ở công việc chính.
 
-Từ lượt này, dừng lên kế hoạch nhập mới, phát triển hệ thống và mở thêm phép thử
-tăng trưởng. Dùng ảnh, bài đăng và gian hàng đã có khi bán tồn. Tiếp tục xử lý
-đơn đã nhận, đổi/hoàn, hậu mãi và đối soát theo cam kết với khách.
+## Phạm vi Dũng chốt lại ngày 16/12/2026
+
+- Facebook là kênh chính để bán thu hồi vốn. TikTok Shop
+  chỉ chạy nốt GMV Max với ngân sách **1.000.000đ**. Dừng các việc mở rộng
+  marketing, tìm công cụ bán hàng và phát triển hệ thống phục vụ mở rộng.
+  Dùng ảnh, bài đăng, công cụ và gian hàng đã có. Ngân sách Facebook phục vụ bán
+  tồn theo quyết định riêng.
+- Chỉ nhập bổ sung **Tiempo 8** để bù size cho nhu cầu từ ads
+  đang chạy. Phạm vi nhập giới hạn ở size thiếu cần phục vụ bán hiện tại.
+- Tiếp tục xử lý đơn đã nhận, đổi/hoàn, hậu mãi và đối soát theo
+  cam kết với khách.
+
+## Ưu đãi cuối năm Dũng chọn
+
+Mục tiêu là bán và xả phần lớn hàng tồn. Tính lần lượt hai mức giảm.
+
+1. Giảm trực tiếp vào giá sản phẩm.
+2. Áp dụng một bậc giảm theo số đôi trên tổng đơn sau khi đã giảm trực tiếp.
+
+| Số đôi | Giảm thêm trên tổng đơn |
+| --- | ---: |
+| 2 | 10% |
+| 3 | 15% |
+| Từ 4 | 20% |
+
+Giá giảm trực tiếp theo mẫu, ngày bắt đầu/kết thúc, kênh áp dụng, cách tính với
+phụ kiện và cách xử lý ưu đãi số lượng Bata hiện có sẽ chốt trước khi công bố.
+Tra [chính sách giá](chinh_sach_gia.md) cho giá đang áp dụng. Đồng bộ bảng giá,
+chính sách bán hàng, quy trình và hướng dẫn Meta Agent theo thể lệ đã chốt khi
+đưa chương trình vào sử dụng.
 
 ## Mốc sổ sách sáng 16/12/2026
 
@@ -36,7 +63,7 @@ tăng trưởng. Dùng ảnh, bài đăng và gian hàng đã có khi bán tồn
   Cấu hình ngân sách và chi tiêu thực tế được đọc riêng. Trạng thái phải
   được kiểm lại trước khi điều chỉnh.
 
-## Phương án để chốt
+## Đề xuất tính giá và bán tồn
 
 Bán lẻ trước với hàng còn dải size và dùng lại nội dung đã có. So giá thu ròng
 với phương án bán theo lô cho cửa hàng khác khi size lẻ hoặc bán chậm. Tính tiền
@@ -44,6 +71,8 @@ thu ròng sau phí sàn, đóng gói, giao/hoàn và ads trực tiếp. Ưu tiê
 Messi vì hai mẫu giữ khoảng 25,66 triệu đồng giá vốn. Dùng nhịp bán và lượng công
 thực tế để quyết định lúc chuyển sang bán lô.
 
-Giá xả, kênh và ngân sách ads, trần giờ mỗi tuần và ngày kết thúc còn chờ Dũng
-chốt. Khung 5–7 giờ/tuần trong trao đổi là đề xuất. Giá và điều kiện bán đã
-niêm yết tra theo [chính sách giá](chinh_sach_gia.md) và nguồn live của từng kênh.
+Tính giá trực tiếp từ số tiền còn lại ở bậc 20% sau chi phí biến đổi. Giảm sâu
+hơn ở mẫu hoặc size cần thoát nhanh. Giảm nhẹ với Tiempo 8 khi vẫn dùng ads
+và cần bù size. Trong thời gian chạy chương trình, dùng một ưu đãi số lượng
+cho đơn giày, gồm cả Bata, và tính theo số đôi giày. Đây là đề xuất để Dũng
+chốt thể lệ. Trần 5–7 giờ/tuần cho việc thu hồi vốn vẫn là đề xuất.
