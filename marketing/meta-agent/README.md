@@ -45,6 +45,12 @@ Dũng tên mẫu, màu và size đổi trạng thái, kèm nguyên khối size m
 Lượng tồn thay đổi mà danh sách size còn và đã hết vẫn như cũ thì không cần
 sửa Description. Nếu mọi danh sách vẫn khớp, báo hôm đó không có mục cần sửa.
 
+Khi Agent dùng danh mục quản lý bằng CSV, đưa các dòng size đã đối chiếu vào
+`description` của thẻ đúng mẫu và màu trong CSV, rồi cập nhật lại đúng feed
+đang cấp danh mục cho Agent. Giữ ID theo phối màu qua các lần cập nhật.
+`availability` là trạng thái của cả phối. AI đọc danh sách size trong mô tả;
+CSV tải tay cần cập nhật khi size bán được thay đổi.
+
 Dũng lưu các mục cần sửa trong Meta Agent. Giữ các mục đã báo mà chưa có xác
 nhận lưu để tiếp tục đối chiếu ở lượt sau. Nếu đơn chốt lấy hết một size của
 màu đang chạy quảng cáo, báo Dũng ngay khi phát hiện.
@@ -73,22 +79,35 @@ chính lượt đó. Xác minh tiếp trong Messenger sau khi Test chat đạt.
 thẻ, size ghi trong mô tả. Khi làm mới, đối chiếu kho Admin và hàng đã hẹn
 chưa xuất theo quy trình rà size ở trên.
 
-Ảnh chụp lượt nhập ngày 16/12 lúc 13:40 cho thấy nguồn dữ liệu
-`29080327821649005` nhận 145 dòng theo SKU, 0 dòng lỗi nhập và 13 dòng được
-đánh dấu hết hàng. Meta Agent hiển thị tổng 202 sản phẩm ở ảnh khác cùng lượt;
-chưa xác định được toàn bộ nguồn góp vào tổng đó.
+Ngày 16/12, Commerce Manager hiển thị hai feed Primary trong catalogue
+`3385662314933285`. Nguồn `29080327821649005` nhập 145 SKU lúc 13:40, với
+0 dòng lỗi nhập và 13 dòng hết hàng. Sau lần nhập bản gọn, nguồn này hiển thị
+168 mục. Nguồn `1905440760904740` hiển thị 23 mục. Màn **Products** lọc theo
+nguồn thứ hai hiện đúng 23 thẻ, và các thẻ kiểm tra có cả hai nguồn. **Social
+assets** từ Page có 57 mục. Popup **Products** của AI hiển thị 225 mục và
+cho chọn theo catalogue qua **Change catalogue**. Lượt kiểm chỉ đọc, chưa đổi
+kết nối. Thẻ Winbro F50 đã hiện ảnh và nút **View listing** trong lượt Dũng thử.
+CSV cấp ảnh từ `image_link` và trang đích của nút từ `link`.
 
-Bản gọn có 23 dòng. Tải lại vào nguồn dữ liệu trên và chọn **Replace** nếu
-Meta hỏi cách cập nhật. Kiểm mục **Removed** và số sản phẩm của đúng nguồn
-sau khi Meta xử lý. Các SKU cũ cần được bỏ khỏi nguồn để thẻ theo size không
-xuất hiện cạnh thẻ theo màu. Mục Add top products của Meta Agent có thể còn
-hiển thị sản phẩm từ các nguồn khác. Kiểm tra nguồn của thẻ trùng trước khi
-chỉnh trong Meta Agent.
+Đề xuất tạo một catalogue riêng tên **Yêu Bóng Đá Shop – Sản phẩm Messenger**,
+tải [CSV 23 phối](../../meta-catalog-yeu-bong-da.csv) vào một feed thủ công
+duy nhất và kiểm số thẻ. Trong **Meta Agent → Products → Change catalogue**,
+chọn catalogue này rồi kiểm popup hiện 23 mục. Thiết lập này thuộc AI Agent.
+Trước khi chỉnh nguồn cũ, kiểm nó đang được Shop hoặc ads nào sử dụng.
+
+Trong Test chat, hỏi Tiempo trắng móc vàng size 43 rồi Tiempo đỏ trắng
+móc đen size 43 để kiểm AI phân biệt hai phối. Theo bản CSV ngày 16/12, phối
+trắng vàng hết 43 và phối đỏ trắng còn 43. Đối chiếu lại mô tả mới nhất khi
+thử. Mở **View listing** trên thẻ để kiểm ảnh và trang sản phẩm tương ứng.
+Nếu AI dùng thông tin cũ hoặc không xác định được thẻ đang đọc, chuyển shop
+xác nhận và rà lại nguồn kiến thức của Agent.
 
 ## Cập nhật Products hàng loạt
 
-Sau mỗi lần sửa file Products để dán vào Meta, agent chạy lệnh dưới đây và
-gửi Dũng đường dẫn bản dán mới.
+Script dưới đây dành cho catalogue cũ khi bảng Products có đúng 23 thẻ được
+đối chiếu. Với catalogue quản lý bằng CSV, cập nhật qua feed như hướng dẫn
+ở trên. Khi sửa file Products cho luồng dán tay cũ, agent chạy lệnh dưới đây
+và gửi Dũng đường dẫn bản dán mới.
 
 ```sh
 node marketing/meta-agent/build-products-console.mjs
