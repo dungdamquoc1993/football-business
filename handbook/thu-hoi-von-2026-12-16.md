@@ -37,7 +37,23 @@ Phạm vi giảm trực tiếp lượt đầu Dũng chọn gồm Bata đế bệ
 XStars Messi 19 TF, Winbro F50 Hyperfast và Winbro Mercurial Vapor 16. Tiempo 8
 và XStars Vapor Elite 17 giữ giá hiện hành ở lượt này.
 
-Giá giảm trực tiếp theo mẫu, ngày bắt đầu/kết thúc, kênh áp dụng, cách tính với
+### Giá ưu đãi trực tiếp Dũng chốt
+
+Giữ giá hiện hành làm giá gốc. Khi giới thiệu chương trình, hiển thị giá gốc
+cùng giá ưu đãi và dùng thông điệp mừng Noel hoặc dịp cuối năm.
+
+| Mẫu | Giá gốc | Tổng chi phí/đôi | Hệ số | Giá ưu đãi/đôi |
+| --- | ---: | ---: | ---: | ---: |
+| Bata đế bệt | 150.000đ | 81.900đ | 1,68 | 137.592đ |
+| Bata vải ráp đế TF | 188.000đ | 101.976đ | 1,6 | 163.162đ |
+| XStars Messi 19 TF | 291.462đ | 162.183đ | 1,5 | 243.275đ |
+| Winbro F50 Hyperfast | 316.000đ | 175.134đ | 1,5 | 262.701đ |
+| Winbro Mercurial Vapor 16 | 452.088đ | 245.406đ | 1,5 | 368.109đ |
+
+Giá ưu đãi bằng tổng chi phí nhân hệ số, làm tròn đến đồng. Đây là mức giảm
+trực tiếp trước khi áp dụng bậc ưu đãi theo số đôi trên đơn.
+
+Ngày bắt đầu/kết thúc, kênh áp dụng, cách tính với
 phụ kiện và cách xử lý ưu đãi số lượng Bata hiện có sẽ chốt trước khi công bố.
 Tra [chính sách giá](chinh_sach_gia.md) cho giá đang áp dụng. Đồng bộ bảng giá,
 chính sách bán hàng, quy trình và hướng dẫn Meta Agent theo thể lệ đã chốt khi
