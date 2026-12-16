@@ -33,6 +33,10 @@ Mục tiêu là bán và xả phần lớn hàng tồn. Tính lần lượt hai 
 | 3 | 15% |
 | Từ 4 | 20% |
 
+Phạm vi giảm trực tiếp lượt đầu Dũng chọn gồm Bata đế bệt, Bata vải ráp đế TF,
+XStars Messi 19 TF, Winbro F50 Hyperfast và Winbro Mercurial Vapor 16. Tiempo 8
+và XStars Vapor Elite 17 giữ giá hiện hành ở lượt này.
+
 Giá giảm trực tiếp theo mẫu, ngày bắt đầu/kết thúc, kênh áp dụng, cách tính với
 phụ kiện và cách xử lý ưu đãi số lượng Bata hiện có sẽ chốt trước khi công bố.
 Tra [chính sách giá](chinh_sach_gia.md) cho giá đang áp dụng. Đồng bộ bảng giá,
