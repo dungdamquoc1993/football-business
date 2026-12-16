@@ -1,0 +1,844 @@
+{
+  "platform": "Meta Marketing API v24.0",
+  "verified_before_activation_at": "2026-12-16T09:54:35+07:00",
+  "activated_at": "2026-12-16T09:54:35+07:00",
+  "observed_at": "2026-12-16T09:55:06+07:00",
+  "campaign": {
+    "id": "120255256963380057",
+    "account_id": "814094494973387",
+    "name": "YBDS | 2026-12-16 | Messenger Sale Noel | 600k",
+    "objective": "OUTCOME_ENGAGEMENT",
+    "buying_type": "AUCTION",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "start_time": "2026-12-16T09:54:03+0700",
+    "is_adset_budget_sharing_enabled": false,
+    "special_ad_categories": []
+  },
+  "daily_budget_vnd": 600000,
+  "page_id": "693218564214489",
+  "messenger_template_source_creative_id": "29923470020610496",
+  "adsets": {
+    "01-messi-trang-hong": {
+      "adset": {
+        "id": "120255256963900057",
+        "name": "MSG | Noel | 01-messi-trang-hong | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256965130057",
+        "name": "MSG | Noel | 01-messi-trang-hong | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256963900057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "creative": {
+          "id": "1171017458803953"
+        }
+      },
+      "creative": {
+        "id": "1171017458803953",
+        "name": "YBDS | 2026-12-16 | Noel 01-messi-trang-hong | Album Messenger 2026-12-15-32bc37ff99e1253de074414b2ac10010",
+        "object_story_id": "693218564214489_1485428153803125",
+        "effective_object_story_id": "693218564214489_1485428153803125",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "02-messi-bac-soc-den": {
+      "adset": {
+        "id": "120255256965210057",
+        "name": "MSG | Noel | 02-messi-bac-soc-den | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256966440057",
+        "name": "MSG | Noel | 02-messi-bac-soc-den | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256965210057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "creative": {
+          "id": "1165455149223067"
+        }
+      },
+      "creative": {
+        "id": "1165455149223067",
+        "name": "YBDS | 2026-12-16 | Noel 02-messi-bac-soc-den | Album Messenger 2026-12-15-bef41541b2f47c3d897c37cf651ca3bd",
+        "object_story_id": "693218564214489_1485429377136336",
+        "effective_object_story_id": "693218564214489_1485429377136336",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "03-messi-den-vang": {
+      "adset": {
+        "id": "120255256966690057",
+        "name": "MSG | Noel | 03-messi-den-vang | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256967380057",
+        "name": "MSG | Noel | 03-messi-den-vang | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256966690057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "creative": {
+          "id": "4677487199133789"
+        }
+      },
+      "creative": {
+        "id": "4677487199133789",
+        "name": "YBDS | 2026-12-16 | Noel 03-messi-den-vang | Album Messenger 2026-12-15-700c97da76eadadd9c59f962469ba250",
+        "object_story_id": "693218564214489_1485430493802891",
+        "effective_object_story_id": "693218564214489_1485430493802891",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "04-vapor-16-trang-cam": {
+      "adset": {
+        "id": "120255256967560057",
+        "name": "MSG | Noel | 04-vapor-16-trang-cam | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256968580057",
+        "name": "MSG | Noel | 04-vapor-16-trang-cam | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256967560057",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "creative": {
+          "id": "1899879881181550"
+        }
+      },
+      "creative": {
+        "id": "1899879881181550",
+        "name": "YBDS | 2026-12-16 | Noel 04-vapor-16-trang-cam | Album Messenger 2026-12-15-eadc7c56c9c14ec74ae20064d9361ffd",
+        "object_story_id": "693218564214489_1485442423801698",
+        "effective_object_story_id": "693218564214489_1485442423801698",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "05-vapor-16-trang-moc-tim": {
+      "adset": {
+        "id": "120255256968600057",
+        "name": "MSG | Noel | 05-vapor-16-trang-moc-tim | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256969250057",
+        "name": "MSG | Noel | 05-vapor-16-trang-moc-tim | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256968600057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "creative": {
+          "id": "2325558041559665"
+        }
+      },
+      "creative": {
+        "id": "2325558041559665",
+        "name": "YBDS | 2026-12-16 | Noel 05-vapor-16-trang-moc-tim | Album Messenger 2026-12-15-a58c2fc2dc3f9496a99671ee999fa526",
+        "object_story_id": "693218564214489_1485443517134922",
+        "effective_object_story_id": "693218564214489_1485443517134922",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "06-f50-xanh-la": {
+      "adset": {
+        "id": "120255256972460057",
+        "name": "MSG | Noel | 06-f50-xanh-la | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256972800057",
+        "name": "MSG | Noel | 06-f50-xanh-la | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256972460057",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "creative": {
+          "id": "1537401435157817"
+        }
+      },
+      "creative": {
+        "id": "1537401435157817",
+        "name": "YBDS | 2026-12-16 | Noel 06-f50-xanh-la | Album Messenger 2026-12-15-bb210bb6f363256f6ec2d83ec2ecbb90",
+        "object_story_id": "693218564214489_1485431853802755",
+        "effective_object_story_id": "693218564214489_1485431853802755",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "07-f50-do-hong": {
+      "adset": {
+        "id": "120255256973000057",
+        "name": "MSG | Noel | 07-f50-do-hong | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256973280057",
+        "name": "MSG | Noel | 07-f50-do-hong | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256973000057",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "creative": {
+          "id": "1178719631643068"
+        }
+      },
+      "creative": {
+        "id": "1178719631643068",
+        "name": "YBDS | 2026-12-16 | Noel 07-f50-do-hong | Album Messenger 2026-12-15-f9904747a6aaf9b5a4ec3325260be6df",
+        "object_story_id": "693218564214489_1485433123802628",
+        "effective_object_story_id": "693218564214489_1485433123802628",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "08-bata-de-bet": {
+      "adset": {
+        "id": "120255256973420057",
+        "name": "MSG | Noel | 08-bata-de-bet | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256973700057",
+        "name": "MSG | Noel | 08-bata-de-bet | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256973420057",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "creative": {
+          "id": "1152111467602010"
+        }
+      },
+      "creative": {
+        "id": "1152111467602010",
+        "name": "YBDS | 2026-12-16 | Noel 08-bata-de-bet | Album Messenger 2026-12-15-9d9d3fe016456501c47c727eea5fc751",
+        "object_story_id": "693218564214489_1485434873802453",
+        "effective_object_story_id": "693218564214489_1485434873802453",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "09-bata-rap-de-tf": {
+      "adset": {
+        "id": "120255256973750057",
+        "name": "MSG | Noel | 09-bata-rap-de-tf | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256974100057",
+        "name": "MSG | Noel | 09-bata-rap-de-tf | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256973750057",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "creative": {
+          "id": "1008745071882326"
+        }
+      },
+      "creative": {
+        "id": "1008745071882326",
+        "name": "YBDS | 2026-12-16 | Noel 09-bata-rap-de-tf | Album Messenger 2026-12-15-d688a1d639474d0b1b4eb5b74b756417",
+        "object_story_id": "693218564214489_1485436427135631",
+        "effective_object_story_id": "693218564214489_1485436427135631",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    },
+    "10-messi-ba-mau": {
+      "adset": {
+        "id": "120255256974170057",
+        "name": "MSG | Noel | 10-messi-ba-mau | 60k",
+        "campaign_id": "120255256963380057",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "start_time": "2026-12-16T09:54:03+0700",
+        "optimization_goal": "CONVERSATIONS",
+        "billing_event": "IMPRESSIONS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255256974780057",
+        "name": "MSG | Noel | 10-messi-ba-mau | Bài Page",
+        "account_id": "814094494973387",
+        "campaign_id": "120255256963380057",
+        "adset_id": "120255256974170057",
+        "status": "ACTIVE",
+        "effective_status": "PENDING_REVIEW",
+        "creative": {
+          "id": "3339158449608936"
+        }
+      },
+      "creative": {
+        "id": "3339158449608936",
+        "name": "YBDS | 2026-12-16 | Noel 10-messi-ba-mau | Album Messenger 2026-12-15-ae4ab28dd2de8ad9aac959d36274c1bf",
+        "object_story_id": "693218564214489_1485438573802083",
+        "effective_object_story_id": "693218564214489_1485438573802083",
+        "object_type": "STATUS",
+        "call_to_action": {
+          "type": "MESSAGE_PAGE",
+          "value": {
+            "app_destination": "MESSENGER",
+            "page": "693218564214489"
+          }
+        },
+        "call_to_action_type": "MESSAGE_PAGE"
+      },
+      "messenger_welcome_verified": true,
+      "admin_catalog_version": 1
+    }
+  },
+  "insights_today": []
+}

@@ -1,0 +1,585 @@
+{
+  "campaign": "Sale Noel",
+  "page_id": "693218564214489",
+  "verified_at": "2026-12-16T09:53:42+07:00",
+  "publication_source": "Existing published Page posts verified through Facebook Workspace MCP",
+  "photo_verification": "Meta photo IDs and observed order matched to workshop originals by comparing Facebook CDN renditions with local images. SHA-256 values identify the source originals.",
+  "posts": [
+    {
+      "content_key": "01-messi-trang-hong",
+      "title": "XStars Messi 19 TF trắng hồng",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485428153803125",
+      "created_at": "2026-12-16T02:38:20+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485428153803125",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485427703803170",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/01-noel-outer-silhouette-v01.png",
+          "sha256": "66f15d44e8958f6d7e24a35230efe503f059b67eb08f07dd1ae595f059212f49"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485427723803168",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/02-noel-sole-and-upper-v01.png",
+          "sha256": "83f5248a448ecaa7d9b76895b53c868f9b9062720f9d96bb58e39d19668051d4"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485427717136502",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/03-studio-inner-side-v01.png",
+          "sha256": "be2a07f7edd3c6dacb03f6451b1eca50fd28bdebce668de8761c9513a40aa20d"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485427867136487",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/04-studio-toe-detail-v01.png",
+          "sha256": "45f5cd68bdee207adacfa0be6959c80f322d1ce2789c8e29cd08b41ec002b794"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485427883803152",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/05-studio-full-sole-v01.png",
+          "sha256": "bcad197deb30e9553e611aafa3c2e7419b9fe372d1cdb95a823c5de5b6de897a"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485427907136483",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/06-studio-pair-top-v01.png",
+          "sha256": "aeb9b4145f28dda326e6bb1fd44be505235cc3ce81df80b57b6c811579b72ed0"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485428047136469",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/07-studio-heel-v01.png",
+          "sha256": "e40dc1a229b04d96399af4fcb12e452b067f299927aaf282fa7c4196e573a76b"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485427737136500",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/01-messi-trang-hong/08-studio-tongue-collar-v01.png",
+          "sha256": "45a7f5fe554bb55426ec77d37b8d47b89b50fc5239a7b62608d4fff44e0fdec3"
+        }
+      ]
+    },
+    {
+      "content_key": "02-messi-bac-soc-den",
+      "title": "XStars Messi 19 TF bạc sọc đen",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485429377136336",
+      "created_at": "2026-12-16T02:38:42+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485429377136336",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485428450469762",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/01-noel-outside.png",
+          "sha256": "09b38463c860d08cee15944aa7e79cd8e5dd475b9ed89240d07e09e4f5b4f064"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485428497136424",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/02-noel-pair-and-sole.png",
+          "sha256": "0ed475646a0331c6ff7921020475a4928265323befd07a6cd8eb60bc6c1e8981"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485428383803102",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/03-studio-inner-side.png",
+          "sha256": "1ca92a9bc252ac1c7cde184ee6f5d7f4f44f8b93cfec12778b5942c39ef793aa"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485428817136392",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/04-studio-material-detail.png",
+          "sha256": "414f30d492cbbafa67cfd9bf89e6befe88b9dbb74947d07386f29bade21d2655"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485428403803100",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/05-studio-outsole.png",
+          "sha256": "76c8e2a65d6ffde3df0c287afc1fa0c8894bd446b21baa1f2c28933df6b17b6b"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485428873803053",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/06-studio-hero-pair.png",
+          "sha256": "dbc9f8a8d031b7e8fc29cf27445b111833010044ba3ce442904839dc51d8e208"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485428960469711",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/07-studio-top-pair.png",
+          "sha256": "44baf2fe02543fec30583242b804b213a5d8c496b84e73f2144d32a3669538e4"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485428413803099",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/02-messi-bac-soc-den/08-studio-rear.png",
+          "sha256": "4cd9a42d732d5c066f7849bbc2c5df4f8e4400aebeaf8dbc2002f1f8bb8bb1a8"
+        }
+      ]
+    },
+    {
+      "content_key": "03-messi-den-vang",
+      "title": "XStars Messi 19 TF đen vàng sọc cam",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485430493802891",
+      "created_at": "2026-12-16T02:39:04+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485430493802891",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485429710469636",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/01-noel-outer-silhouette-v01.png",
+          "sha256": "87bb8d734bf176869d16900b2e9b990d9a79a7095e68429bf9ba035cb844d76e"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485429763802964",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/02-noel-sole-and-upper-v01.png",
+          "sha256": "70b534dcbf0f858e638cd105bd4ed8fccf98c022480c1798ced2ce330bb4b73f"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485429800469627",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/03-studio-inner-side-v01.png",
+          "sha256": "634dbf33c12416bcb47250f25812a00f067559dd2178ab25e12e8c0261b2dc8f"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485429720469635",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/04-studio-toe-detail-v01.png",
+          "sha256": "418efc7f366d979346c4e1208d82949d8037433a0160cc2e96494ef240d7cf12"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485429753802965",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/05-studio-full-sole-v01.png",
+          "sha256": "a1410c98f95187f8ef60736949a3886928c84046fe217660cff9d919f658a209"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485430147136259",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/06-studio-pair-top-v02.png",
+          "sha256": "5f17c69e661ee2d70bfc409521bd0168af4c3a6f839d63f5a3c2b95d83b79064"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485430187136255",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/07-studio-heel-v01.png",
+          "sha256": "c6d0ed205810460a029c5cff9ea7a93c1ca58003459ee483b7de4dafb95c8774"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485430287136245",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/03-messi-den-vang/08-studio-tongue-collar-v01.png",
+          "sha256": "bf49173d223962ff819bcf518e6c506eb79880b4240ee36f6a1665545332d33d"
+        }
+      ]
+    },
+    {
+      "content_key": "04-vapor-16-trang-cam",
+      "title": "Winbro Vapor 16 TF trắng cam",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485442423801698",
+      "created_at": "2026-12-16T02:46:40+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485442423801698",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485441973801743",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/01-noel-side-profile.png",
+          "sha256": "4961c4deb6570f9127165202cf4e969ce491e5c1b5ba9878ac94f48fb130cdc7"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485442013801739",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/02-noel-upright-pair.png",
+          "sha256": "6bd1a1c797ea4a71510aefdeee37987fb6e7a0a17346fc335c71ef83467d62e9"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485441993801741",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/03-noel-pair-and-outsole.png",
+          "sha256": "32f36333a46ee13b118da2f34478a4f98a207b1a9df138d244f739dbe53226c2"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485442217135052",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/04-noel-upper-detail.png",
+          "sha256": "7d32a42b29be28486dcf1ac6b1ca3c805240d5f22c1762cbe69931bd86898dbb"
+        }
+      ]
+    },
+    {
+      "content_key": "05-vapor-16-trang-moc-tim",
+      "title": "Winbro Vapor 16 TF trắng móc tím",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485443517134922",
+      "created_at": "2026-12-16T02:47:30+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485443517134922",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485442860468321",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/01-noel-side-profile.png",
+          "sha256": "96d104181b9d2ae5bfd8414f9cc9078500c66c7cb746bd6efc993a1f04ad9d50"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485442917134982",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/02-noel-upright-pair.png",
+          "sha256": "fa0ec8b7fead0c3f0d07d871fd40a7a3c7f753c80910ecf62a69b8c33346e98f"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485442867134987",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/03-noel-pair-and-outsole.png",
+          "sha256": "4522eafad6bc464b5cfbc570209a2fe5fc4f3047371d1a2ac14c8916540be19f"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485442930468314",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/04-noel-upper-detail.png",
+          "sha256": "4bdf11920c00b0e8022691b4e0ab51484a29902419a38f075bafdea55811bcce"
+        }
+      ]
+    },
+    {
+      "content_key": "06-f50-xanh-la",
+      "title": "Winbro F50 Hyperfast TF xanh lá",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485431853802755",
+      "created_at": "2026-12-16T02:40:15+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485431853802755",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485431367136137",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/01-noel-than-ngang.png",
+          "sha256": "047376825279e24b95dea8b6cf72ed19b175834554fb87c199de21a1277305c4"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485431353802805",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/02-noel-doi-goc-cheo.png",
+          "sha256": "6a43f0d3f1b7b4b6e244435591f5b5807af4288bf77760af40dcfc9a5dc91cb2"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485431373802803",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/03-noel-doi-lo-de.png",
+          "sha256": "df1587aac88e7efbce517c2601a6942fa4d7bf5552abc5f8410cdf8e7f12b055"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485431393802801",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/06-f50-xanh-la/04-noel-green-IMG_3122-forefoot-detail-a-imagegen-v01.png",
+          "sha256": "915fc13f8d58eb63930849ad000466becba2f4ebcd298369dcf89bdeba7e7f43"
+        }
+      ]
+    },
+    {
+      "content_key": "07-f50-do-hong",
+      "title": "Winbro F50 Hyperfast TF đỏ hồng",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485433123802628",
+      "created_at": "2026-12-16T02:40:36+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485433123802628",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485432113802729",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/01-noel-red-IMG_3106-side-profile-wide-imagegen-v01.png",
+          "sha256": "15b854ecc1b905683596530af64ad6a81197d4af1b46c1ebc33b6513d1f8595b"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485432033802737",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/02-noel-red-IMG_3114-upper-and-outsole-crossed-imagegen-v01.png",
+          "sha256": "dd9ed367f9da5b80f6afd39001bbafb1b1c8ba8fa201db1fc71eaf0c67e8acfe"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485432090469398",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/03-studio-red-IMG_3111-side-profile-close-imagegen-v01.png",
+          "sha256": "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485432193802721",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/04-studio-red-IMG_3112-forefoot-detail-imagegen-v01.png",
+          "sha256": "c8903fe25d35a2ef4fdbd5b375d8e6154707027c254b4118e10e0a1b0fce7afd"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485432527136021",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/05-studio-red-IMG_3110-full-outsole-imagegen-v01.png",
+          "sha256": "64dba04064e5b9fed48965bf0422b25548f8e3240f6b43a99fab25bdd43c3925"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485432550469352",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/06-studio-red-IMG_3107-straight-front-imagegen-v01.png",
+          "sha256": "99369e3a75e23420bfb74856b0647f030a9d9ffeb03382c0226a9c8bc7d11131"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485432120469395",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/07-studio-red-IMG_3108-straight-heel-imagegen-v01.png",
+          "sha256": "a55ccf57b5ea912c1da6ff2619cad539255d1b1287269171892b842400c43a53"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485432590469348",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/08-studio-red-IMG_3109-single-overhead-imagegen-v01.png",
+          "sha256": "a362fab26f2d68771ddb01c5e35cd7b4235371841394e3d27f3a278f746fdd0c"
+        },
+        {
+          "position": 9,
+          "meta_photo_id": "1485432160469391",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/09-studio-red-IMG_3113-overhead-pair-imagegen-v01.png",
+          "sha256": "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382"
+        },
+        {
+          "position": 10,
+          "meta_photo_id": "1485432910469316",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/07-f50-do-hong/10-studio-red-IMG_3115-upper-and-outsole-parallel-imagegen-v01.png",
+          "sha256": "af624f093087a29cfe5950bade1f30e759536cbe8c8a1c17aeb00cc33d7dfbae"
+        }
+      ]
+    },
+    {
+      "content_key": "08-bata-de-bet",
+      "title": "Bata đế bệt sọc đỏ và sọc xanh",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485434873802453",
+      "created_at": "2026-12-16T02:41:07+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485434873802453",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485433723802568",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/01-noel-side-left-v02.png",
+          "sha256": "5bad3ac952adbaaf31e9edbbcccc41fc8383fb56f1b0ff0578cbdbd49e7e984a"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485434173802523",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/02-noel-hero-pair-v02.png",
+          "sha256": "826af795fa37bbee4e3082e9445dcf4c891befd9a8974d7f7cdf090f9d3e0ee8"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485433597135914",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/03-studio-side-left-v02.png",
+          "sha256": "c58b5558c533d6bce6bd1e663d601adce7dff7d856598dbdd1b719c3ea23e6d1"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485433863802554",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/04-studio-oblique-pair-v02.png",
+          "sha256": "f196520322c6846e6a141ab788a6eb9c96fa980b56862dcde849e41a63a46182"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485433963802544",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/05-studio-outsole-v02.png",
+          "sha256": "7d092a2324100661c28f2272f63c7da9a0f5e14f2681e643330bc52b88479789"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485434687135805",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/06-studio-outsole-v02.png",
+          "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485433820469225",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/07-studio-material-detail-v02.png",
+          "sha256": "e521531bfa20a44406fd522354ad186b5da621d99bc1cd96effd30f27ebb959d"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485433367135937",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/08-studio-material-detail-v02.png",
+          "sha256": "e90b78580b6ca92894b6623a00e198b52f8223b85f71e74f72acf658237484ca"
+        },
+        {
+          "position": 9,
+          "meta_photo_id": "1485433360469271",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/09-studio-heels-v02.png",
+          "sha256": "628f60d13668571a1227e3367f6ebf6cc3c26389ff398217b2c3566f77d34ae0"
+        },
+        {
+          "position": 10,
+          "meta_photo_id": "1485433847135889",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/08-bata-de-bet/10-studio-heels-v02.png",
+          "sha256": "5d20aed97d3059f2a0689d60353e9dfffc97733ebae9990b7a241f3cebaa9573"
+        }
+      ]
+    },
+    {
+      "content_key": "09-bata-rap-de-tf",
+      "title": "Bata vải ráp đế TF",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485436427135631",
+      "created_at": "2026-12-16T02:41:41+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485436427135631",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485435277135746",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/01-noel-side-left-v03.png",
+          "sha256": "023762a53a7bacbbdb40617dcf9a61252e188947719f575f865deb376a295ea1"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485435270469080",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/02-noel-hero-pair-v3.png",
+          "sha256": "f55add3499b9ccd5443aa1f08dbde987cc4a747a093600880c105e0be9569930"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485435243802416",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/03-studio-hero-pair-v4.png",
+          "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485435573802383",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/04-studio-outsole-v03.png",
+          "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485435580469049",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/05-studio-side-left-v3.png",
+          "sha256": "083c54ce74affbbac148b9e2d34b94d1072321a5723d4211a983894dea8ff3e9"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485435640469043",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/06-studio-oblique-pair-v03.png",
+          "sha256": "0e6df9ccf58af426f7781d8152b9f708b5e137b53fa88820d1af3ebaf2fc9c29"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485435907135683",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/07-studio-outsole-v3.png",
+          "sha256": "dec32fb78d63427b0f55bec30724a963d6eb6923fadffc83536bf9ab5bd6d50d"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485435967135677",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/08-studio-outsole-v4.png",
+          "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc"
+        },
+        {
+          "position": 9,
+          "meta_photo_id": "1485436000469007",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/09-studio-side-left-v4.png",
+          "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375"
+        },
+        {
+          "position": 10,
+          "meta_photo_id": "1485435317135742",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/09-bata-rap-de-tf/10-studio-material-detail-v03.png",
+          "sha256": "6a64ead7b2d88cc95f221f51aa4c8f6b01dfd43adfbfde466857d471f1c4761a"
+        }
+      ]
+    },
+    {
+      "content_key": "10-messi-ba-mau",
+      "title": "XStars Messi 19 TF ba phối màu",
+      "caption_file": "README.md",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1485438573802083",
+      "created_at": "2026-12-16T02:42:13+0000",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1485438573802083",
+      "cta_type": "MESSAGE_PAGE",
+      "photos": [
+        {
+          "position": 1,
+          "meta_photo_id": "1485437430468864",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/01-noel-outer-silhouette-v01.png",
+          "sha256": "16fc8d5b436f9be979cc60f57706a59d99359a486be901a0744da92ffce4d959"
+        },
+        {
+          "position": 2,
+          "meta_photo_id": "1485437357135538",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/02-noel-sole-and-upper-v01.png",
+          "sha256": "22ede6620908fb7d783fb5046098217e96e1343052f9703242e65e19b4c686bf"
+        },
+        {
+          "position": 3,
+          "meta_photo_id": "1485437370468870",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/03-studio-outside.png",
+          "sha256": "a2908d6ffe1cd340b6c3adbb982cb488175d62b548cc2325a52edf33b408c010"
+        },
+        {
+          "position": 4,
+          "meta_photo_id": "1485437363802204",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/04-studio-full-sole-v01.png",
+          "sha256": "b271d1a092552627210e4038125ad050202000fefef0140585c39198e9c6e19d"
+        },
+        {
+          "position": 5,
+          "meta_photo_id": "1485437290468878",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/05-studio-toe-detail-v01.png",
+          "sha256": "585f389769ba4a13cefbb48e2c86794f58f9d8f5f95b14ac5e8c16a97e494c22"
+        },
+        {
+          "position": 6,
+          "meta_photo_id": "1485437280468879",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/06-studio-sole-and-upper-v01.png",
+          "sha256": "c3f72ed34683804d46c69d3f76a0b50688c1a2a304a7898f180092ff232a0976"
+        },
+        {
+          "position": 7,
+          "meta_photo_id": "1485437750468832",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/07-studio-pair-and-sole.png",
+          "sha256": "0bfd0337337376620b461023a1b567f0dfcbd536483b86c6f0ffe8b51ed5543f"
+        },
+        {
+          "position": 8,
+          "meta_photo_id": "1485437947135479",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/08-studio-outsole.png",
+          "sha256": "baea3d77107c4b18c60fa98c0f8b89a6c0f3ecf104b83c6c03bb3eb3db151391"
+        },
+        {
+          "position": 9,
+          "meta_photo_id": "1485437930468814",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/09-studio-inner-side-v01.png",
+          "sha256": "119bbebb53f692f2a6039240dddf49dcc5374a6e6194b584d5192b496cb24a96"
+        },
+        {
+          "position": 10,
+          "meta_photo_id": "1485437900468817",
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v01/photos/10-messi-ba-mau/10-studio-full-sole-v01.png",
+          "sha256": "763d1935b4293d6efb45fb5a25c77dfe109dc4ddd38ef4b4285a17d906b05b2c"
+        }
+      ]
+    }
+  ]
+}

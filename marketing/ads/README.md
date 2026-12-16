@@ -25,8 +25,10 @@ còn lại. Mỗi nhóm có một bài gom màu và **60.000đ/ngày** cho cả 
 - Messi 19 TF: trắng đỏ, xanh bạc sọc đen và xanh than bạc sọc cam, ghi rõ
   size còn hàng theo từng màu.
 
-Tổng đã chốt cho đợt sale là **10 bài, 10 nhóm, 600.000đ/ngày**. Đây là cấu
-hình được duyệt để chuẩn bị, chưa triển khai lên Meta. [Thể lệ và giá sale](../../handbook/thu-hoi-von-2026-12-16.md).
+Tổng đã chốt cho đợt sale là **10 bài, 10 nhóm, 600.000đ/ngày**. Ngày 16/12,
+Dũng duyệt đưa cả 10 nhóm vào một campaign Messenger và bật cùng lượt. Đã bật
+campaign `120255256963380057` trên tài khoản chính. [Hồ sơ triển khai và lần đọc Meta](2026-12-16-noel-messenger/README.md).
+[Thể lệ và giá sale](../../handbook/thu-hoi-von-2026-12-16.md).
 
 ## Dừng camp Messenger Bata ngày 16/12/2026
 
