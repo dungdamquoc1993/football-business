@@ -104,19 +104,27 @@ sang `out of stock` khi hết toàn bộ size của phối. Dùng `price` cho gi
 `452088 VND`. Khi hết ưu đãi, để trống `sale_price` và bỏ câu mô tả ưu đãi.
 Ưu đãi tính theo số đôi cùng đơn nằm trong Instructions.
 
-Tải lại đủ 23 dòng qua **Commerce Manager → Data sources → nguồn đang cấp
-catalogue cho Agent → Re-upload**. Kiểm lượt nhập và thẻ vừa đổi trong
-Products, rồi thử đúng màu, size và giá đó trong Test chat. Dùng chính nguồn
-này ở các lượt sau để giữ một nơi cập nhật giá và tồn cho Agent.
-
 Ảnh chụp ngày 16/12 lúc 14:24 xác nhận Dũng đã tạo **Catalogue_Products**
 (`1476571854629825`). Catalogue có 23 sản phẩm và một nguồn Primary duy nhất
 tên **New data feed for Catalogue_Products**. Ảnh popup **Change catalogue**
 đã có lựa chọn **Catalogue_Products · 23 items**, còn dấu chọn đang ở
 catalogue cũ 225 mục. Chọn **Catalogue_Products**, bấm **Finished** rồi mở
-lại Products để xác nhận đang nối 23 mục. Sau khi xác nhận, dùng **Re-upload**
-ở nguồn duy nhất của catalogue mới cho các lượt cập nhật tiếp theo. Trước khi
-chỉnh nguồn cũ, kiểm nó đang được Shop hoặc ads nào sử dụng.
+lại Products để xác nhận đang nối 23 mục. Trước khi chỉnh nguồn cũ, kiểm nó
+đang được Shop hoặc ads nào sử dụng.
+
+### Cập nhật size hoặc giá trên Meta
+
+1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
+   và phối màu trong [CSV ở thư mục gốc](../../meta-catalog-yeu-bong-da.csv).
+   Với lượt cập nhật thông thường, giữ đủ 23 dòng cùng 23 giá trị `id` cũ.
+2. Mở [Data sources của Catalogue_Products](https://business.facebook.com/commerce/1476571854629825/data_sources/?business_id=411925580655960).
+   Ở hàng **New data feed for Catalogue_Products**, bấm **Re-upload** và chọn
+   CSV vừa sửa. `Re-upload` cập nhật nguồn hiện có. Thêm `id` mới có thể tạo
+   sản phẩm mới. **New source** dùng khi cần tạo nguồn khác.
+3. Sau khi Meta xử lý, kiểm catalogue vẫn có 23 mục và mở thẻ vừa sửa trong
+   **Products** để đối chiếu size, giá và ảnh. Mở **Meta Agent → Add top
+   products** kiểm đang chọn **Catalogue_Products**, rồi hỏi đúng màu, size
+   và giá vừa sửa trong **Test chat**.
 
 Trong Test chat, hỏi Tiempo trắng móc vàng size 43 rồi Tiempo đỏ trắng
 móc đen size 43 để kiểm AI phân biệt hai phối. Theo bản CSV ngày 16/12, phối

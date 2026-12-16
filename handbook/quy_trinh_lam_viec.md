@@ -11,9 +11,9 @@ Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc �
   Dùng cùng phần Messenger đã đọc để cập nhật SaleNote và sổ ý định mua. Mỗi
   sổ tiếp nối mốc tiến độ riêng.
 - [ ] Mở SaleNote, làm các việc đến hẹn. Gọi/nhắn khách cần xác nhận, ghi kết quả và hẹn tiếp nếu chưa xong.
-- [ ] Rà size nhận đặt trong Meta Agent theo [cách cập nhật Products](../marketing/meta-agent/README.md#rà-size-mỗi-ngày).
-  Sau khi đối chiếu kho và số đôi đã hẹn chưa xuất, cập nhật bản Products và
-  báo Dũng mẫu–màu nào cần sửa Description, kèm các dòng size còn hàng và đã hết.
+- [ ] Rà size nhận đặt theo [cách đối chiếu kho và hàng đã hẹn](../marketing/meta-agent/README.md#rà-size-mỗi-ngày).
+  Nếu danh sách size hoặc giá đã chốt thay đổi, chuẩn bị CSV và báo Dũng các
+  mẫu, màu đã sửa để [tải lại vào Catalogue_Products](../marketing/meta-agent/README.md#cập-nhật-size-hoặc-giá-trên-meta).
 
 ### 16h30–17h — Chốt đợt gửi chiều
 
