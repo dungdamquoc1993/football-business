@@ -1,5 +1,8 @@
 # Football Business — Yêu Bóng Đá Shop
 
+**Từ 16/12/2026, shop chuyển sang [thu hồi vốn](handbook/thu-hoi-von-2026-12-16.md).**
+Ưu tiên bán tồn, thu tiền và hoàn tất cam kết với khách bằng nguồn lực hiện có.
+
 **Trước khi định giá hàng mới hoặc đổi giá:** đọc [chính sách giá](handbook/chinh_sach_gia.md) — mặc định chi phí phục vụ theo C1 ×1,8; giữ ngoại lệ và giá chốt riêng của Dũng.
 
 ## Phạm vi và nguồn dữ liệu
@@ -27,7 +30,7 @@ bằng skills + MCP. Chưa có quyết định đưa toàn bộ tài liệu ho�
 
 ## Mở theo việc
 
-- **Kế hoạch kiểm chứng:** [Lịch thử bán đa kênh và điều kiện quyết định tiếp hay dừng](handbook/ke-hoach-kiem-chung-2026-12-04.md).
+- **Lịch sử thử bán đa kênh:** [Kế hoạch kiểm chứng tháng 12](handbook/ke-hoach-kiem-chung-2026-12-04.md).
 - **Sổ tay kinh doanh:** [Chính sách bán hàng](handbook/chinh_sach_ban_hang.md), [Chính sách giá](handbook/chinh_sach_gia.md), [Quy trình làm việc hằng ngày và phát sinh](handbook/quy_trinh_lam_viec.md). Hiện Dũng vận hành toàn bộ; quy trình chia theo đầu việc để có thể bàn giao về sau.
 - **Meta Agent:** [hướng dẫn và mô tả sản phẩm](marketing/meta-agent/README.md).
 - **Vận hành qua nhiều hệ thống:** [skill vận hành shop](.agents/skills/shop-operations/SKILL.md)

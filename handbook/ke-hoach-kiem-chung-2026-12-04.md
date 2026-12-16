@@ -1,5 +1,8 @@
 # Kế hoạch kiểm chứng Football Business — 04/12/2026
 
+**Cập nhật 16/12/2026:** Dũng kết thúc đợt kiểm chứng sớm và chuyển shop sang
+[thu hồi vốn](thu-hoi-von-2026-12-16.md). Các mốc bên dưới lưu diễn biến của đợt thử.
+
 ## Phạm vi và mốc quyết định cập nhật 13/12/2026
 
 Đến hết **31/12/2026**, tập trung thử TikTok Shop với gian hàng, video bán hàng,
