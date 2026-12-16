@@ -10,6 +10,7 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
+- [16/12 — 10 caption Sale Noel cho bộ ảnh cùng đợt](2026-12-16-noel/README.md).
 - [06/12 — 4 bài ảnh v4 và 4 Reel unbox Tiempo 8](2026-12-06-tiempo-8/README.md).
 - [04/12 — bộ nội dung cho kế hoạch ads 900k, Dũng tự đăng](2026-12-04-ads-900k/README.md).
 - [02/12 — 6 Reel Tiempo](2026-12-02/README.md).
