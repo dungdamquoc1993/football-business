@@ -1,9 +1,11 @@
 (() => {
   "use strict";
 
-  // Dán toàn bộ file vào Console của tab Meta Business Agent đang mở Products.
+  // Bản dán có sẵn dữ liệu được tạo bằng build-products-console.mjs.
+  const bundledMarkdown = /* PRODUCTS_MARKDOWN */ "";
   const catalogName = "Products for Giày Đá Bóng - Yêu Bóng Đá Shop";
   const panelId = "ybds-description-sync";
+  const nameStorageKey = "ybds:meta-agent:product-names:693218564214489";
   const titles = [
     ["XStars Vapor Elite 17 TF", "Hồng", "Giày đá bóng XStars Vapor Elite 17 TF – Hồng–đen"],
     ["XStars Vapor Elite 17 TF", "Đỏ", "Giày đá bóng XStars Vapor Elite 17 TF – Đỏ–trắng"],
@@ -40,7 +42,7 @@
     throw new Error("Mở Products của Yêu Bóng Đá Shop trong Meta Business Agent.");
   }
   if (document.getElementById(panelId)) {
-    throw new Error("Bảng đồng bộ Description đang mở.");
+    throw new Error("Đóng bảng đồng bộ đang mở rồi dán bản mới.");
   }
 
   function one(matches, label) {
@@ -67,6 +69,7 @@
       if (!name || result.has(name)) throw new Error("Tên trống hoặc trùng trên Meta " + name);
       result.set(name, {
         row,
+        name,
         price: normalize(row.cells[1].textContent),
         description: normalize(row.cells[2].textContent),
       });
@@ -104,25 +107,93 @@
     return rows;
   }
 
-  function parseDescriptions(markdown) {
-    const descriptions = new Map();
-    let model = "";
-    for (const section of markdown.replace(/\r\n/g, "\n").split(/(?=^#{2,3} )/m)) {
-      const [heading, ...lines] = section.split("\n");
-      if (heading.startsWith("## ")) model = heading.slice(3).trim();
-      if (!heading.startsWith("### ")) continue;
-      const body = normalize(lines.join("\n"));
-      if (!body.startsWith("📏 Size còn hàng:") || body.length >= 1000) {
-        throw new Error("Description hoặc dòng size không hợp lệ tại " + heading.slice(4));
+  function parseProducts(markdown) {
+    const products = new Map();
+    for (const section of markdown.replace(/\r\n/g, "\n").split(/^## /m).slice(1)) {
+      const [header, ...descriptions] = section.split(/^### /m);
+      const model = header.split("\n")[0];
+      const price = header.match(/^\*\*Price\*\*\n\n```text\n([^\n]+)\n```/m)?.[1]?.trim();
+      if (!price || price.length > 100) throw new Error("Price không hợp lệ ở " + model);
+      const nameTable = header.match(/^\*\*Name\*\*\n\n((?:\|[^\n]+\n)+)/m)?.[1].trim().split("\n");
+      const names = new Map();
+      for (const line of nameTable?.slice(2) ?? []) {
+        const [color, name, currentName = ""] = line.split("|").slice(1, -1).map(normalize);
+        if (!color || !name || name.length > 200 || names.has(color)) {
+          throw new Error("Bảng Name không hợp lệ ở " + model);
+        }
+        names.set(color, { name, currentName });
       }
-      for (const color of heading.slice(4).split(" / ")) {
-        const key = draftKey(model, color);
-        if (descriptions.has(key)) throw new Error("Màu trùng trong file " + model + " / " + color);
-        descriptions.set(key, body);
+      for (const section of descriptions) {
+        const [heading, ...lines] = section.split("\n");
+        const description = normalize(lines.join("\n"));
+        if (!description.startsWith("📏 Size còn hàng:") || description.length >= 1000) {
+          throw new Error("Description không hợp lệ ở " + model + " / " + heading);
+        }
+        for (const color of heading.split(" / ").map(normalize)) {
+          const key = draftKey(model, color);
+          const title = names.get(color);
+          if (!title || products.has(key)) throw new Error("Thiếu hoặc trùng Name ở " + model + " / " + color);
+          products.set(key, { ...title, price, description });
+          names.delete(color);
+        }
       }
+      if (names.size) throw new Error("Có màu thiếu Description ở " + model);
     }
-    if (descriptions.size !== titles.length) throw new Error("File phải có đủ mô tả cho 23 thẻ.");
-    return descriptions;
+    if (products.size !== titles.length) throw new Error("File phải có đủ dữ liệu cho 23 thẻ.");
+    return products;
+  }
+
+  function priceKey(price) {
+    const match = normalize(price).match(/^[₫đ]?\s*(\d+(?:[.,]\d{3})*)\s*[₫đ]?(?:\s*\/\s*đôi)?$/iu);
+    return match ? match[1].replace(/[.,]/g, "") : normalize(price);
+  }
+
+  function changedFields(before, after) {
+    return [
+      ...(before.name === after.name ? [] : ["Name"]),
+      ...(priceKey(before.price) === priceKey(after.price) ? [] : ["Price"]),
+      ...(before.description === after.description ? [] : ["Description"]),
+    ];
+  }
+
+  function readKnownNames() {
+    try {
+      return new Map(Object.entries(JSON.parse(localStorage.getItem(nameStorageKey) || "{}")));
+    } catch {
+      return new Map();
+    }
+  }
+
+  const knownNames = readKnownNames();
+  function rememberName(key, name) {
+    knownNames.set(key, name);
+    try {
+      localStorage.setItem(nameStorageKey, JSON.stringify(Object.fromEntries(knownNames)));
+    } catch {
+      // Lượt này vẫn dùng được tên vừa đối chiếu trong bộ nhớ của bảng.
+    }
+  }
+
+  function getProductPlan(products, rows) {
+    const planned = titles.map(([model, color, originalName]) => {
+      const key = draftKey(model, color);
+      const after = products.get(key);
+      if (!after) throw new Error("Thiếu sản phẩm " + model + " / " + color);
+      const aliases = new Set([normalize(originalName), knownNames.get(key), after.currentName, after.name]);
+      const matches = [...aliases].filter(alias => rows.has(alias));
+      if (matches.length !== 1) {
+        throw new Error("Không tìm được một tên duy nhất cho " + model + " / " + color +
+          ". Đối chiếu tên đang hiển thị trên Meta.");
+      }
+      return { key, before: rows.get(matches[0]), after };
+    });
+    const currentNames = new Set(planned.map(item => item.before.name));
+    const newNames = new Set(planned.map(item => item.after.name));
+    if (currentNames.size !== planned.length || newNames.size !== planned.length) {
+      throw new Error("Có nhiều màu trỏ tới cùng một tên. Kiểm tra bảng Name.");
+    }
+    for (const item of planned) rememberName(item.key, item.before.name);
+    return planned.filter(item => changedFields(item.before, item.after).length);
   }
 
   function editor() {
@@ -146,40 +217,47 @@
     ), "nút " + label);
   }
 
-  async function saveDescription(item) {
-    const current = readRows(getCatalog().table).get(item.name);
-    if (!current || current.price !== item.price) throw new Error("Tên hoặc giá đã thay đổi sau khi xem trước.");
-    if (current.description === item.after) return false;
-    if (current.description !== item.before) throw new Error("Description đã thay đổi sau khi xem trước.");
+  function setField(input, value) {
+    const prototype = input instanceof HTMLInputElement ? HTMLInputElement.prototype : HTMLTextAreaElement.prototype;
+    Object.getOwnPropertyDescriptor(prototype, "value").set.call(input, value);
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+
+  async function saveProduct(item) {
+    const { before, after } = item;
+    const rows = readRows(getCatalog().table);
+    const current = rows.get(before.name);
+    if (!current || changedFields(current, before).length) {
+      throw new Error("Thẻ đã thay đổi sau khi xem trước.");
+    }
+    if (after.name !== before.name && rows.has(after.name)) {
+      throw new Error("Tên mới đang được dùng cho thẻ khác.");
+    }
 
     const editButton = button(current.row, "Edit");
     editButton.scrollIntoView({ block: "center" });
     editButton.click();
     const dialog = await waitFor(editor, "mở Edit product");
-    const nameInput = field(dialog, "Name");
-    const priceInput = field(dialog, "Price");
-    const description = field(dialog, "Description");
-    if (!(description instanceof HTMLTextAreaElement) ||
-        normalize(nameInput.value) !== item.name ||
-        normalize(priceInput.value) !== item.price ||
-        normalize(description.value) !== item.before) {
+    const fields = Object.fromEntries(["Name", "Price", "Description"].map(label => [label, field(dialog, label)]));
+    const readFields = () => Object.fromEntries(Object.entries(fields).map(([label, input]) =>
+      [label.toLowerCase(), normalize(input.value)]
+    ));
+    if (changedFields(readFields(), before).length) {
       throw new Error("Nội dung trong Edit product khác bản xem trước.");
     }
 
-    const setValue = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, "value").set;
-    setValue.call(description, item.after);
-    description.dispatchEvent(new Event("input", { bubbles: true }));
+    for (const label of changedFields(before, after)) setField(fields[label], after[label.toLowerCase()]);
     const save = button(dialog, "Save");
-    if (save.matches(":disabled,[aria-disabled=true]") || normalize(description.value) !== item.after) {
-      throw new Error("Meta chưa nhận nội dung Description mới.");
+    if (save.matches(":disabled,[aria-disabled=true]") || changedFields(readFields(), after).length) {
+      throw new Error("Meta chưa nhận đủ nội dung mới.");
     }
     save.click();
     await waitFor(() => {
       if (editor()) return false;
-      const saved = readRows(getCatalog().table).get(item.name);
-      return saved?.price === item.price && saved.description === item.after;
-    }, "xác minh Meta đã lưu Description", 15000);
-    return true;
+      const saved = readRows(getCatalog().table).get(after.name);
+      return saved && !changedFields(saved, after).length;
+    }, "xác minh Meta đã lưu thẻ", 15000);
+    rememberName(item.key, after.name);
   }
 
   const { modal } = getCatalog();
@@ -189,7 +267,7 @@
   panel.id = panelId;
   panel.style.cssText = "position:fixed;top:12px;right:12px;z-index:2147483647;max-width:min(390px,90vw);padding:12px;background:#fff;color:#151515;border:1px solid #6b7280;border-radius:8px;font:14px system-ui;box-shadow:0 4px 16px #0004";
   const label = document.createElement("strong");
-  label.textContent = "Đồng bộ Description";
+  label.textContent = "Đồng bộ Products";
   const status = document.createElement("p");
   status.setAttribute("role", "status");
   status.textContent = "Dán toàn bộ nội dung product-descriptions.md.";
@@ -198,13 +276,14 @@
   source.spellcheck = false;
   source.placeholder = "Dán nội dung product-descriptions.md";
   source.setAttribute("aria-label", "Nội dung product-descriptions.md");
+  source.value = bundledMarkdown;
   const preview = document.createElement("button");
   preview.type = "button";
   preview.textContent = "Xem trước";
   preview.disabled = true;
   const apply = document.createElement("button");
   apply.type = "button";
-  apply.textContent = "Lưu Description";
+  apply.textContent = "Lưu thay đổi";
   apply.disabled = true;
   const close = document.createElement("button");
   close.type = "button";
@@ -225,7 +304,7 @@
     status.textContent = "Bấm Xem trước để đối chiếu với Meta.";
   });
 
-  preview.addEventListener("click", async () => {
+  async function previewProducts() {
     plan = [];
     apply.disabled = true;
     preview.disabled = true;
@@ -233,24 +312,25 @@
     try {
       if (editor()) throw new Error("Đóng Edit product trước khi xem trước.");
       const markdown = source.value;
-      const descriptions = parseDescriptions(markdown);
+      const products = parseProducts(markdown);
       const rows = await loadRows();
-      const changes = titles.map(([model, color, title]) => {
-        const name = normalize(title);
-        const row = rows.get(name);
-        const after = descriptions.get(draftKey(model, color));
-        if (!row || !after) throw new Error("Không đối chiếu được " + title);
-        return { name, price: row.price, before: row.description, after };
-      });
-      plan = changes.filter(item => item.before !== item.after);
+      plan = getProductPlan(products, rows);
       const stamp = markdown.match(/\*\*(\d{2}\/\d{2}\/\d{4},? \d{2}:\d{2})/u)?.[1];
-      console.table(plan.map(item => ({
-        "Sản phẩm": item.name,
-        "Size trên Meta": sizeLines(item.before),
-        "Size từ file": sizeLines(item.after),
+      console.table(plan.map(({ before, after }) => ({
+        "Tên trên Meta": before.name,
+        "Tên từ file": after.name,
+        "Giá trên Meta": before.price,
+        "Giá từ file": after.price,
+        "Size trên Meta": sizeLines(before.description),
+        "Size từ file": sizeLines(after.description),
+        "Cần lưu": changedFields(before, after).join(", "),
       })));
+      if (plan.some(item => changedFields(item.before, item.after).includes("Description"))) {
+        console.info("Description trước và sau", plan.filter(item => item.before.description !== item.after.description)
+          .map(item => ({ name: item.before.name, before: item.before.description, after: item.after.description })));
+      }
       status.textContent = "Đã đối chiếu 23 thẻ. " +
-        (plan.length ? plan.length + " Description cần cập nhật. Chi tiết trong Console." : "Mô tả đã khớp.") +
+        (plan.length ? plan.length + " thẻ cần cập nhật. Chi tiết trong Console." : "Tên, giá và mô tả đã khớp.") +
         (stamp ? " Kho kiểm lúc " + stamp + "." : "");
       apply.disabled = plan.length === 0;
     } catch (error) {
@@ -260,7 +340,8 @@
       source.disabled = false;
       preview.disabled = false;
     }
-  });
+  }
+  preview.addEventListener("click", previewProducts);
 
   apply.addEventListener("click", async () => {
     const changes = plan;
@@ -273,10 +354,11 @@
     try {
       if (editor()) throw new Error("Đóng Edit product trước khi cập nhật.");
       for (const [index, item] of changes.entries()) {
-        status.textContent = (index + 1) + "/" + changes.length + " " + item.name;
-        if (await saveDescription(item)) saved++;
+        status.textContent = (index + 1) + "/" + changes.length + " " + item.before.name;
+        await saveProduct(item);
+        saved++;
       }
-      status.textContent = "Đã kiểm tra " + changes.length + " thẻ. Đã lưu " + saved + " Description.";
+      status.textContent = "Đã lưu và đối chiếu lại " + saved + " thẻ.";
     } catch (error) {
       status.textContent = "Đã xác minh " + saved + " lượt lưu. Dừng tại " + status.textContent +
         ". " + error.message + " Hãy xem lại thẻ đó rồi bấm Xem trước lại.";
@@ -287,4 +369,5 @@
       close.disabled = false;
     }
   });
+  if (bundledMarkdown) void previewProducts();
 })();

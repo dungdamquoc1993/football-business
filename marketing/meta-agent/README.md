@@ -3,10 +3,10 @@
 - [Instructions](instructions.md): bản Custom Instructions cho AI Meta, gồm cách
   trò chuyện, tư vấn, nhận đặt và chuyển việc cho Dũng. Giữ trong một file để
   đọc và dán trọn bộ.
-- [Products](product-descriptions.md): bản dán vào **Price** và **Description**.
-  Dán khối Price cho từng màu của mẫu. Dán riêng đoạn Description đúng tiêu đề
-  màu. Các màu dùng chung đoạn khi có cùng size còn, size đã hết, cách nhận
-  đặt và đặc điểm tư vấn.
+- [Products](product-descriptions.md): nội dung đồng bộ **Name**, **Price** và
+  **Description**. Bảng Name có một dòng mỗi màu. Khối Price áp dụng cho mọi
+  màu của mẫu. Các màu dùng chung Description khi có cùng size còn, size đã
+  hết, cách nhận đặt và đặc điểm tư vấn.
 
 Giữ nội dung dán vào ô mô tả dưới 1.000 ký tự, tính cả khoảng trắng và xuống dòng,
 để sửa được trên điện thoại. Đặt “Size còn hàng” và “Size đã hết” ở đầu,
@@ -48,16 +48,23 @@ Dũng lưu các mục cần sửa trong Meta Agent. Giữ các mục đã báo m
 nhận lưu để tiếp tục đối chiếu ở lượt sau. Nếu đơn chốt lấy hết một size của
 màu đang chạy quảng cáo, báo Dũng ngay khi phát hiện.
 
-## Cập nhật Description hàng loạt
+## Cập nhật Products hàng loạt
 
-1. Mở bảng **Products** của Yêu Bóng Đá Shop và bỏ bộ lọc tìm kiếm.
-2. Dán toàn bộ [script](sync-descriptions.console.js) vào Console của chính tab
-   đó. Trong bảng **Đồng bộ Description**, dán toàn bộ nội dung
-   [Products](product-descriptions.md) rồi bấm **Xem trước**.
-3. Đọc danh sách chênh lệch ở Console. Bấm **Lưu Description** để lưu các thẻ
-   có thay đổi. Script đối chiếu tên của 23 thẻ, chỉ điền ô Description rồi
-   đọc lại bảng sau từng lượt Save. Price và các trường khác giữ nguyên.
+Sau mỗi lần sửa file Products để dán vào Meta, agent chạy lệnh dưới đây và
+gửi Dũng đường dẫn bản dán mới.
 
-Khi cần cập nhật lần sau, dùng file Products vừa rà kho. Nếu script báo dừng,
-kiểm thẻ được nêu, đóng Edit product nếu đang mở và bấm **Xem trước** lại.
-Các Description đã khớp sẽ tự bỏ qua.
+```sh
+node marketing/meta-agent/build-products-console.mjs
+```
+
+1. Mở **Products** của Yêu Bóng Đá Shop. Nếu bảng đồng bộ cũ còn mở, bấm **Đóng**.
+2. Dán file `sync-products.ready.js` vừa tạo vào Console. Script tự xem trước
+   chênh lệch của 23 thẻ.
+3. Bấm **Lưu thay đổi**. Script điền các ô có thay đổi và đọc lại từng thẻ.
+
+Đổi tên trong cột **Name** và giữ khóa mẫu, màu của file. Trình duyệt nhớ tên
+đã đối chiếu để tìm đúng thẻ khi đổi tên ở lượt sau. Nếu tên trên Meta đã đổi
+ở máy khác và chưa nhận diện được, thêm cột thứ ba **Tên đang hiển thị** trong
+bảng Name và ghi tên chính xác của thẻ đó. Nếu script báo dừng, kiểm tra thẻ
+được nêu, đóng Edit product nếu đang mở rồi xem trước lại. Các thẻ đã khớp
+sẽ được tự bỏ qua.

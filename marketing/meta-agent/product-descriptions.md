@@ -1,8 +1,17 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hồ sơ đang xử lý ngày **16/12/2026 10:33 (giờ Việt Nam)**. Dán khối **Price** vào mỗi thẻ của mẫu. Dán đoạn dưới đúng tên màu vào **Description**.
+Size tra Admin và đối chiếu hồ sơ đang xử lý ngày **16/12/2026 10:33 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**.
 
 ## XStars Vapor Elite 17 TF
+
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Hồng | Giày đá bóng XStars Vapor Elite 17 TF – Hồng–đen |
+| Đỏ | Giày đá bóng XStars Vapor Elite 17 TF – Đỏ–trắng |
+| Trắng vàng | Giày đá bóng XStars Vapor Elite 17 TF – Trắng–vàng |
+| Xanh ngọc | Giày đá bóng XStars Vapor Elite 17 TF – Xanh ngọc–tím |
 
 **Price**
 
@@ -55,6 +64,14 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 
 ## Bata vải ráp đế TF
 
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Trắng, sọc xanh ngọc | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Xanh |
+| Trắng, sọc đỏ | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Đỏ |
+| Trắng bạc | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Ghi |
+
 **Price**
 
 ```text
@@ -95,6 +112,13 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 
 ## Bata đế bệt
 
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Trắng, sọc xanh | Bata đế bệt trắng, sọc xanh |
+| Trắng, sọc đỏ | Bata đế bệt trắng, sọc đỏ |
+
 **Price**
 
 ```text
@@ -112,6 +136,17 @@ Giá gốc 150.000đ/đôi. Giá Noel còn 137.592đ/đôi.
 Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao. Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
 
 ## XStars Nemeziz Messi 19 TF
+
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Bạc, sọc đen | Giày Đá Bóng XStars Nemeziz Messi 19 TF - Bạc Móc Đen |
+| Đen vàng, sọc cam | Giày Đá Bóng XStars Nemeziz Messi 19 TF - Đen Vàng Cam |
+| Xanh bạc, sọc đen | Giày Đá Bóng XStars Nemeziz Messi 19 TF - Xanh Biển Trắng |
+| Trắng đỏ | Giày Đá Bóng XStars Nemeziz Messi 19 TF - Đỏ Trắng |
+| Xanh than bạc, sọc cam | Giày Đá Bóng XStars Nemeziz Messi 19 TF - Xanh Than Bạc Sọc Cam |
+| Trắng hồng | Giày đá bóng XStars Nemeziz Messi 19 TF – Trắng hồng |
 
 **Price**
 
@@ -163,6 +198,15 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 
 ## XStars Tiempo Legend 8 Pro TF
 
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Đỏ trắng, móc đen | Giày Đá Bóng XStars Tiempo Legend 8 Pro TF - Đỏ Trắng Móc Đen |
+| Trắng, móc vàng | Giày đá bóng XStars Tiempo Legend 8 Pro TF - Trắng Móc Vàng Gold |
+| Xanh dương, móc bạc | Giày đá bóng XStars Tiempo Legend 8 Pro TF - Xanh Dương Móc Bạc |
+| Xanh nhạt trắng, móc chanh | Giày đá bóng XStars Tiempo Legend 8 Pro TF - Xanh nhạt trắng móc chanh |
+
 **Price**
 
 ```text
@@ -192,6 +236,13 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 
 ## Winbro F50 Hyperfast TF
 
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Xanh lá sọc đen | Winbro F50 Hyperfast TF Xanh lá sọc đen |
+| Đỏ hồng sọc đen | Winbro F50 Hyperfast TF Đỏ hồng sọc đen |
+
 **Price**
 
 ```text
@@ -219,6 +270,13 @@ Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size 
 Khi khách hỏi một size đã hết, nói “Dạ màu này hết size [size khách hỏi] rồi ạ.” Có thể gợi ý màu khác còn đúng size. Shop xác nhận giữ hàng và ngày giao.
 
 ## Winbro Mercurial Vapor 16 TF
+
+**Name**
+
+| Màu | Name |
+| --- | --- |
+| Trắng cam đế xanh | Winbro Mercurial Vapor 16 TF Trắng cam đế xanh |
+| Trắng móc tím đế xanh | Winbro Mercurial Vapor 16 TF Trắng móc tím đế xanh |
 
 **Price**
 
