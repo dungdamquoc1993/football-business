@@ -109,11 +109,14 @@ catalogue cho Agent → Re-upload**. Kiểm lượt nhập và thẻ vừa đổ
 Products, rồi thử đúng màu, size và giá đó trong Test chat. Dùng chính nguồn
 này ở các lượt sau để giữ một nơi cập nhật giá và tồn cho Agent.
 
-Đề xuất tạo một catalogue riêng tên **Yêu Bóng Đá Shop – Sản phẩm Messenger**,
-tải [CSV 23 phối](../../meta-catalog-yeu-bong-da.csv) vào một feed thủ công
-duy nhất và kiểm số thẻ. Trong **Meta Agent → Products → Change catalogue**,
-chọn catalogue này rồi kiểm popup hiện 23 mục. Thiết lập này thuộc AI Agent.
-Trước khi chỉnh nguồn cũ, kiểm nó đang được Shop hoặc ads nào sử dụng.
+Ảnh chụp ngày 16/12 lúc 14:24 xác nhận Dũng đã tạo **Catalogue_Products**
+(`1476571854629825`). Catalogue có 23 sản phẩm và một nguồn Primary duy nhất
+tên **New data feed for Catalogue_Products**. Ảnh popup **Change catalogue**
+đã có lựa chọn **Catalogue_Products · 23 items**, còn dấu chọn đang ở
+catalogue cũ 225 mục. Chọn **Catalogue_Products**, bấm **Finished** rồi mở
+lại Products để xác nhận đang nối 23 mục. Sau khi xác nhận, dùng **Re-upload**
+ở nguồn duy nhất của catalogue mới cho các lượt cập nhật tiếp theo. Trước khi
+chỉnh nguồn cũ, kiểm nó đang được Shop hoặc ads nào sử dụng.
 
 Trong Test chat, hỏi Tiempo trắng móc vàng size 43 rồi Tiempo đỏ trắng
 móc đen size 43 để kiểm AI phân biệt hai phối. Theo bản CSV ngày 16/12, phối
