@@ -8,6 +8,22 @@ Khi cập nhật sổ hoặc làm báo cáo, dùng
 [quy trình ý định mua và đo quảng cáo](../../.agents/skills/shop-operations/references/purchase-intent.md).
 Các mốc bên dưới giữ quyết định và lần kiểm chứng đã ghi.
 
+## Quảng cáo xả hàng dịp Noel — 16/12/2026
+
+Dũng chọn đưa các bài ưu tiên vào cùng một lượt để bán nhanh. Mỗi bài có một
+nhóm riêng với ngân sách **60.000đ/ngày**. Bảy nhóm đã chốt ở mức cấu hình:
+
+- Messi 19 TF: trắng hồng, bạc sọc đen, đen vàng sọc cam.
+- Winbro Vapor 16: trắng cam đế xanh, trắng móc tím đế xanh.
+- Winbro F50 Hyperfast: đỏ hồng sọc đen, xanh lá sọc đen.
+
+Ngân sách bảy nhóm là **420.000đ/ngày**. Còn tám màu chờ chốt cách chạy:
+năm màu Bata và ba màu Messi gồm trắng đỏ, xanh bạc sọc đen và xanh than bạc
+sọc cam. Phương án đề xuất là thêm hai nhóm Bata theo loại đế và một nhóm
+Messi theo size còn hàng, mỗi nhóm 60.000đ/ngày, nâng tổng lên **600.000đ/ngày**.
+Gom cả hai loại Bata vào một nhóm sẽ đưa tổng về **540.000đ/ngày**. Hai mức
+tổng này là phương án đang bàn. [Thể lệ và giá sale](../../handbook/thu-hoi-von-2026-12-16.md).
+
 ## Dừng camp Messenger Bata ngày 16/12/2026
 
 Dũng xác nhận đã tắt camp thử Bata sọc đỏ và sọc xanh `120255246212420057`.
