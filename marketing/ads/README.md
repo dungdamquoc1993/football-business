@@ -17,12 +17,16 @@ nhóm riêng với ngân sách **60.000đ/ngày**. Bảy nhóm đã chốt ở m
 - Winbro Vapor 16: trắng cam đế xanh, trắng móc tím đế xanh.
 - Winbro F50 Hyperfast: đỏ hồng sọc đen, xanh lá sọc đen.
 
-Ngân sách bảy nhóm là **420.000đ/ngày**. Còn tám màu chờ chốt cách chạy:
-năm màu Bata và ba màu Messi gồm trắng đỏ, xanh bạc sọc đen và xanh than bạc
-sọc cam. Phương án đề xuất là thêm hai nhóm Bata theo loại đế và một nhóm
-Messi theo size còn hàng, mỗi nhóm 60.000đ/ngày, nâng tổng lên **600.000đ/ngày**.
-Gom cả hai loại Bata vào một nhóm sẽ đưa tổng về **540.000đ/ngày**. Hai mức
-tổng này là phương án đang bàn. [Thể lệ và giá sale](../../handbook/thu-hoi-von-2026-12-16.md).
+Ngân sách bảy nhóm là **420.000đ/ngày**. Dũng đồng ý thêm ba nhóm cho tám màu
+còn lại. Mỗi nhóm có một bài gom màu và **60.000đ/ngày** cho cả bài:
+
+- Bata đế bệt: hai màu sọc đỏ và sọc xanh.
+- Bata ráp đế TF: ba màu sọc đỏ, sọc xanh ngọc và trắng bạc.
+- Messi 19 TF: trắng đỏ, xanh bạc sọc đen và xanh than bạc sọc cam, ghi rõ
+  size còn hàng theo từng màu.
+
+Tổng đã chốt cho đợt sale là **10 bài, 10 nhóm, 600.000đ/ngày**. Đây là cấu
+hình được duyệt để chuẩn bị, chưa triển khai lên Meta. [Thể lệ và giá sale](../../handbook/thu-hoi-von-2026-12-16.md).
 
 ## Dừng camp Messenger Bata ngày 16/12/2026
 
