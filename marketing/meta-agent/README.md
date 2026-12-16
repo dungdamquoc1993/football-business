@@ -34,8 +34,8 @@ chưa rõ, chuyển shop xác nhận. Các màu có size khác nhau dùng mô t�
 Tách trạng thái bật bán web khỏi tồn thực. Bata ráp đế sọc đỏ và trắng bạc
 có bài bán qua Messenger và đang tắt bán web ở lượt rà 16/12. Danh sách
 size của hai màu này để tư vấn sơ bộ, shop kiểm màu, size và lượng trước
-khi nhận đặt. XStars Vapor Elite 17 xanh ngọc size 44 có tồn nhưng SKU đang
-tắt bán và nằm ngoài danh sách nhận đặt.
+khi nhận đặt. Dũng xác nhận nhận đặt XStars Vapor Elite 17 xanh ngọc size 44
+qua Messenger khi còn tồn. SKU này đang tắt bán trên web ở lượt rà 16/12.
 
 Cập nhật dòng size và mốc kiểm kho trong [Products](product-descriptions.md),
 rồi lưu Description của các màu thay đổi trong Meta Agent. Khi có đơn chốt

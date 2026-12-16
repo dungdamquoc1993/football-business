@@ -42,7 +42,7 @@ Chỉ tư vấn và nhận đặt các size nguyên trong danh sách trên. Nế
 
 ### Xanh ngọc
 
-📏 Size nhận đặt: 38, 39, 40, 41.
+📏 Size nhận đặt: 38, 39, 40, 41, 44.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
