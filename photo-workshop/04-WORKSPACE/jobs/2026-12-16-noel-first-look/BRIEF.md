@@ -13,3 +13,7 @@ Use approved source photos from the [December 4 post records](../../../../market
 ## Review files
 
 [Review selection V01](review-v01.json) records all nine images in posting order and the two square-tile previews. [ImageGen runs](runs.jsonl) contain the exact prompts and output hashes. [Creative decisions](decisions.jsonl) record Dũng's directions and the angles selected for review.
+
+## December 16 Vapor album replacement
+
+[Campaign selection V02](campaign-review-v02.json) replaces only albums 04 and 05 of the ten-post package. Each uses the four legacy V1 views from the December 4 posts W04 and W06 in their original order, edited for a 2 × 2 holiday storefront grid. The two folders in the existing Desktop package were replaced. [V02 edits and exact prompts](campaign-runs-v02.jsonl) record the eight ImageGen runs.

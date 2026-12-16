@@ -1,0 +1,157 @@
+{
+  "revision": "noel-10-posts-v02",
+  "status": "replacement albums delivered for user review",
+  "base_selection": "campaign-review-v01.json",
+  "selection_rule": "Replace the entries with the matching album names in the V01 selection. Use all other V01 entries as recorded.",
+  "desktop_handoff_folder": "Noel-2026-10-bai-anh-v01",
+  "total_album_count": 10,
+  "total_photo_count": 76,
+  "album_replacements": [
+    {
+      "album": "04-vapor-16-trang-cam",
+      "name": "Vapor 16 trắng cam",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam",
+      "source_post_archive": "marketing/fanpage-posts/2026-12-04-ads-900k/posts.json",
+      "source_post_archive_id": "W04",
+      "visible_grid": [
+        2,
+        2
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/previews/04-vapor-16-trang-cam.png",
+        "sha256": "36139cc4c78568c3d934ef752a12513bff6a97359c5bcff181c3de03ae88e10c"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/01-noel-side-profile.png",
+          "sha256": "4961c4deb6570f9127165202cf4e969ce491e5c1b5ba9878ac94f48fb130cdc7",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/01-than-ngang.png",
+          "source_sha256": "6879993b666e467902ac31dbbcaf79c79688e37b073d3658863aea1bb8865ea3",
+          "source_asset_id": "SRC-0009",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-04-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/02-noel-upright-pair.png",
+          "sha256": "6bd1a1c797ea4a71510aefdeee37987fb6e7a0a17346fc335c71ef83467d62e9",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/02-doi-goc-cheo.png",
+          "source_sha256": "63b859f9e59e3c39b4f402e1db11ab4ecce7c3944b82f7cd4352b171557fbd3b",
+          "source_asset_id": "SRC-0010",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-04-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/03-noel-pair-and-outsole.png",
+          "sha256": "32f36333a46ee13b118da2f34478a4f98a207b1a9df138d244f739dbe53226c2",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/03-doi-lo-de.png",
+          "source_sha256": "c9b34214d61ba4515a09aec89fcef1774ee77ea428fd650a6b40b626a8af56d8",
+          "source_asset_id": "SRC-0011",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-04-03"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/04-vapor-16-trang-cam/04-noel-upper-detail.png",
+          "sha256": "7d32a42b29be28486dcf1ac6b1ca3c805240d5f22c1762cbe69931bd86898dbb",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/04-can-than.png",
+          "source_sha256": "2fcab49b4c4d3314fa660bbcf7bff19de5b87d66030bc39867ad7278978f3ec6",
+          "source_asset_id": "SRC-0012",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-04-04"
+        }
+      ]
+    },
+    {
+      "album": "05-vapor-16-trang-moc-tim",
+      "name": "Vapor 16 trắng móc tím",
+      "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim",
+      "source_post_archive": "marketing/fanpage-posts/2026-12-04-ads-900k/posts.json",
+      "source_post_archive_id": "W06",
+      "visible_grid": [
+        2,
+        2
+      ],
+      "preview": {
+        "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/previews/05-vapor-16-trang-moc-tim.png",
+        "sha256": "52cc3e82938112ad89e5dbc5b159c9003c941aaf1f921f745b11e8b7a5ffc877"
+      },
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/01-noel-side-profile.png",
+          "sha256": "96d104181b9d2ae5bfd8414f9cc9078500c66c7cb746bd6efc993a1f04ad9d50",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/01-than-ngang.png",
+          "source_sha256": "6a043d4ffa4eef4484d925450d27001b3add50d7664bb201f7d6733131f5c7e5",
+          "source_asset_id": "SRC-0005",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-05-01"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/02-noel-upright-pair.png",
+          "sha256": "fa0ec8b7fead0c3f0d07d871fd40a7a3c7f753c80910ecf62a69b8c33346e98f",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/02-doi-goc-cheo.png",
+          "source_sha256": "1849f1e32fa681fb4c255bc9ce77fd0b3d0647937215f275e0d2f9b9edf2f7bb",
+          "source_asset_id": "SRC-0006",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-05-02"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/03-noel-pair-and-outsole.png",
+          "sha256": "4522eafad6bc464b5cfbc570209a2fe5fc4f3047371d1a2ac14c8916540be19f",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/03-doi-lo-de.png",
+          "source_sha256": "667af4323d19b5ce2932d8f3f196b5db7d828016ff110cacb2d5eb7ea90ee882",
+          "source_asset_id": "SRC-0007",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-05-03"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/02-REVIEW/2026-12-16-noel-10-posts-v02/photos/05-vapor-16-trang-moc-tim/04-noel-upper-detail.png",
+          "sha256": "4bdf11920c00b0e8022691b4e0ab51484a29902419a38f075bafdea55811bcce",
+          "source_path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/04-can-than.png",
+          "source_sha256": "16accfcc66bf1e05189940dcebaee65072e37e60702cc2cc8e7925822539f5fc",
+          "source_asset_id": "SRC-0008",
+          "size_px": [
+            1254,
+            1254
+          ],
+          "treatment": "ImageGen holiday retail background on legacy V1",
+          "image_id": "IMG-20261216-NOEL10V02-05-04"
+        }
+      ]
+    }
+  ]
+}
