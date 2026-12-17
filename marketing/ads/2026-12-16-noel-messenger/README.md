@@ -15,3 +15,14 @@ Dũng duyệt một chiến dịch Messenger gồm 10 nhóm, mỗi nhóm dùng m
   Vapor dùng bộ bốn ảnh Noel từ ảnh V1. Đã lưu và đọc lại đủ 10 liên kết
   quảng cáo với bài Page trong Admin.
 - [Cấu hình, ID và lần kiểm tra phân phối Meta gần nhất](deployment.json).
+
+## Rà nhóm Bata ráp đế TF — 17/12/2026
+
+Meta Marketing API lúc 09:55 giờ Việt Nam trả `ACTIVE` cho nhóm
+`120255256973750057` và quảng cáo `120255256974100057`. Nhóm dùng bài gom ba
+màu với ngân sách ngày 60.000đ. Meta ghi 52.020đ chi tiêu và 5 lượt bắt đầu
+hội thoại từ 16/12 đến lúc đọc. Camp thử Bata ngày 15/12 vẫn `PAUSED`.
+
+Dũng cân nhắc tạm dừng riêng nhóm này khi chờ
+[XStars đổi 13 đôi sai màu đế](../../../suppliers/xstars/README.md#đổi-bata-ráp-đế-giao-nhầm-màu-đế--17122026).
+Phương án còn đang bàn.

@@ -78,4 +78,8 @@ Dũng đề nghị đổi các đôi Bata ráp đế đã giao đế trắng tro
 Đối chiếu phiếu nhập và các lượt biến động kho sau nhập, danh sách đề nghị đổi
 gồm 13 đôi: trắng sọc đỏ đổi sang đế đỏ (size 39: 1, 40: 3, 41: 2, 42: 1),
 trắng sọc xanh ngọc đổi sang đế xanh ngọc (size 40, 41 và 42: mỗi size 2 đôi).
-Xưởng chưa chốt lịch đổi. [File Excel gửi xưởng](../../outputs/xstars-doi-de-20261217/doi-bata-rap-de-xstars.xlsx).
+[File Excel gửi xưởng](../../outputs/xstars-doi-de-20261217/doi-bata-rap-de-xstars.xlsx).
+
+Sáng 17/12, Dũng báo XStars số lượng 13 đôi. Xưởng hẹn vài hôm và sẽ gửi khi
+đủ hàng đổi, chưa chốt ngày. Dũng đề nghị gửi lại 13 đôi và nhờ xưởng báo trước
+khi có hàng. Chưa có xác nhận đã bàn giao kiện cho vận chuyển.
