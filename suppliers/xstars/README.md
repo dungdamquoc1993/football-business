@@ -70,3 +70,12 @@ Dũng xác nhận trước lô chưa có Bata đế bẹt. Đã tạo sản ph�
 `f8c7b79d-8e35-58a6-b1e6-e2322caa363e`). Hai màu trắng sọc xanh và trắng sọc đỏ
 đều nhập một đôi mỗi size 39–43, giá mua 60.000đ/đôi. Sản phẩm lưu dạng nháp,
 chờ Dũng bổ sung giá bán.
+
+### Đổi Bata ráp đế giao nhầm màu đế — 17/12/2026
+
+XStars đề nghị hỗ trợ đổi ngày 16/12 và hỏi số lượng ngày 17/12 qua Zalo.
+Dũng đề nghị đổi các đôi Bata ráp đế đã giao đế trắng trong lô nhận 13/12.
+Đối chiếu phiếu nhập và các lượt biến động kho sau nhập, danh sách đề nghị đổi
+gồm 13 đôi: trắng sọc đỏ đổi sang đế đỏ (size 39: 1, 40: 3, 41: 2, 42: 1),
+trắng sọc xanh ngọc đổi sang đế xanh ngọc (size 40, 41 và 42: mỗi size 2 đôi).
+Xưởng chưa chốt lịch đổi. [File Excel gửi xưởng](../../outputs/xstars-doi-de-20261217/doi-bata-rap-de-xstars.xlsx).
