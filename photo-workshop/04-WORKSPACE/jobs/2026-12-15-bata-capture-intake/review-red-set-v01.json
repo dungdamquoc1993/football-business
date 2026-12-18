@@ -1,0 +1,98 @@
+{
+  "review_id": "2026-12-15-bata-red-set-v01",
+  "visual_group": "bata-rap-de-white-red",
+  "status": "superseded-by-approved-v02",
+  "scope": "Only the red-studded-sole color; pilot approved as style reference, complete set pending user approval.",
+  "entries": [
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-diagonal-pair-v01",
+      "run_id": "2026-12-15-bata-studio-pilot-01",
+      "view": "diagonal-pair",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/01-hero-pair-v01.png",
+      "sha256": "f9e04617830f4f932e8bc9878f6810aec15f023aa4a8446c73afa830deb28ff8",
+      "source_filename": "IMG_3233.jpg",
+      "note": "Exact approved style pilot reused byte for byte; complete set still awaiting user approval.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/01-hero-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-top-pair-v01",
+      "run_id": "2026-12-15-bata-red-set-01",
+      "view": "top-pair",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/02-top-pair-v01.png",
+      "sha256": "69d311196963d9a39d1c4275cdefcdd6b86aae9cfcfb30d4b285275bb0abaf06",
+      "source_filename": "IMG_3237.jpg",
+      "note": "Correct overhead pair, toe-down, six eyelet rows, neat white lace presentation; minor symmetry and weave are AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/02-top-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-side-left-v01",
+      "run_id": "2026-12-15-bata-red-set-02",
+      "view": "side-left",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/03-side-left-v01.png",
+      "sha256": "92a0a343055e417626d06a84254365d6802cd6b4d804b3a49ff0d470863a7b2c",
+      "source_filename": "IMG_3229.jpg",
+      "note": "Correct single left-facing side, red stripes and gray panel layout, off-white studded outsole; small stitch/stud details AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/03-side-left-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-side-right-v01",
+      "run_id": "2026-12-15-bata-red-set-03",
+      "view": "side-right",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/04-side-right-v01.png",
+      "sha256": "72810a4b0d98134337dd9428bba44396619be2d1f5eab873c87077242cfe2720",
+      "source_filename": "IMG_3230.jpg",
+      "note": "Correct single right-facing side, red stripes and gray panel layout, off-white studded outsole; small stitch/stud details AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/04-side-right-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-oblique-pair-v01",
+      "run_id": "2026-12-15-bata-red-set-04",
+      "view": "oblique-pair",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/05-oblique-pair-v01.png",
+      "sha256": "c0f340240cf08f1e02f1dad1efd4fde61be6b5260678da77036e73fb0c057917",
+      "source_filename": "IMG_3235.jpg",
+      "note": "Correct oblique pair and upside-down outsole, red stripe layout, intact silhouettes; molded stud placement is approximate.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/05-oblique-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-outsole-v01",
+      "run_id": "2026-12-15-bata-red-set-05",
+      "view": "outsole",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/06-outsole-v01.png",
+      "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc",
+      "source_filename": "IMG_3236.jpg",
+      "note": "Correct full outsole view and overall oval-stud design, CT3 ZOOM embossing and chevron retained; individual stud layout and texture are not pixel-exact.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/06-outsole-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-heels-v01",
+      "run_id": "2026-12-15-bata-red-set-06",
+      "view": "heels",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/07-heels-v01.png",
+      "sha256": "9fdc94f1af92839108c9f9108174bd952ad6d7ba102a233e2038eb39d05a13d1",
+      "source_filename": "IMG_3239.jpg",
+      "note": "Correct rear pair, SANWIN and 41 stickers retained as photographed; stitching and stud edges AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/07-heels-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-front-v01",
+      "run_id": "2026-12-15-bata-red-set-07",
+      "view": "front",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/08-front-v01.png",
+      "sha256": "d3f5f2fbeb54538815f4e10f01e02a1d0f0eda3b704bf2ba5ad2aa93276b2f87",
+      "source_filename": "IMG_3240.jpg",
+      "note": "Correct single frontal angle, shaped gray toe overlay and off-white outsole; image fills more of frame than prepared input.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/08-front-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-material-detail-v01",
+      "run_id": "2026-12-15-bata-red-set-08",
+      "view": "material-detail",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v01/09-material-detail-v01.png",
+      "sha256": "3e35d36280cd8859d5407addd6dd06099295db977354f533abcd225e60ae9f1c",
+      "source_filename": "IMG_3238.jpg",
+      "note": "Correct close-up framing, stitches, white eyelets, texture and red stripes; exact weave and individual needle holes are AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/09-material-detail-v01.png"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "verified_at": "2026-12-15T17:11:22+07:00",
+  "campaign": {
+    "id": "120255246212420057",
+    "name": "YBDS | 2026-12-15 | Messenger Bata | Do + Xanh | 120k",
+    "account_id": "814094494973387",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "objective": "OUTCOME_ENGAGEMENT",
+    "buying_type": "AUCTION",
+    "start_time": "2026-12-15T17:12:16+0700",
+    "special_ad_categories": [],
+    "is_adset_budget_sharing_enabled": false
+  },
+  "daily_budget_vnd": 120000,
+  "adsets": {
+    "red": {
+      "adset": {
+        "id": "120255246212700057",
+        "name": "MSG | Bata | Do | 60k",
+        "campaign_id": "120255246212420057",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "CONVERSATIONS",
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0,
+            "individual_setting": {
+              "age": 0,
+              "gender": 0
+            }
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "start_time": "2026-12-15T17:12:16+0700",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255246214420057",
+        "name": "MSG | Bata | Do | Bai Page",
+        "account_id": "814094494973387",
+        "adset_id": "120255246212700057",
+        "campaign_id": "120255246212420057",
+        "status": "ACTIVE",
+        "effective_status": "IN_PROCESS"
+      },
+      "creative": {
+        "id": "1524947832907118",
+        "name": "YBDS | 2026-12-15 | Bata Do | Album Messenger 2026-12-15-faae5cfe333342c7aaacb232a0a7d858",
+        "object_story_id": "693218564214489_1484579237221350",
+        "effective_object_story_id": "693218564214489_1484579237221350",
+        "call_to_action_type": "MESSAGE_PAGE",
+        "object_type": "STATUS",
+        "status": "ACTIVE"
+      },
+      "messenger_welcome_verified": true,
+      "preview_formats": [
+        "MOBILE_FEED_STANDARD",
+        "DESKTOP_FEED_STANDARD"
+      ],
+      "admin_catalog_version": 1
+    },
+    "blue": {
+      "adset": {
+        "id": "120255246212930057",
+        "name": "MSG | Bata | Xanh | 60k",
+        "campaign_id": "120255246212420057",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "CONVERSATIONS",
+        "destination_type": "MESSENGER",
+        "promoted_object": {
+          "page_id": "693218564214489",
+          "smart_pse_enabled": false
+        },
+        "daily_budget": "60000",
+        "lifetime_budget": "0",
+        "targeting": {
+          "age_max": 44,
+          "age_min": 18,
+          "genders": [
+            1
+          ],
+          "geo_locations": {
+            "countries": [
+              "VN"
+            ],
+            "location_types": [
+              "frequently_in",
+              "home",
+              "recent"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 0,
+            "individual_setting": {
+              "age": 0,
+              "gender": 0
+            }
+          },
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "facebook_positions": [
+            "feed"
+          ]
+        },
+        "attribution_spec": [
+          {
+            "event_type": "CLICK_THROUGH",
+            "window_days": 1
+          }
+        ],
+        "start_time": "2026-12-15T17:12:16+0700",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "is_dynamic_creative": false
+      },
+      "ad": {
+        "id": "120255246215150057",
+        "name": "MSG | Bata | Xanh | Bai Page",
+        "account_id": "814094494973387",
+        "adset_id": "120255246212930057",
+        "campaign_id": "120255246212420057",
+        "status": "ACTIVE",
+        "effective_status": "IN_PROCESS"
+      },
+      "creative": {
+        "id": "1545124094210629",
+        "name": "YBDS | 2026-12-15 | Bata Xanh | Album Messenger 2026-12-15-4259e7ecb15f6f8c4409704dcdd22a78",
+        "object_story_id": "693218564214489_1484581837221090",
+        "effective_object_story_id": "693218564214489_1484581837221090",
+        "call_to_action_type": "MESSAGE_PAGE",
+        "object_type": "STATUS",
+        "status": "ACTIVE"
+      },
+      "messenger_welcome_verified": true,
+      "preview_formats": [
+        "MOBILE_FEED_STANDARD",
+        "DESKTOP_FEED_STANDARD"
+      ],
+      "admin_catalog_version": 1
+    }
+  },
+  "insights_checked_at": "2026-12-15T17:11:26+07:00",
+  "insights_today": [],
+  "platform": "Meta Marketing API v24.0",
+  "page_id": "693218564214489",
+  "start_time_local": "2026-12-15T17:12:16+0700",
+  "end_time_local": null,
+  "messenger_template_source_creative_id": "29923470020610496",
+  "verified_before_activation_at": "2026-12-15T17:10:53+07:00",
+  "latest_delivery_check": {
+    "observed_at": "2026-12-15T17:12:20+07:00",
+    "campaign": {
+      "id": "120255246212420057",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "start_time": "2026-12-15T17:12:16+0700"
+    },
+    "insights": {
+      "data": []
+    },
+    "red": {
+      "id": "120255246214420057",
+      "status": "ACTIVE",
+      "effective_status": "PENDING_REVIEW"
+    },
+    "blue": {
+      "id": "120255246215150057",
+      "status": "ACTIVE",
+      "effective_status": "PENDING_REVIEW"
+    }
+  }
+}

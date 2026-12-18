@@ -26,12 +26,18 @@ thao tác chỉ là file tạm, dọn sau khi dùng.
 
 ## Rà size mỗi ngày
 
-Trong lượt rà shop hằng ngày, đọc tồn Admin theo mẫu–màu–size rồi đối chiếu
-hàng đã hẹn chưa xuất. Tách hai dòng trong Description. Đưa size còn bán được
-vào “Size còn hàng” và size đã xác minh hết vào “Size đã hết”. Size chưa
-từng có trong danh mục hoặc tồn chưa rõ cần được xử lý theo hướng dẫn tư vấn
-size. Chỉ trừ lượng đã hẹn còn nằm trong số tồn, tránh trừ lần hai khi đã có
-phiếu xuất. Tách mô tả khi hai màu có danh sách size còn hoặc đã hết khác nhau.
+Đọc tồn Admin theo mẫu–màu–size trong lượt rà shop hằng ngày và sau khi chốt
+đợt gửi. Tính số còn bán được bằng tồn Admin trừ hàng đã chốt còn nằm trong
+kho, gồm đơn đã xác nhận trong SaleNote và vận đơn SuperAI chờ lấy hàng.
+Đối chiếu cùng hồ sơ/chặng để tính mỗi cam kết một lần. Kiện đã có phiếu
+xuất đã giảm tồn Admin. Hàng hoàn chỉ bán lại sau khi shop kiểm và nhập kho.
+
+Đưa size còn bán được vào “Size còn hàng” và size đã hết để nhận đơn mới
+vào “Size đã hết”. Khi size chỉ còn một đôi, thêm size đó vào câu “Shop kiểm
+lại size … trước khi nhận đặt qua Messenger”. Khách mới hỏi giá hoặc chọn
+size để tư vấn vẫn có thể được giới thiệu mẫu. Khách muốn đặt size cần
+kiểm thì chuyển shop kiểm tồn trước khi hứa giữ. Size tồn chưa rõ cũng cần
+shop xác nhận. Tách mô tả nếu danh sách size khác giữa hai phối.
 
 Tách trạng thái bật bán web khỏi tồn thực. Bata ráp đế sọc đỏ và trắng bạc
 có bài bán qua Messenger và đang tắt bán web ở lượt rà 16/12. Danh sách
@@ -42,14 +48,17 @@ qua Messenger khi còn tồn. SKU này đang tắt bán trên web ở lượt r�
 Đối chiếu danh sách size mới với Description đã xác nhận trên Meta. Cập nhật
 các dòng size và mốc kiểm kho trong [Products](product-descriptions.md) rồi báo
 Dũng tên mẫu, màu và size đổi trạng thái, kèm nguyên khối size mới để dán.
-Lượng tồn thay đổi mà danh sách size còn và đã hết vẫn như cũ thì không cần
-sửa Description. Nếu mọi danh sách vẫn khớp, báo hôm đó không có mục cần sửa.
+Lượng tồn đổi thì cập nhật Description khi thay đổi danh sách size còn,
+size đã hết hoặc size cần kiểm. Nếu các danh sách vẫn khớp, báo hôm đó không
+có mục cần sửa.
 
 Khi Agent dùng danh mục quản lý bằng CSV, đưa các dòng size đã đối chiếu vào
 `description` của thẻ đúng mẫu và màu trong CSV, rồi cập nhật lại đúng feed
 đang cấp danh mục cho Agent. Giữ ID theo phối màu qua các lần cập nhật.
-`availability` là trạng thái của cả phối. AI đọc danh sách size trong mô tả;
-CSV tải tay cần cập nhật khi size bán được thay đổi.
+`availability` là trạng thái của cả phối. AI đọc danh sách size trong mô tả.
+Re-upload cập nhật danh sách tại thời điểm đối chiếu. Để giữ hàng ngay khi
+khách chốt trên Messenger cần kết nối luồng đơn với kho theo SKU. Nếu về sau
+dùng feed tải theo lịch, danh sách chỉ mới đến lần đồng bộ gần nhất.
 
 Dũng lưu các mục cần sửa trong Meta Agent. Giữ các mục đã báo mà chưa có xác
 nhận lưu để tiếp tục đối chiếu ở lượt sau. Nếu đơn chốt lấy hết một size của

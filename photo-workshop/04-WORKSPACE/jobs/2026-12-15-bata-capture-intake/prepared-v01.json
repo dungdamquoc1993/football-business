@@ -1,0 +1,741 @@
+{
+  "status": "crop-rotation-only-awaiting-ai-edit",
+  "prepared_date": "2026-12-15",
+  "method": "FFmpeg non-generative rotation, square crop and uniform Lanczos resize, JPEG q:v 1. Original selected JPEGs retained unmodified. No color/background changes, no mirroring, no padding.",
+  "dimensions": [
+    2048,
+    2048
+  ],
+  "framing_note": "Estimated longest dimension matched across corresponding views; front and heel framing intentionally smaller than side/profile views. Detail views preserve their existing close-up framing. Flat sole shots rotated 180 degrees to align toe direction; surrounding background rotates too.",
+  "removed_by_user": [
+    "IMG_3231.jpg",
+    "IMG_3232.jpg",
+    "IMG_3242.jpg",
+    "IMG_3246.jpg",
+    "IMG_3247.jpg",
+    "IMG_3256.jpg",
+    "IMG_3257.jpg"
+  ],
+  "entries": [
+    {
+      "asset_id": "SRC-0502",
+      "source_filename": "IMG_3269.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3269.jpg",
+      "source_sha256": "72f13b0b57132768696f3421c7ddf6978971bbd1cb29284039763412ee83835a",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "top-pair",
+      "clockwise_rotation_degrees": -90,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/01-top-pair-IMG_3269.jpg",
+      "prepared_sha256": "f8534ac4ba08c3d8834366f08bef299ceb532cab38c016cf59cdc9cb736707e1",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0497",
+      "source_filename": "IMG_3264.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3264.jpg",
+      "source_sha256": "c353bc4dcd9f7c4c1dd8ff6131fde12bdb620b87e660c5cacc09ccf3414d4fbe",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "side-left",
+      "clockwise_rotation_degrees": -1,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/02-side-left-IMG_3264.jpg",
+      "prepared_sha256": "38cab36fb498e8009f8a9d1b46938868a3652cd8bf8ceef63a5c81a80114c7f0",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0498",
+      "source_filename": "IMG_3265.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3265.jpg",
+      "source_sha256": "a7144139efdfb544b1fd564373cfe31925a8aa428e69ec27c41e2b9dff4a2524",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "side-right",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/03-side-right-IMG_3265.jpg",
+      "prepared_sha256": "032b76911f425d9b4a5fbaaefbf1fb9951e86a111ac313d093a6b5bde52cc787",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0503",
+      "source_filename": "IMG_3270.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3270.jpg",
+      "source_sha256": "c594eda6684354714b4504cca89e9c6b67dd4c97ac5b8109cf169dc6a37e3fa7",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "diagonal-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/04-diagonal-pair-IMG_3270.jpg",
+      "prepared_sha256": "26b6194fe037d8e85a1614c19c9886db77bdd2ddbccf8aabb6e9fe790ae314ac",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0504",
+      "source_filename": "IMG_3271.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3271.jpg",
+      "source_sha256": "9a2bcaef4f4cf5110e073bc1ec892ec7a1de930143e8c62f0dc4f8ab1cbb556e",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "oblique-pair",
+      "clockwise_rotation_degrees": 5,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/05-oblique-pair-IMG_3271.jpg",
+      "prepared_sha256": "208ba5cc77271452d8a73b0d88b59256ec29b83cd7fffdc5aeaccb3b0d725b7f",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0499",
+      "source_filename": "IMG_3266.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3266.jpg",
+      "source_sha256": "0947ee822483da0870d6d1c743e8d1515342172c3f41e2305ac1384d697cd7d0",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "outsole",
+      "clockwise_rotation_degrees": 180,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/06-outsole-IMG_3266.jpg",
+      "prepared_sha256": "7950300fd39cfbd29e11864c3c158b82909dea0c03f028997a99364ec9544026",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0501",
+      "source_filename": "IMG_3268.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3268.jpg",
+      "source_sha256": "4cdd031c0881f7193354cda7d624d2366bb5d7327f2e794a02a3096e702edbbe",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "heels",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.76,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/07-heels-IMG_3268.jpg",
+      "prepared_sha256": "a79142a9008576ad6e8c9304ef74f84fe0e2309c44362273b47d7aabcddfd102",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0500",
+      "source_filename": "IMG_3267.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3267.jpg",
+      "source_sha256": "73ba44514d1cc77133825ce9e56c2a60c79255b6e2b39a3732c420524b7604b8",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "front",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.66,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/08-front-IMG_3267.jpg",
+      "prepared_sha256": "5bf08c0677126347829dc8251e20169e90818536b6787dcf146c2d1bf0ba777a",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0505",
+      "source_filename": "IMG_3272.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-blue/IMG_3272.jpg",
+      "source_sha256": "1d91e0fd51686c621afe01ad9169bf6d048f4b5727a00f3113c79ef366dd45ff",
+      "visual_group": "bata-de-bet-white-blue",
+      "view": "material-detail",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 1.0,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-blue/09-material-detail-IMG_3272.jpg",
+      "prepared_sha256": "9dd19a8c8272527e157009d6f167da41ecff1e82933586cf0545f18bf90aeb1d",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0510",
+      "source_filename": "IMG_3277.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3277.jpg",
+      "source_sha256": "2278d24147c9640542bb35fa89d1029806905ebf67f9c9b5b8b496c908b2248f",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "top-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/01-top-pair-IMG_3277.jpg",
+      "prepared_sha256": "23034009ea49c0d431be501354f9a1a65726dda71802a132932d8851a4d06683",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0506",
+      "source_filename": "IMG_3273.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3273.jpg",
+      "source_sha256": "7967cf9a349c08c4d43bb5794ebb76463863be06a3116267944445c5200d2990",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "side-left",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/02-side-left-IMG_3273.jpg",
+      "prepared_sha256": "2d8133c5550ff3d974bae339b04b105d22d13c6328859c44494b29ead0afef7b",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0507",
+      "source_filename": "IMG_3274.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3274.jpg",
+      "source_sha256": "ed1e46c62b64771ce0104b95d65bf4b73ac791b7119026332b572989b7d4e9af",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "side-right",
+      "clockwise_rotation_degrees": -1,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/03-side-right-IMG_3274.jpg",
+      "prepared_sha256": "0c93465e3e28d4a2a0cfecdebefbb6bba8cd51931ff9cdccf66f9feedddcc1b7",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0512",
+      "source_filename": "IMG_3279.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3279.jpg",
+      "source_sha256": "0d0416791aad783e354cc736be40bca3c0f08b41354564ba75dbaa68d0c20ed6",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "diagonal-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/04-diagonal-pair-IMG_3279.jpg",
+      "prepared_sha256": "3313cd48e355a9af7076160f44a22ee6a1936ffb052460307fb3c15c16986754",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0513",
+      "source_filename": "IMG_3280.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3280.jpg",
+      "source_sha256": "7c4ed817d3e2e45f26ea34689eb407a99c1f49cbbefcf8348bcbe1d2c7a8c0f5",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "oblique-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/05-oblique-pair-IMG_3280.jpg",
+      "prepared_sha256": "604c4f1ff445bdd3cde1e0787b305a89f387c83a93775a390663aff225be23d3",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0508",
+      "source_filename": "IMG_3275.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3275.jpg",
+      "source_sha256": "0da2df1423a8aea1a035f0ee3dda2a2c78653815c1f717097a0031b2f24e64ef",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "outsole",
+      "clockwise_rotation_degrees": 180,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/06-outsole-IMG_3275.jpg",
+      "prepared_sha256": "5befc2414a963b0c44ab9dc45cae90727f3cbca8db3a4a68e22c21cc2866eb1b",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0511",
+      "source_filename": "IMG_3278.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3278.jpg",
+      "source_sha256": "7d063944a8db0aac3a76a90fb80138adda7974b0e8682e9254a3b21fa8d32813",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "heels",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.76,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/07-heels-IMG_3278.jpg",
+      "prepared_sha256": "dd4fe25926eea70f5baac9eb3191fcf8a54176a3be344814266b9e3d9a1dcb09",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0509",
+      "source_filename": "IMG_3276.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3276.jpg",
+      "source_sha256": "44b49a5cea63a918c5acd8252998e8ec2b29e6881c1e0618e70e4dd40e8211ee",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "front",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.66,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/08-front-IMG_3276.jpg",
+      "prepared_sha256": "1f53a76c31d1a7d9cb8e0b2e6629d9f69220eee7b9cea6bbc50fdc9fff9c67ea",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0514",
+      "source_filename": "IMG_3281.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-de-bet-white-red/IMG_3281.jpg",
+      "source_sha256": "ddbb11a87fce6ed03d03ec6b721e780650abc6b519d353e4a911094e0c6b5a76",
+      "visual_group": "bata-de-bet-white-red",
+      "view": "material-detail",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 1.0,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-de-bet-white-red/09-material-detail-IMG_3281.jpg",
+      "prepared_sha256": "fc316ce4a7a18451eac98bc4854d6e9b5248ac608c13d91296e56c4b5e676fc1",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0470",
+      "source_filename": "IMG_3237.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3237.jpg",
+      "source_sha256": "ca220b8fdbb99924ba181042e7d722df9550bfa474b644b53e8e06a56736860d",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "top-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/01-top-pair-IMG_3237.jpg",
+      "prepared_sha256": "ed6f573e1163f0b0febebfe44e2560ef7974ce4015040711098e22fc3e9ce108",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0463",
+      "source_filename": "IMG_3229.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3229.jpg",
+      "source_sha256": "ea1aa2b61137cdba82cb46752a514ee958020561f074d50137f78a59ce3ddf62",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "side-left",
+      "clockwise_rotation_degrees": -0.5,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/02-side-left-IMG_3229.jpg",
+      "prepared_sha256": "6f070951303e958ceda7d5efb1d9f24a323b14103b6f4f720a15002ea6fe0658",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0464",
+      "source_filename": "IMG_3230.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3230.jpg",
+      "source_sha256": "868542dfa6a8a78d3a214a1911fc50aa99b7d3764acfd0359a4760bc994aed9c",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "side-right",
+      "clockwise_rotation_degrees": -1,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/03-side-right-IMG_3230.jpg",
+      "prepared_sha256": "7c52fb4e0d49031dcd776dbbfe2d7aeb810a8886a4787a38f3355d5265c7075c",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0467",
+      "source_filename": "IMG_3233.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3233.jpg",
+      "source_sha256": "31ebfd27abdea89453b50d8c8a6faee31833b6c40ac3374187909c55f62507a6",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "diagonal-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/04-diagonal-pair-IMG_3233.jpg",
+      "prepared_sha256": "7c861d3e30883376c9d57be09c181c4dce9872061bc7dd97019bb71cccfb39cc",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0468",
+      "source_filename": "IMG_3235.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3235.jpg",
+      "source_sha256": "a62c2201da80f8bd24d17796693f5ea41a1852c4a0d785b6d175d473c8e4cc7e",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "oblique-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/05-oblique-pair-IMG_3235.jpg",
+      "prepared_sha256": "b599848436195e83f2712f27585c0113c1b98c70917d338d8ce5957248bcc562",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0469",
+      "source_filename": "IMG_3236.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3236.jpg",
+      "source_sha256": "1c0aa15a5872a47055471b02aaef7866c330f9e1ffecdad8813280642c396533",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "outsole",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/06-outsole-IMG_3236.jpg",
+      "prepared_sha256": "635ac5ab38b0fe6e96f7e1993a8109db11ddfb50edb924a73622c976d3ec3c2c",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0472",
+      "source_filename": "IMG_3239.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3239.jpg",
+      "source_sha256": "2a73cc88b18d4e9b8c02f0afc08b4fb7da8b80e2e7c19812f8825cfa051be0b0",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "heels",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.76,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/07-heels-IMG_3239.jpg",
+      "prepared_sha256": "fcd62941c245acaf74e6e5b532b4c81600e34ddf1d0e18deda45ecf9f87227fe",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0473",
+      "source_filename": "IMG_3240.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3240.jpg",
+      "source_sha256": "00e9e37c0995a39592a68c14bff423e76a8324af9cd108b894bd4cc70e021a66",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "front",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.66,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/08-front-IMG_3240.jpg",
+      "prepared_sha256": "74a049f75c0eac2f5c5620f60ecb783a415d7b9ac2938aa7728e7e7f380594b6",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0471",
+      "source_filename": "IMG_3238.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-red/IMG_3238.jpg",
+      "source_sha256": "0de1ed6f325f60ace10593d7618f6dec3b73ec27ddee0900d176099a11c36ebd",
+      "visual_group": "bata-rap-de-white-red",
+      "view": "material-detail",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 1.0,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-red/09-material-detail-IMG_3238.jpg",
+      "prepared_sha256": "190cdb5235c1c1ec627eef3a923cde833d59f117e76cd310bad8965e1a6b2b39",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0495",
+      "source_filename": "IMG_3262.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3262.jpg",
+      "source_sha256": "e517cf2505ee3f06590a0ff6068f9950c7dd7d479a5c3461740ee774cab68411",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "top-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/01-top-pair-IMG_3262.jpg",
+      "prepared_sha256": "7ffceeaf8899c07696b99c0a5460264e074a7c85ad5e4dcb548334f05c90be98",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0486",
+      "source_filename": "IMG_3253.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3253.jpg",
+      "source_sha256": "09b853791221026522ad3d64d8ade97e7521b11851318820830e68b0d63af034",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "side-left",
+      "clockwise_rotation_degrees": -1,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/02-side-left-IMG_3253.jpg",
+      "prepared_sha256": "b60a07b3f0ba670ada664e5e374d0e12cf82616b3cc97c03059ed46e05c26dbd",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0487",
+      "source_filename": "IMG_3254.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3254.jpg",
+      "source_sha256": "6693e6a8e9e6ee3640a8c1001cd4704ab8fc6733cf9cbfac2726257c6231aa37",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "side-right",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/03-side-right-IMG_3254.jpg",
+      "prepared_sha256": "881279ff9281605d6091d08e949c44fd56d9a79a4c4043f2c2967c75e9d83428",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0493",
+      "source_filename": "IMG_3260.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3260.jpg",
+      "source_sha256": "c2ac8c6f0b8083fbb3f8309d4cd5ec3c5993f9aa4ba1860730daf2662ca3d9c1",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "diagonal-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/04-diagonal-pair-IMG_3260.jpg",
+      "prepared_sha256": "44c959978f9a2b2dc602948b7553c52c4744e891cd7ed9f37fab724aad18cfc3",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0494",
+      "source_filename": "IMG_3261.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3261.jpg",
+      "source_sha256": "fc8c84427201da0b46ed2e9ea8d2f7f82c4d10987f9882772f2b2d2599d9fde3",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "oblique-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/05-oblique-pair-IMG_3261.jpg",
+      "prepared_sha256": "f404c688d699d304f9fe8677833d37f5ef7a1107a2f7233effcc04e4dd165119",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0492",
+      "source_filename": "IMG_3259.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3259.jpg",
+      "source_sha256": "1683ccd7252d81fbd5baf70960538cc3c935655745e1605cc54414a78ece66c7",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "outsole",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/06-outsole-IMG_3259.jpg",
+      "prepared_sha256": "cc0b44df4fe3125ad211c0c895f9c6213dee795e4fd2c671727ae7b8ce91f92b",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0491",
+      "source_filename": "IMG_3258.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3258.jpg",
+      "source_sha256": "1694a3e9d22190cd40d0011a9e15009f3f9ac4862536ef1246eadf6d11e285ba",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "heels",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.76,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/07-heels-IMG_3258.jpg",
+      "prepared_sha256": "0a416ca066e419871f41dcca9fd679dc544540b1e86c8157f1e2598a6a45456e",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0488",
+      "source_filename": "IMG_3255.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3255.jpg",
+      "source_sha256": "a861c4edee1ea6ec477e4dd5a802cbff297c7297f0ea59741cb65054844644c6",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "front",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.66,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/08-front-IMG_3255.jpg",
+      "prepared_sha256": "4fc4f38ae44cbab841f17c5f51c700ff8747c803bfd8790f9d942cf86e248888",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0496",
+      "source_filename": "IMG_3263.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-white-silver/IMG_3263.jpg",
+      "source_sha256": "c4f5256cf9deb1b7f12aa151590371b0fae0e7a993ab86efc76ba0a8440dc5b6",
+      "visual_group": "bata-rap-de-white-silver",
+      "view": "material-detail",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 1.0,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-silver/09-material-detail-IMG_3263.jpg",
+      "prepared_sha256": "fffe90aa360f1b1023c2c45cf46ee4e74a30872a5b8b298a625e24cf7d7b3e59",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0474",
+      "source_filename": "IMG_3241.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3241.jpg",
+      "source_sha256": "706fab304d4561ecb5cd1104e8309e29fd7576184d7ed4000135c66a703edcd3",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "top-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/01-top-pair-IMG_3241.jpg",
+      "prepared_sha256": "cf4a27100f5be75f55aec0c0ccfe3118b9b31b6ac5090995ce1c4f0fa094ed99",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0477",
+      "source_filename": "IMG_3244.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3244.jpg",
+      "source_sha256": "bbb858857fe994ae6ad72e702535fd4eda1e792eaee5dcd7aba3d6c9d7822a9f",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "side-left",
+      "clockwise_rotation_degrees": -1,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/02-side-left-IMG_3244.jpg",
+      "prepared_sha256": "ff784fb31624a9d5f4a24701c5b6d2ef4b7fa41dae9bf4a6fd91184e0a769d2e",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0478",
+      "source_filename": "IMG_3245.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3245.jpg",
+      "source_sha256": "6cf74f75db0c4605779c4de12350b65ef840c415ab9764ff4ddd4652f7f8eb1b",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "side-right",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.89,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/03-side-right-IMG_3245.jpg",
+      "prepared_sha256": "80a7d7ec1977a20855e5df2569a310acb3e7c7717f2bcc65607654a95a1080eb",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0481",
+      "source_filename": "IMG_3248.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3248.jpg",
+      "source_sha256": "845da5a2ad3b2ef5966e512bbee3c8309f0db2e874ed4dfa15d036b3469ebed9",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "diagonal-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/04-diagonal-pair-IMG_3248.jpg",
+      "prepared_sha256": "3291a4ea0466df8812f6d2a55b117fc9437d351fcc6e7324eab991dbc6b153bc",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0485",
+      "source_filename": "IMG_3252.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3252.jpg",
+      "source_sha256": "b3a1904dded2d663280e6fc2c416fc4933ff3f3f82d75e8dbe4a9e34e7103de0",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "oblique-pair",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.86,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/05-oblique-pair-IMG_3252.jpg",
+      "prepared_sha256": "9670ba0f2fb973161b954374e8f0f79be0b8046c704a1a973eabf704c1839de2",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0484",
+      "source_filename": "IMG_3251.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3251.jpg",
+      "source_sha256": "8d8f9d50215f71ca5750b1cc951c5502f501e3537eba0009606b620d005a5252",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "outsole",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.94,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/06-outsole-IMG_3251.jpg",
+      "prepared_sha256": "32934e2d5f0e1c93c65726f5198aeb3080b0c5cca06c7f458ccd9d811cd5ae70",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0476",
+      "source_filename": "IMG_3243.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3243.jpg",
+      "source_sha256": "69f2a1cf00bae296eada9ff07df71e622e2ac2515e6a51d6fefc9e8d3c7cf46d",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "heels",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.76,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/07-heels-IMG_3243.jpg",
+      "prepared_sha256": "7ab03136041ab4b412d09fd1208bdcf8552306dfe10dbbf2a26864d6cfdc0c92",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0483",
+      "source_filename": "IMG_3250.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3250.jpg",
+      "source_sha256": "6e31ad6026c3c4a5a1556f86e5e4edd909f1316f593edbb3de0dd7935ba274c4",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "front",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 0.66,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/08-front-IMG_3250.jpg",
+      "prepared_sha256": "0b76d901c58b94b77d8bd1552d92b190e84be61a01a1b6959b8d37213c0a01cb",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "asset_id": "SRC-0482",
+      "source_filename": "IMG_3249.jpg",
+      "source_path": "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/bata-rap-de-bata-rap-de/IMG_3249.jpg",
+      "source_sha256": "43be0ee6d8f00be18ae211e4c7e50196d70f9d3052362cdc6297bfe267f34296",
+      "visual_group": "bata-rap-de-white-turquoise",
+      "view": "material-detail",
+      "clockwise_rotation_degrees": 0,
+      "target_long_axis_fraction": 1.0,
+      "prepared_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/prepared-jpg/bata-rap-de-white-turquoise/09-material-detail-IMG_3249.jpg",
+      "prepared_sha256": "705fc650e6bd4e9d5a428a84983a1fbd8c17829296804e890c667b8014e7c0bf",
+      "prepared_dimensions": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}

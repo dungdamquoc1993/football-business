@@ -1,0 +1,65 @@
+{
+  "review_batch_id": "2026-12-15-bata-remaining-four-colors-v01",
+  "status": "approved-and-released",
+  "total_images": 36,
+  "reference_release": "2026-12-15-bata-air-zoom-white-red-v3",
+  "overview_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-four-colors-v01.jpg",
+  "overview_sha256": "52c4e903c49d01ebf48432fca3c91da809180fac2b275c686e28fb5e20b91c42",
+  "generated_sets": [
+    {
+      "visual_group": "bata-rap-de-white-turquoise",
+      "count": 9,
+      "review_folder": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01",
+      "manifest_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-bata-rap-de-white-turquoise-v01.json",
+      "preview_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-rap-de-white-turquoise-v01.jpg",
+      "preview_sha256": "5c0f54c14dccfd6c7d1f911a737b6ded81f5966494637af3336db6edc719466c",
+      "current_review_folder": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+      "release_id": "2026-12-15-xstars-bata-air-zoom-white-turquoise-v3",
+      "ready_preview_path": "photo-workshop/03-READY/Preview/bata--white-turquoise.jpg"
+    },
+    {
+      "visual_group": "bata-rap-de-white-silver",
+      "count": 9,
+      "review_folder": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01",
+      "manifest_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-bata-rap-de-white-silver-v01.json",
+      "preview_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-rap-de-white-silver-v01.jpg",
+      "preview_sha256": "8842a3582bfed13cd27b8e1338fa9231dab99cf147ed81bd7b450e11544f37b2",
+      "current_review_folder": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+      "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+      "ready_preview_path": "photo-workshop/03-READY/Preview/bata--white-silver.jpg"
+    },
+    {
+      "visual_group": "bata-de-bet-white-blue",
+      "count": 9,
+      "review_folder": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01",
+      "manifest_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-bata-de-bet-white-blue-v01.json",
+      "preview_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-de-bet-white-blue-v01.jpg",
+      "preview_sha256": "b1d824acd41fb8816454fa9235ddf9ba2bb7dec38cb767f52979bb55457b0950",
+      "current_review_folder": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-blue-v02.json",
+      "release_id": "2026-12-15-xstars-bata-de-bet-white-blue-stripe-v02",
+      "ready_preview_path": "photo-workshop/03-READY/Preview/bata-flat--white-blue.jpg"
+    },
+    {
+      "visual_group": "bata-de-bet-white-red",
+      "count": 9,
+      "review_folder": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-red/2026-12-15-studio-set-v01",
+      "manifest_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-bata-de-bet-white-red-v01.json",
+      "preview_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-de-bet-white-red-v01.jpg",
+      "preview_sha256": "31571962036a4e997e6bbd9d1aa734f18e6cd16dff2076c65b0e82902eb13a62",
+      "current_review_folder": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-red-v02.json",
+      "release_id": "2026-12-15-xstars-bata-de-bet-white-red-stripe-v02",
+      "ready_preview_path": "photo-workshop/03-READY/Preview/bata-flat--white-red.jpg"
+    }
+  ],
+  "review_note": "Dũng approved all 36 images and they have been released to Ready. Previous versions preserved. No Admin or ad changes.",
+  "approval_reference": "dung-chat-2026-12-15-remaining-four-colors-approved",
+  "released_at": "2026-12-15T16:11:36.922455+07:00"
+}

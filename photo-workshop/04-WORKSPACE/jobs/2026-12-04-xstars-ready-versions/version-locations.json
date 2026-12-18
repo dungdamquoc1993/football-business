@@ -21,17 +21,17 @@
   },
   {
     "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-bata-air-zoom/trang-do",
-    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1",
     "source_kind": "legacy"
   },
   {
     "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-bata-air-zoom/trang-bac",
-    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1",
     "source_kind": "legacy"
   },
   {
     "previous_path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Xstars/xstars-bata-air-zoom/trang-xanh-ngoc",
-    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v1",
     "source_kind": "legacy"
   },
   {
@@ -191,7 +191,7 @@
   },
   {
     "previous_path": "photo-workshop/03-READY/By-product/bata/white-red",
-    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2",
     "source_kind": "current"
   },
   {
@@ -202,7 +202,7 @@
   },
   {
     "previous_path": "photo-workshop/03-READY/By-product/bata/white-turquoise",
-    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2",
+    "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2",
     "source_kind": "current"
   },
   {

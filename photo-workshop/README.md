@@ -8,11 +8,15 @@ Drop new photos in **01-INBOX** → review in **02-REVIEW** → use approved ima
 - **03-READY/By-campaign:** Frozen campaign selections.
 - **04-WORKSPACE:** Canonical originals, job briefs, prompts, runs, approvals, release and Admin upload records.
 
+2026-12-15: **Bata new-batch four-color release, 36 additional approved studio images**. [Studded turquoise V3](03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3), [studded silver V4](03-READY/By-product/xstars-bata-rap-de/white-silver-v4), [flat blue V02](03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02), [flat red V02](03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02). [All four previews](04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-four-colors-v01.jpg), [batch release](04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-remaining-four-colors-v01.json). Earlier Ready versions retained.
+
+2026-12-15: **Bata white-red V3, nine approved studio images for the new white-outsole batch**. [Ready set](03-READY/By-product/xstars-bata-rap-de/white-red-v3), [quick preview](03-READY/Preview/bata--white-red.jpg) and [release record](04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-red-v3.json). Earlier white-red versions remain available.
+
 2026-12-13: **Bata flat-sole V01, two product photos**. [Ready images](03-READY/By-product/xstars-bata-de-bet) and [release record](04-WORKSPACE/jobs/2026-12-13-bata-flat-sole-temporary/release-v01.json).
 
 2026-12-05: **Tiempo 8 UGC unboxing videos, four colors**. [Local video folder](03-READY/By-product/xstars-tiempo-8/videos/2026-12-05-ugc-unboxing/) and [prompt, references and video notes](../marketing/prompt-library/2026-12-05-tiempo-unboxing.md).
 
-2026-12-05: **Bata white-silver V3, four studio images for temporary use**. [Ready set](03-READY/By-product/xstars-bata-air-zoom/white-silver-v3), [quick preview](03-READY/Preview/bata--white-silver.jpg) and [release record](04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/release-v3.json).
+2026-12-05: **Bata white-silver V3, four studio images for temporary use**. [Ready set](03-READY/By-product/xstars-bata-rap-de/white-silver-v3), [quick preview](03-READY/Preview/bata--white-silver.jpg) and [release record](04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/release-v3.json).
 
 2026-12-04: **Tiempo 8 V4, 4 colors / 36 approved white-background images**. See the four `-v4` folders under [Ready images](03-READY/By-product/xstars-tiempo-8). Release records cover [red-black and sky-blue-lime](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background/release-v4-white-background-01.json) and [white-gold and royal-blue-silver](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-white-background-02/release-v4-white-background-02.json). The [first V4 release record](04-WORKSPACE/jobs/2026-12-04-tiempo-8-v4-pilot/release-v4-01.json) links to the retained gray-background images. V1–V3 are retained alongside V4.
 

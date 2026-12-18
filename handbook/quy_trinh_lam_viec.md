@@ -27,6 +27,8 @@ Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc �
 - [ ] Cho agent tạo vận đơn trên SuperAI khoảng 17h–17h30. Đối chiếu địa chỉ
   nhận với [danh mục ba cấp của hãng](../.agents/skills/superai-workspace/references/recipient-address.md).
   Kiểm mã đơn thành công và đối soát yêu cầu còn chờ trước khi tạo thay thế.
+- [ ] Rà lại size bán được sau khi chốt đợt gửi. Nếu có size hết hoặc chuyển
+  sang cần shop kiểm, cập nhật CSV theo [quy trình Meta](../marketing/meta-agent/README.md#rà-size-mỗi-ngày).
 - [ ] In nhãn, lấy hàng và đối chiếu **mẫu–màu–size, số lượng, phụ kiện/quà đã xác nhận, người nhận và COD** trước khi đóng.
 - [ ] Khoảng 18h30 bàn giao/mang ra bưu cục, cập nhật SaleNote. Thứ Bảy và Chủ nhật gửi sớm theo giờ nhận của bưu cục.
 

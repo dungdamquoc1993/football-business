@@ -1,0 +1,129 @@
+{
+  "release_id": "2026-12-15-xstars-bata-de-bet-white-blue-stripe-v02",
+  "product": "xstars-bata-de-bet",
+  "color": "white-blue-stripe",
+  "version": "v02",
+  "released_at": "2026-12-15T16:11:36.922455+07:00",
+  "approval_reference": "dung-chat-2026-12-15-remaining-four-colors-approved",
+  "approval_source": "Dũng in chat",
+  "approval_text": "Ok nhé bạn tôi duyệt bạn đưa hết vào nhé",
+  "approved_review_id": "2026-12-15-bata-de-bet-white-blue-studio-v01",
+  "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02",
+  "preview_path": "photo-workshop/03-READY/Preview/bata-flat--white-blue.jpg",
+  "preview_sha256": "b1d824acd41fb8816454fa9235ddf9ba2bb7dec38cb767f52979bb55457b0950",
+  "prior_ready_versions_retained": [
+    "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v01"
+  ],
+  "retention_reason": "Established user preference: separate named versions in Ready; retain prior publication paths.",
+  "scope": "Local Ready release only. No Admin upload, catalog, ads or publication change.",
+  "entries": [
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-diagonal-pair-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-diagonal-pair-v01",
+      "asset_id": "SRC-0503",
+      "view": "diagonal-pair",
+      "source_filename": "IMG_3270.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060",
+      "note": "Correct two-shoe hero arrangement with the observed color and sole family; individual molded tread micro-detail is AI-rendered. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/01-hero-pair-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/01-hero-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-top-pair-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-top-pair-v01",
+      "asset_id": "SRC-0502",
+      "view": "top-pair",
+      "source_filename": "IMG_3269.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "b370ba5d230862fe9ddf4bf3b240f08daa217943c40a7b1b63a2d3d6b3636f04",
+      "note": "Correct top pair direction and observed upper colors; lace arrangement and fine weave are AI-rendered. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/02-top-pair-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/02-top-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-side-left-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-side-left-v01",
+      "asset_id": "SRC-0497",
+      "view": "side-left",
+      "source_filename": "IMG_3264.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "c58b5558c533d6bce6bd1e663d601adce7dff7d856598dbdd1b719c3ea23e6d1",
+      "note": "Correct left-facing single shoe, stripe type and observed sole family; micro seam and material texture are approximate. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/03-side-left-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/03-side-left-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-side-right-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-side-right-v01",
+      "asset_id": "SRC-0498",
+      "view": "side-right",
+      "source_filename": "IMG_3265.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "b0e4cb22f64801121e6c9b28112b01d4524e815b79371ead1f39a05dc18e6d25",
+      "note": "Correct right-facing single shoe, stripe type and observed sole family; micro seam and material texture are approximate. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/04-side-right-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/04-side-right-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-oblique-pair-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-oblique-pair-v01",
+      "asset_id": "SRC-0504",
+      "view": "oblique-pair",
+      "source_filename": "IMG_3271.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "1894c6c9f3a371a80e87bade91f7d8582246377ab3ec3e61e4ef128ae1efc4ba",
+      "note": "Correct oblique upper/outsole arrangement, observed color and sole family; exact small molded tread details are approximate. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/05-oblique-pair-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/05-oblique-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-outsole-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-outsole-v01",
+      "asset_id": "SRC-0499",
+      "view": "outsole",
+      "source_filename": "IMG_3266.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e",
+      "note": "Correct sole family, main molded pattern and coloring; individual tread positions, rubber texture and embossing are AI-rendered, not pixel-identical evidence. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/06-outsole-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/06-outsole-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-heels-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-heels-v01",
+      "asset_id": "SRC-0501",
+      "view": "heels",
+      "source_filename": "IMG_3268.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "5d20aed97d3059f2a0689d60353e9dfffc97733ebae9990b7a241f3cebaa9573",
+      "note": "Correct two heel view, observed color lettering and size labels; small marking/stitch detail is AI-rendered. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/07-heels-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/07-heels-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-front-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-front-v01",
+      "asset_id": "SRC-0500",
+      "view": "front",
+      "source_filename": "IMG_3267.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "62a223d5a5828b03a4e82fec78e9f8bd6d7b09451fe409bd9fea156d285979c9",
+      "note": "Correct toe-facing single shoe and actual sole family; fine shape, stitching, texture and lace details may vary slightly. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/08-front-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/08-front-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-material-detail-v01",
+      "run_id": "2026-12-15-bata-de-bet-white-blue-material-detail-v01",
+      "asset_id": "SRC-0505",
+      "view": "material-detail",
+      "source_filename": "IMG_3272.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-de-bet/white-blue/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "e90b78580b6ca92894b6623a00e198b52f8223b85f71e74f72acf658237484ca",
+      "note": "Correct intentional macro crop, observed stripe construction and sole family; weave, seam detail and edge texture are AI-rendered approximations. Printed stripes remain flat without added stripe stitching; gum flat sole retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/09-material-detail-v02.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/09-material-detail-v01.png"
+    }
+  ]
+}

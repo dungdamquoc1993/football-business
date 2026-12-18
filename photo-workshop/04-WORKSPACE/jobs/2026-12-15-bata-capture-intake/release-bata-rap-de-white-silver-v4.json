@@ -1,0 +1,130 @@
+{
+  "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+  "product": "xstars-bata-air-zoom",
+  "color": "white-silver",
+  "version": "v4",
+  "released_at": "2026-12-15T16:11:36.922455+07:00",
+  "approval_reference": "dung-chat-2026-12-15-remaining-four-colors-approved",
+  "approval_source": "Dũng in chat",
+  "approval_text": "Ok nhé bạn tôi duyệt bạn đưa hết vào nhé",
+  "approved_review_id": "2026-12-15-bata-rap-de-white-silver-studio-v01",
+  "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4",
+  "preview_path": "photo-workshop/03-READY/Preview/bata--white-silver.jpg",
+  "preview_sha256": "8842a3582bfed13cd27b8e1338fa9231dab99cf147ed81bd7b450e11544f37b2",
+  "prior_ready_versions_retained": [
+    "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1",
+    "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v3"
+  ],
+  "retention_reason": "Established user preference: separate named versions in Ready; retain prior publication paths.",
+  "scope": "Local Ready release only. No Admin upload, catalog, ads or publication change.",
+  "entries": [
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-diagonal-pair-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-diagonal-pair-v01",
+      "asset_id": "SRC-0493",
+      "view": "diagonal-pair",
+      "source_filename": "IMG_3260.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b",
+      "note": "Correct two-shoe hero arrangement with the observed color and sole family; individual molded tread micro-detail is AI-rendered. Metallic surface finish retains natural silver highlights; fine reflective variations remain.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/01-hero-pair-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/01-hero-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-top-pair-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-top-pair-v01",
+      "asset_id": "SRC-0495",
+      "view": "top-pair",
+      "source_filename": "IMG_3262.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "b11edcf5c01c7a9d42c417f28292415903e20706cc15dc921d322fceda4543c2",
+      "note": "Correct top pair direction and observed upper colors; lace arrangement and fine weave are AI-rendered.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/02-top-pair-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/02-top-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-side-left-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-side-left-v01",
+      "asset_id": "SRC-0486",
+      "view": "side-left",
+      "source_filename": "IMG_3253.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375",
+      "note": "Correct left-facing single shoe, stripe type and observed sole family; micro seam and material texture are approximate. Metallic surface finish retains natural silver highlights; fine reflective variations remain.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/03-side-left-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/03-side-left-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-side-right-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-side-right-v01",
+      "asset_id": "SRC-0487",
+      "view": "side-right",
+      "source_filename": "IMG_3254.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "5d4428677d7a94702ba0c5939d6982aab254ec9f79384c40a95be36e1cdce563",
+      "note": "Correct right-facing single shoe, stripe type and observed sole family; micro seam and material texture are approximate. Metallic surface finish retains natural silver highlights; fine reflective variations remain.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/04-side-right-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/04-side-right-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-oblique-pair-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-oblique-pair-v01",
+      "asset_id": "SRC-0494",
+      "view": "oblique-pair",
+      "source_filename": "IMG_3261.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "ed4277ce35e0dd9e5a0a7a68e84c6aed94d9dd96cabc580d1da9bb2f2ac54a22",
+      "note": "Correct oblique upper/outsole arrangement, observed color and sole family; exact small molded tread details are approximate. Small black patch under tongue is present in the factual source IMG_3261, not an invented color change.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/05-oblique-pair-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/05-oblique-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-outsole-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-outsole-v01",
+      "asset_id": "SRC-0492",
+      "view": "outsole",
+      "source_filename": "IMG_3259.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc",
+      "note": "Correct sole family, main molded pattern and coloring; individual tread positions, rubber texture and embossing are AI-rendered, not pixel-identical evidence.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/06-outsole-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/06-outsole-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-heels-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-heels-v01",
+      "asset_id": "SRC-0491",
+      "view": "heels",
+      "source_filename": "IMG_3258.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "bb35aa149c6e791a5bd12e6965c75298e496deb7af8039d1c99887fe12b35a6b",
+      "note": "Correct two heel view, observed color lettering and size labels; small marking/stitch detail is AI-rendered.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/07-heels-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/07-heels-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-front-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-front-v01",
+      "asset_id": "SRC-0488",
+      "view": "front",
+      "source_filename": "IMG_3255.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "8d09f98fc2b06710c0c184afda93ee53f05b2f0f574e09aba07afc9adc26d060",
+      "note": "Correct toe-facing single shoe and actual sole family; fine shape, stitching, texture and lace details may vary slightly.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/08-front-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/08-front-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-material-detail-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-silver-material-detail-v01",
+      "asset_id": "SRC-0496",
+      "view": "material-detail",
+      "source_filename": "IMG_3263.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "821c115cf3146bec27dbf054337018e1491ab6b5df4045c0bb3ef52b894a7c59",
+      "note": "Correct intentional macro crop, observed stripe construction and sole family; weave, seam detail and edge texture are AI-rendered approximations. Metallic surface finish retains natural silver highlights; fine reflective variations remain.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/09-material-detail-v4.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/09-material-detail-v01.png"
+    }
+  ]
+}

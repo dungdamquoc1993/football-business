@@ -1,0 +1,44 @@
+{
+  "release_batch_id": "2026-12-15-bata-remaining-four-colors-release",
+  "status": "approved-local-release",
+  "released_at": "2026-12-15T16:11:36.922455+07:00",
+  "approval_reference": "dung-chat-2026-12-15-remaining-four-colors-approved",
+  "approval_text": "Ok nhé bạn tôi duyệt bạn đưa hết vào nhé",
+  "total_images": 36,
+  "sets": [
+    {
+      "visual_group": "bata-rap-de-white-turquoise",
+      "release_id": "2026-12-15-xstars-bata-air-zoom-white-turquoise-v3",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3",
+      "preview_path": "photo-workshop/03-READY/Preview/bata--white-turquoise.jpg",
+      "count": 9
+    },
+    {
+      "visual_group": "bata-rap-de-white-silver",
+      "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4",
+      "preview_path": "photo-workshop/03-READY/Preview/bata--white-silver.jpg",
+      "count": 9
+    },
+    {
+      "visual_group": "bata-de-bet-white-blue",
+      "release_id": "2026-12-15-xstars-bata-de-bet-white-blue-stripe-v02",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-blue-v02.json",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02",
+      "preview_path": "photo-workshop/03-READY/Preview/bata-flat--white-blue.jpg",
+      "count": 9
+    },
+    {
+      "visual_group": "bata-de-bet-white-red",
+      "release_id": "2026-12-15-xstars-bata-de-bet-white-red-stripe-v02",
+      "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-red-v02.json",
+      "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02",
+      "preview_path": "photo-workshop/03-READY/Preview/bata-flat--white-red.jpg",
+      "count": 9
+    }
+  ],
+  "prior_red_release": "2026-12-15-bata-air-zoom-white-red-v3",
+  "scope": "Local Ready release only; no catalog upload, ad or publication modification."
+}

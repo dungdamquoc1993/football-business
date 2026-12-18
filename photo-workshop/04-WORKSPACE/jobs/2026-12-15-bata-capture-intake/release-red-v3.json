@@ -1,0 +1,127 @@
+{
+  "release_id": "2026-12-15-bata-air-zoom-white-red-v3",
+  "product": "xstars-bata-air-zoom",
+  "color": "white-red",
+  "version": 3,
+  "released_at": "2026-12-15T15:36:42.256105+07:00",
+  "approval_reference": "dung-chat-2026-12-15-red-set-v02-approved",
+  "approval_source": "Dũng in chat",
+  "approval_text": "ok duyệt nhé đặt vào tôi xem nhé",
+  "approved_review_id": "2026-12-15-bata-red-set-v02",
+  "ready_folder": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3",
+  "preview_path": "photo-workshop/03-READY/Preview/bata--white-red.jpg",
+  "prior_ready_versions_retained": [
+    "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1",
+    "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2"
+  ],
+  "retention_reason": "Dũng previously requested the named color-version Ready layout retaining old versions; old publications remain unchanged. This new batch has white/off-white outsole instead of the former red outsole.",
+  "scope": "Local product image release only. No Admin upload, product or ad change authorized or performed.",
+  "entries": [
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-diagonal-pair-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-diagonal-pair-v01",
+      "run_id": "2026-12-15-bata-red-smooth-01",
+      "view": "diagonal-pair",
+      "source_filename": "IMG_3233.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/01-hero-pair-v02.png",
+      "sha256": "8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62",
+      "note": "Visible red panels retouched for smoother, taut crease-free finish. Overall arrangement, colors and materials appear consistent with V1; AI fine details remain approximate. Exposed original tread is intended to remain unchanged; AI tread was already an approximate rendering in V1.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/01-hero-pair-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/01-hero-pair-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-top-pair-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-top-pair-v01",
+      "run_id": "2026-12-15-bata-red-smooth-02",
+      "view": "top-pair",
+      "source_filename": "IMG_3237.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/02-top-pair-v02.png",
+      "sha256": "db872d6496cca8938af0da51682323f582d720b21dcfe7177acdb272528e13e5",
+      "note": "Visible red panels retouched for smoother, taut crease-free finish. Overall arrangement, colors and materials appear consistent with V1; AI fine details remain approximate.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/02-top-pair-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/02-top-pair-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-side-left-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-side-left-v01",
+      "run_id": "2026-12-15-bata-red-smooth-03",
+      "view": "side-left",
+      "source_filename": "IMG_3229.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/03-side-left-v02.png",
+      "sha256": "0db54326dcdb68a376c57f2cac8e0b19528cd487f167c94cbac90d956da5f8fb",
+      "note": "User approved stripe-smoothing pilot style. Retained exact test output.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/03-side-left-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/03-side-left-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-side-right-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-side-right-v01",
+      "run_id": "2026-12-15-bata-red-smooth-04",
+      "view": "side-right",
+      "source_filename": "IMG_3230.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/04-side-right-v02.png",
+      "sha256": "22f64d4536d9bbd39baa11bf9b6f9459711f52b44fff485049d01819a911c321",
+      "note": "Visible red panels retouched for smoother, taut crease-free finish. Overall arrangement, colors and materials appear consistent with V1; AI fine details remain approximate.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/04-side-right-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/04-side-right-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-oblique-pair-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-oblique-pair-v01",
+      "run_id": "2026-12-15-bata-red-smooth-05",
+      "view": "oblique-pair",
+      "source_filename": "IMG_3235.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/05-oblique-pair-v02.png",
+      "sha256": "0e6df9ccf58af426f7781d8152b9f708b5e137b53fa88820d1af3ebaf2fc9c29",
+      "note": "Visible red panels retouched for smoother, taut crease-free finish. Overall arrangement, colors and materials appear consistent with V1; AI fine details remain approximate. Exposed original tread is intended to remain unchanged; AI tread was already an approximate rendering in V1.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/05-oblique-pair-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/05-oblique-pair-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-outsole-v01",
+      "run_id": "2026-12-15-bata-red-set-05",
+      "view": "outsole",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/06-outsole-v02.png",
+      "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc",
+      "source_filename": "IMG_3236.jpg",
+      "note": "V1 carried forward byte for byte because red stripes are not the focus of this view; original markings retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/06-outsole-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/06-outsole-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-heels-v01",
+      "run_id": "2026-12-15-bata-red-set-06",
+      "view": "heels",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/07-heels-v02.png",
+      "sha256": "9fdc94f1af92839108c9f9108174bd952ad6d7ba102a233e2038eb39d05a13d1",
+      "source_filename": "IMG_3239.jpg",
+      "note": "V1 carried forward byte for byte because red stripes are not the focus of this view; original markings retained.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/07-heels-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/07-heels-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-front-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-front-v01",
+      "run_id": "2026-12-15-bata-red-smooth-08",
+      "view": "front",
+      "source_filename": "IMG_3240.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/08-front-v02.png",
+      "sha256": "c43b745cf604fd7001fa3b8a3c1633d385a5148a0581067485aeaa62040e4547",
+      "note": "Visible red panels retouched for smoother, taut crease-free finish. Overall arrangement, colors and materials appear consistent with V1; AI fine details remain approximate.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/08-front-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/08-front-v02.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-rap-de-white-red-material-detail-v02",
+      "parent_image_id": "IMG-bata-2026-12-15-rap-de-white-red-material-detail-v01",
+      "run_id": "2026-12-15-bata-red-smooth-09",
+      "view": "material-detail",
+      "source_filename": "IMG_3238.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-red/2026-12-15-studio-red-set-v02/09-material-detail-v02.png",
+      "sha256": "6a64ead7b2d88cc95f221f51aa4c8f6b01dfd43adfbfde466857d471f1c4761a",
+      "note": "Visible red panels retouched for smoother, taut crease-free finish. Overall arrangement, colors and materials appear consistent with V1; AI fine details remain approximate.",
+      "ready_path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/09-material-detail-v03.png",
+      "retained_review_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/09-material-detail-v02.png"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hồ sơ đang xử lý ngày **16/12/2026 10:33 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**.
+Size tra Admin và đối chiếu hàng đã chốt ngày **17/12/2026 khoảng 16:35 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -30,8 +30,8 @@ Size đã hết: 38, 39.
 
 ### Đỏ
 
-📏 Size còn hàng: 39, 40, 41, 42, 43.
-Size đã hết: 38.
+📏 Size còn hàng: 39, 40, 41, 43.
+Size đã hết: 38, 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -72,8 +72,8 @@ Giá gốc 188.000đ/đôi. Giá Noel còn 163.162đ/đôi.
 
 ### Trắng, sọc xanh ngọc
 
-📏 Size còn hàng: 39, 40, 41, 42.
-Size đã hết: 43.
+📏 Size còn hàng: 40, 41, 42.
+Size đã hết: 39, 43.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -115,9 +115,21 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 Giá gốc 150.000đ/đôi. Giá Noel còn 137.592đ/đôi.
 ```
 
-### Trắng, sọc xanh / Trắng, sọc đỏ
+### Trắng, sọc xanh
 
-📏 Size còn hàng: 39, 40, 41, 42, 43.
+📏 Size còn hàng: 40, 41, 42, 43.
+Size đã hết: 39.
+
+- Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
+- Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
+- Nếu khách cần đế đinh dăm cho sân cỏ nhân tạo, giới thiệu Bata ráp đế TF.
+
+Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
+
+### Trắng, sọc đỏ
+
+📏 Size còn hàng: 41, 42, 43.
+Size đã hết: 39, 40.
 
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
@@ -170,11 +182,20 @@ Size đã hết: 40, 41.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
 
-### Xanh than bạc, sọc cam / Trắng hồng
+### Xanh than bạc, sọc cam
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
+- Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
+- Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
+
+### Trắng hồng
+
+📏 Size còn hàng: 38, 39, 40, 41, 42.
+Size đã hết: 43.
+
+- Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm giúp mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
 - Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
 
@@ -258,7 +279,16 @@ Giá gốc 316.000đ/đôi. Giá Noel còn 262.701đ/đôi.
 Giá gốc 452.088đ/đôi. Giá Noel còn 368.109đ/đôi.
 ```
 
-### Trắng cam đế xanh / Trắng móc tím đế xanh
+### Trắng cam đế xanh
+
+📏 Size còn hàng: 38, 39, 40, 41, 43.
+Size đã hết: 42.
+
+- Đế TF đinh dăm thấp dạng khối, rải ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
+- Dáng giày thuôn, thân có vân mịn. Lưỡi gà liền với cổ thun nên khi xỏ giày, phần cổ vẫn ôm chân ngay cả lúc chưa buộc dây. Giày có dây để chỉnh độ ôm ở mu bàn chân khi ra sân.
+- Gợi ý cho anh em thích kiểu giày gọn khi rê dắt và đổi hướng. Với khách chân bè hoặc mu cao, hỏi thêm về độ ôm của đôi đang mang trước khi gợi ý size.
+
+### Trắng móc tím đế xanh
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
 

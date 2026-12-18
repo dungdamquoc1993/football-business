@@ -1,0 +1,263 @@
+{
+  "release_id": "2026-12-15-bata-posts-v01",
+  "status": "prepared-for-desktop",
+  "marketing_record": "marketing/fanpage-posts/2026-12-15-bata/posts.json",
+  "product_releases": [
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-blue-v02.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-red-v02.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-red-v3.json"
+  ],
+  "posts": [
+    {
+      "key": "B01",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/01-tf-hero.png",
+          "desktop_filename": "01-rap-de-tf-san-co.png",
+          "presentation": "label",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-rap-de-white-red-diagonal-pair-v02",
+              "release_id": "2026-12-15-bata-air-zoom-white-red-v3",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-red-v3.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/01-hero-pair-v03.png",
+              "sha256": "8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "c2ff3ce615f36ffe500bbd150bed902c9ac7e3f7eb16dd405ef7bcce7ee9ddfb"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/02-flat-hero.png",
+          "desktop_filename": "02-de-bet-san-be-tong.png",
+          "presentation": "label",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-red-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-de-bet-white-red-stripe-v02",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-red-v02.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/01-hero-pair-v02.png",
+              "sha256": "16cd751a9034acc67e7145cf793b06cb5cd63ddc119ff8f4dd62ee3b8920582f",
+              "label": "Đế bệt",
+              "surface": "Sân bê tông / futsal"
+            }
+          ],
+          "sha256": "de181dc5dcd9d2ac4eacb496853b4a6eb31560eb1414ed1d8968751d568c6eb0"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/03-tf-outsole.png",
+          "desktop_filename": "03-can-de-dinh-dam-tf.png",
+          "presentation": "copy",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-rap-de-white-red-outsole-v01",
+              "release_id": "2026-12-15-bata-air-zoom-white-red-v3",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-red-v3.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/06-outsole-v03.png",
+              "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/04-sole-comparison.png",
+          "desktop_filename": "04-hai-loai-de.png",
+          "presentation": "comparison",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-rap-de-white-red-diagonal-pair-v02",
+              "release_id": "2026-12-15-bata-air-zoom-white-red-v3",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-red-v3.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/01-hero-pair-v03.png",
+              "sha256": "8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            },
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-red-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-de-bet-white-red-stripe-v02",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-red-v02.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/01-hero-pair-v02.png",
+              "sha256": "16cd751a9034acc67e7145cf793b06cb5cd63ddc119ff8f4dd62ee3b8920582f",
+              "label": "Đế bệt",
+              "surface": "Sân bê tông / futsal"
+            }
+          ],
+          "sha256": "6745c29a0164bc280f2875d311763e208cf4678d81b56369ed38156278609669"
+        }
+      ]
+    },
+    {
+      "key": "B02",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/01-flat-hero.png",
+          "desktop_filename": "01-de-bet-xanh-duong.png",
+          "presentation": "label",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-de-bet-white-blue-stripe-v02",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-blue-v02.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/01-hero-pair-v02.png",
+              "sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060",
+              "label": "Đế bệt",
+              "surface": "Sân bê tông / futsal"
+            }
+          ],
+          "sha256": "0f846f3ce0361fce8bf161be6a1efaab3209b33f0fb7af44f8bc2d2286dad137"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/02-tf-hero.png",
+          "desktop_filename": "02-rap-de-tf-xanh-ngoc.png",
+          "presentation": "label",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-air-zoom-white-turquoise-v3",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/01-hero-pair-v3.png",
+              "sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "5c9418f1f33501baa3c3bfb90c75375504c27087a72b46fe432b975b087ea478"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/03-flat-outsole.png",
+          "desktop_filename": "03-can-de-cao-su-bet.png",
+          "presentation": "copy",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-outsole-v01",
+              "release_id": "2026-12-15-xstars-bata-de-bet-white-blue-stripe-v02",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-blue-v02.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/06-outsole-v02.png",
+              "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e",
+              "label": "Đế bệt",
+              "surface": "Sân bê tông / futsal"
+            }
+          ],
+          "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/04-sole-comparison.png",
+          "desktop_filename": "04-hai-loai-de.png",
+          "presentation": "comparison",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-de-bet-white-blue-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-de-bet-white-blue-stripe-v02",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-de-bet-white-blue-v02.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/01-hero-pair-v02.png",
+              "sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060",
+              "label": "Đế bệt",
+              "surface": "Sân bê tông / futsal"
+            },
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-air-zoom-white-turquoise-v3",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/01-hero-pair-v3.png",
+              "sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "f62561d39c59690e4c8cb2304d14ebaee6670e82c366100a6fe499b03e09ba0b"
+        }
+      ]
+    },
+    {
+      "key": "B03",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/01-tf-hero.png",
+          "desktop_filename": "01-toan-doi-bata-ghi-tf.png",
+          "presentation": "copy",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-diagonal-pair-v01",
+              "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/01-hero-pair-v4.png",
+              "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/02-tf-outsole.png",
+          "desktop_filename": "02-can-de-dinh-dam-tf.png",
+          "presentation": "copy",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-outsole-v01",
+              "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/06-outsole-v4.png",
+              "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/03-side-profile.png",
+          "desktop_filename": "03-phom-ngang.png",
+          "presentation": "copy",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-side-left-v01",
+              "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/03-side-left-v4.png",
+              "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/04-material-detail.png",
+          "desktop_filename": "04-can-vai-va-soc-bac.png",
+          "presentation": "copy",
+          "sources": [
+            {
+              "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-silver-material-detail-v01",
+              "release_id": "2026-12-15-xstars-bata-air-zoom-white-silver-v4",
+              "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+              "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/09-material-detail-v4.png",
+              "sha256": "821c115cf3146bec27dbf054337018e1491ab6b5df4045c0bb3ef52b894a7c59",
+              "label": "Ráp đế TF",
+              "surface": "Sân cỏ nhân tạo"
+            }
+          ],
+          "sha256": "821c115cf3146bec27dbf054337018e1491ab6b5df4045c0bb3ef52b894a7c59"
+        }
+      ]
+    }
+  ]
+}

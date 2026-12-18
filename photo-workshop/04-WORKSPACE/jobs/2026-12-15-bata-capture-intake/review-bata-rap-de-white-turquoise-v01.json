@@ -1,0 +1,111 @@
+{
+  "review_id": "2026-12-15-bata-rap-de-white-turquoise-studio-v01",
+  "visual_group": "bata-rap-de-white-turquoise",
+  "status": "approved-and-released",
+  "style_reference_release": "2026-12-15-bata-air-zoom-white-red-v3",
+  "review_folder": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01",
+  "preview_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-previews/bata-rap-de-white-turquoise-v01.jpg",
+  "entries": [
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-diagonal-pair-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-diagonal-pair-v01",
+      "asset_id": "SRC-0481",
+      "view": "diagonal-pair",
+      "source_filename": "IMG_3248.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954",
+      "note": "Correct two-shoe hero arrangement with the observed color and sole family; individual molded tread micro-detail is AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/01-hero-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-top-pair-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-top-pair-v01",
+      "asset_id": "SRC-0474",
+      "view": "top-pair",
+      "source_filename": "IMG_3241.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "c5a8f8ddf8c45df72d7df83ba8484b0c68191afb31eb6cd68015d7fb72399482",
+      "note": "Correct top pair direction and observed upper colors; lace arrangement and fine weave are AI-rendered. Right lace crossing differs slightly from a regular symmetrical pattern; black interior faithfully retained.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/02-top-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-side-left-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-side-left-v01",
+      "asset_id": "SRC-0477",
+      "view": "side-left",
+      "source_filename": "IMG_3244.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "083c54ce74affbbac148b9e2d34b94d1072321a5723d4211a983894dea8ff3e9",
+      "note": "Correct left-facing single shoe, stripe type and observed sole family; micro seam and material texture are approximate.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/03-side-left-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-side-right-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-side-right-v01",
+      "asset_id": "SRC-0478",
+      "view": "side-right",
+      "source_filename": "IMG_3245.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "52ae12a0e00ee47ac0780a6071d77d7b127d7161f682264f5f5dcc97b9d411cd",
+      "note": "Correct right-facing single shoe, stripe type and observed sole family; micro seam and material texture are approximate.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/04-side-right-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-oblique-pair-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-oblique-pair-v01",
+      "asset_id": "SRC-0485",
+      "view": "oblique-pair",
+      "source_filename": "IMG_3252.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "561a59be008d3a4ec118bfc437573b740b79c13b0eac8d78a7ce34916b77afc8",
+      "note": "Correct oblique upper/outsole arrangement, observed color and sole family; exact small molded tread details are approximate.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/05-oblique-pair-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-outsole-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-outsole-v01",
+      "asset_id": "SRC-0484",
+      "view": "outsole",
+      "source_filename": "IMG_3251.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "dec32fb78d63427b0f55bec30724a963d6eb6923fadffc83536bf9ab5bd6d50d",
+      "note": "Correct sole family, main molded pattern and coloring; individual tread positions, rubber texture and embossing are AI-rendered, not pixel-identical evidence.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/06-outsole-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-heels-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-heels-v01",
+      "asset_id": "SRC-0476",
+      "view": "heels",
+      "source_filename": "IMG_3243.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "f333b78ab24c1bda2f8ca9e4c2beacdfdd5a6ff0bd5e02302461c88f4cb75d4d",
+      "note": "Correct two heel view, observed color lettering and size labels; small marking/stitch detail is AI-rendered.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/07-heels-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-front-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-front-v01",
+      "asset_id": "SRC-0483",
+      "view": "front",
+      "source_filename": "IMG_3250.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "5a852fb78e27f3a751fc28cf31a86b74399f09496db7839fa0a44944d86828d8",
+      "note": "Correct toe-facing single shoe and actual sole family; fine shape, stitching, texture and lace details may vary slightly.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/08-front-v01.png"
+    },
+    {
+      "image_id": "IMG-bata-2026-12-15-bata-rap-de-white-turquoise-material-detail-v01",
+      "run_id": "2026-12-15-bata-rap-de-white-turquoise-material-detail-v01",
+      "asset_id": "SRC-0482",
+      "view": "material-detail",
+      "source_filename": "IMG_3249.jpg",
+      "review_path": "photo-workshop/02-REVIEW/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "6d25d4f5f8a813b2c5b1fe1fb5298173ac0ad44e36825c84b51c2d35984093ab",
+      "note": "Correct intentional macro crop, observed stripe construction and sole family; weave, seam detail and edge texture are AI-rendered approximations.",
+      "current_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/09-material-detail-v01.png"
+    }
+  ],
+  "release_record": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+  "current_review_folder": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01"
+}

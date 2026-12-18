@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-15",
+  "status": "verified-cleanup",
+  "ready_image_count": 45,
+  "duplicate_renders_removed": 52,
+  "removed_bytes": 96581988,
+  "removed_duplicate_renders": [
+    {
+      "former_path": "generated_images/exec-47b2db1d-79e7-44bd-b8ad-be75f4b105e7.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/05-oblique-pair-v02.png",
+      "sha256": "0e6df9ccf58af426f7781d8152b9f708b5e137b53fa88820d1af3ebaf2fc9c29",
+      "bytes": 2085626
+    },
+    {
+      "former_path": "generated_images/exec-67131fd3-6ad3-47ff-ba2b-c652406e1cda.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "68fba04d3da17ddbbe7686f6c73496d18461558d9ee58e4b0af4b531884e9381",
+      "bytes": 1583798
+    },
+    {
+      "former_path": "generated_images/exec-e1907d6c-1206-4f3b-8237-80fa6658cc04.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "5d4428677d7a94702ba0c5939d6982aab254ec9f79384c40a95be36e1cdce563",
+      "bytes": 1558428
+    },
+    {
+      "former_path": "generated_images/exec-9a9e169e-5968-4fca-a77c-5b64b7b17d61.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-pilot-v01/01-diagonal-pair-v01.png",
+      "sha256": "f9e04617830f4f932e8bc9878f6810aec15f023aa4a8446c73afa830deb28ff8",
+      "bytes": 1682124
+    },
+    {
+      "former_path": "generated_images/exec-87877974-006e-4719-8677-da6c2e0eff2d.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/08-front-v01.png",
+      "sha256": "d3f5f2fbeb54538815f4e10f01e02a1d0f0eda3b704bf2ba5ad2aa93276b2f87",
+      "bytes": 1686410
+    },
+    {
+      "former_path": "generated_images/exec-19e0b4d3-ad12-4720-863d-c98d78b2d749.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "083c54ce74affbbac148b9e2d34b94d1072321a5723d4211a983894dea8ff3e9",
+      "bytes": 1481245
+    },
+    {
+      "former_path": "generated_images/exec-617ee10d-fc04-4bf7-b412-4a58613cc58b.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "52ae12a0e00ee47ac0780a6071d77d7b127d7161f682264f5f5dcc97b9d411cd",
+      "bytes": 1568188
+    },
+    {
+      "former_path": "generated_images/exec-d91614c7-06e4-4993-90ac-d78315a92fd5.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/06-outsole-v01.png",
+      "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc",
+      "bytes": 1563417
+    },
+    {
+      "former_path": "generated_images/exec-49bb3f61-491a-40e4-8550-0cab47cc8d4b.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/04-side-right-v02.png",
+      "sha256": "22f64d4536d9bbd39baa11bf9b6f9459711f52b44fff485049d01819a911c321",
+      "bytes": 1902601
+    },
+    {
+      "former_path": "generated_images/exec-2d972d2a-042d-4a20-a0c9-763ef9309a21.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "dec32fb78d63427b0f55bec30724a963d6eb6923fadffc83536bf9ab5bd6d50d",
+      "bytes": 1507920
+    },
+    {
+      "former_path": "generated_images/exec-6a68c7b6-2802-4146-bb19-8401bf54c427.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "ed4277ce35e0dd9e5a0a7a68e84c6aed94d9dd96cabc580d1da9bb2f2ac54a22",
+      "bytes": 1842190
+    },
+    {
+      "former_path": "generated_images/exec-f486909c-79d2-4aee-ad29-a6e4d007d884.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "62a223d5a5828b03a4e82fec78e9f8bd6d7b09451fe409bd9fea156d285979c9",
+      "bytes": 1697684
+    },
+    {
+      "former_path": "generated_images/exec-d90f9d2c-1e76-4fcf-b8c0-be0692e90a41.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "5a852fb78e27f3a751fc28cf31a86b74399f09496db7839fa0a44944d86828d8",
+      "bytes": 1646322
+    },
+    {
+      "former_path": "generated_images/exec-3b04a3f5-975f-4cbd-b531-53c7e671a0df.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "7d092a2324100661c28f2272f63c7da9a0f5e14f2681e643330bc52b88479789",
+      "bytes": 1614139
+    },
+    {
+      "former_path": "generated_images/exec-27823413-10a5-465d-982e-80fd4bc375a6.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/09-material-detail-v01.png",
+      "sha256": "3e35d36280cd8859d5407addd6dd06099295db977354f533abcd225e60ae9f1c",
+      "bytes": 2436295
+    },
+    {
+      "former_path": "generated_images/exec-74ba605e-70ab-4a8a-a885-7c385d7b502c.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b",
+      "bytes": 1614708
+    },
+    {
+      "former_path": "generated_images/exec-3d2a00bd-3774-4b7b-b652-803c916920ab.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375",
+      "bytes": 1495725
+    },
+    {
+      "former_path": "generated_images/exec-bf734a9c-9567-4640-bbe3-e418ea86ba0a.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "8d09f98fc2b06710c0c184afda93ee53f05b2f0f574e09aba07afc9adc26d060",
+      "bytes": 1609971
+    },
+    {
+      "former_path": "generated_images/exec-bdbf7b84-4416-42e2-b783-2f0cef94c255.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "561a59be008d3a4ec118bfc437573b740b79c13b0eac8d78a7ce34916b77afc8",
+      "bytes": 1934618
+    },
+    {
+      "former_path": "generated_images/exec-8e2f0f8d-ad6b-4dba-b969-828e4b824f99.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "b11edcf5c01c7a9d42c417f28292415903e20706cc15dc921d322fceda4543c2",
+      "bytes": 1962601
+    },
+    {
+      "former_path": "generated_images/exec-bfa4390f-2cd3-4d81-a24c-86d77bdf150d.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "f333b78ab24c1bda2f8ca9e4c2beacdfdd5a6ff0bd5e02302461c88f4cb75d4d",
+      "bytes": 1845781
+    },
+    {
+      "former_path": "generated_images/exec-379a1de8-9bd1-48e8-9c2a-99189918330b.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/08-front-v01.png",
+      "sha256": "7153862813bbaa493bf2b0acb8410566b8b02d322e1948920d9fee34ef2cd99f",
+      "bytes": 1668637
+    },
+    {
+      "former_path": "generated_images/exec-446182b7-8daf-4c17-98b9-82358a822c1a.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/08-front-v02.png",
+      "sha256": "c43b745cf604fd7001fa3b8a3c1633d385a5148a0581067485aeaa62040e4547",
+      "bytes": 1965362
+    },
+    {
+      "former_path": "generated_images/exec-561623d8-e985-4dfd-af57-e883f3a834d9.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/09-material-detail-v02.png",
+      "sha256": "6a64ead7b2d88cc95f221f51aa4c8f6b01dfd43adfbfde466857d471f1c4761a",
+      "bytes": 2472601
+    },
+    {
+      "former_path": "generated_images/exec-1bca0470-8dcd-4ffb-a260-ca59d173e75a.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e",
+      "bytes": 1543137
+    },
+    {
+      "former_path": "generated_images/exec-bf0dc7d5-2b57-4b7e-811e-69bb4d45145f.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "b370ba5d230862fe9ddf4bf3b240f08daa217943c40a7b1b63a2d3d6b3636f04",
+      "bytes": 2224300
+    },
+    {
+      "former_path": "generated_images/exec-8edc83f8-c700-4127-b825-893313dac272.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/06-outsole-v01.png",
+      "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc",
+      "bytes": 1496693
+    },
+    {
+      "former_path": "generated_images/exec-8005c27f-a569-4b70-955a-89b45e52e62a.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/01-hero-pair-v02.png",
+      "sha256": "8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62",
+      "bytes": 1900696
+    },
+    {
+      "former_path": "generated_images/exec-559fe540-be34-4446-bd9d-7f7b109e820f.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "bb35aa149c6e791a5bd12e6965c75298e496deb7af8039d1c99887fe12b35a6b",
+      "bytes": 1896956
+    },
+    {
+      "former_path": "generated_images/exec-1df64164-f119-4734-ba46-edf44644cc9a.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-silver/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "821c115cf3146bec27dbf054337018e1491ab6b5df4045c0bb3ef52b894a7c59",
+      "bytes": 2472502
+    },
+    {
+      "former_path": "generated_images/exec-aeb3cbdb-69d1-429b-b6dc-63ad123025bf.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "fe4ff044e18e71490a0d206165812df8d55c1244b3b676778108577e54c09b71",
+      "bytes": 2142901
+    },
+    {
+      "former_path": "generated_images/exec-218e2442-3b40-4207-acf6-dc644fa4985a.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/03-side-left-v01.png",
+      "sha256": "92a0a343055e417626d06a84254365d6802cd6b4d804b3a49ff0d470863a7b2c",
+      "bytes": 1527813
+    },
+    {
+      "former_path": "generated_images/exec-392bd195-9816-4a00-9e3a-d4a7e49cccdc.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/07-heels-v01.png",
+      "sha256": "9fdc94f1af92839108c9f9108174bd952ad6d7ba102a233e2038eb39d05a13d1",
+      "bytes": 1983058
+    },
+    {
+      "former_path": "generated_images/exec-41f15083-2c9e-4e48-8c4c-c90b5fe39512.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "16cd751a9034acc67e7145cf793b06cb5cd63ddc119ff8f4dd62ee3b8920582f",
+      "bytes": 1615960
+    },
+    {
+      "former_path": "generated_images/exec-c7eea3b5-586f-42f2-be9a-91cd299d03b7.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/02-top-pair-v01.png",
+      "sha256": "69d311196963d9a39d1c4275cdefcdd6b86aae9cfcfb30d4b285275bb0abaf06",
+      "bytes": 2016909
+    },
+    {
+      "former_path": "generated_images/exec-92d0360e-571a-4d34-b636-8e9bcc4a31fa.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "e90b78580b6ca92894b6623a00e198b52f8223b85f71e74f72acf658237484ca",
+      "bytes": 2511700
+    },
+    {
+      "former_path": "generated_images/exec-589ca0b8-5d42-47b0-aae7-88a96fd165f0.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "1894c6c9f3a371a80e87bade91f7d8582246377ab3ec3e61e4ef128ae1efc4ba",
+      "bytes": 1999329
+    },
+    {
+      "former_path": "generated_images/exec-052a85f8-f0d2-470a-af3d-2127fd66c53e.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "dda16ec6db184e1f66a881c8906e45eb5147095730905ef8fcf03717ca963012",
+      "bytes": 1578411
+    },
+    {
+      "former_path": "generated_images/exec-c2e1dc2b-7ac3-42aa-9302-a63b2ebbc03f.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/02-top-pair-v01.png",
+      "sha256": "c5a8f8ddf8c45df72d7df83ba8484b0c68191afb31eb6cd68015d7fb72399482",
+      "bytes": 2026954
+    },
+    {
+      "former_path": "generated_images/exec-6d1f33d5-49e5-442d-8e0b-79cf79c08c0f.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/05-oblique-pair-v01.png",
+      "sha256": "f196520322c6846e6a141ab788a6eb9c96fa980b56862dcde849e41a63a46182",
+      "bytes": 2041026
+    },
+    {
+      "former_path": "generated_images/exec-f5ec8b67-b936-462d-a8cf-89bcd4913042.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954",
+      "bytes": 1659420
+    },
+    {
+      "former_path": "generated_images/exec-69ed943c-4a01-410a-ac77-9769a02689c7.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "628f60d13668571a1227e3367f6ebf6cc3c26389ff398217b2c3566f77d34ae0",
+      "bytes": 2105552
+    },
+    {
+      "former_path": "generated_images/exec-459d5dfb-db30-4e02-9fa9-fef3161e3fe6.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/01-hero-pair-v01.png",
+      "sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060",
+      "bytes": 1698735
+    },
+    {
+      "former_path": "generated_images/exec-7deae9d8-6d0f-439f-8de1-6d055c2683ad.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/03-side-left-v01.png",
+      "sha256": "c58b5558c533d6bce6bd1e663d601adce7dff7d856598dbdd1b719c3ea23e6d1",
+      "bytes": 1552067
+    },
+    {
+      "former_path": "generated_images/exec-a5ec9abe-9631-44e8-937e-fa565286fcd6.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/03-side-left-v02.png",
+      "sha256": "0db54326dcdb68a376c57f2cac8e0b19528cd487f167c94cbac90d956da5f8fb",
+      "bytes": 1879958
+    },
+    {
+      "former_path": "generated_images/exec-e4b4eb92-ebcd-4be9-acdb-478ccbc0cc8e.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/05-oblique-pair-v01.png",
+      "sha256": "c0f340240cf08f1e02f1dad1efd4fde61be6b5260678da77036e73fb0c057917",
+      "bytes": 1868764
+    },
+    {
+      "former_path": "generated_images/exec-ca349ff1-cb74-4074-9eda-6b5fedbc6ecc.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-air-zoom/white-turquoise/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "6d25d4f5f8a813b2c5b1fe1fb5298173ac0ad44e36825c84b51c2d35984093ab",
+      "bytes": 2587161
+    },
+    {
+      "former_path": "generated_images/exec-4831a230-9181-41fd-be47-b07887e781b6.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v01/04-side-right-v01.png",
+      "sha256": "72810a4b0d98134337dd9428bba44396619be2d1f5eab873c87077242cfe2720",
+      "bytes": 1566080
+    },
+    {
+      "former_path": "generated_images/exec-9497537b-ce9e-47a7-bdb0-1cbfaaf2cdb0.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-red-stripe/2026-12-15-studio-set-v01/09-material-detail-v01.png",
+      "sha256": "e521531bfa20a44406fd522354ad186b5da621d99bc1cd96effd30f27ebb959d",
+      "bytes": 2293692
+    },
+    {
+      "former_path": "generated_images/exec-bcc97bc7-96c6-44a3-92a4-0b724e360980.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/07-heels-v01.png",
+      "sha256": "5d20aed97d3059f2a0689d60353e9dfffc97733ebae9990b7a241f3cebaa9573",
+      "bytes": 2142703
+    },
+    {
+      "former_path": "generated_images/exec-2c92aa79-db43-4eff-a49d-d87568f1f679.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/2026-12-15-studio-red-set-v02/02-top-pair-v02.png",
+      "sha256": "db872d6496cca8938af0da51682323f582d720b21dcfe7177acdb272528e13e5",
+      "bytes": 2138220
+    },
+    {
+      "former_path": "generated_images/exec-a972b288-6f43-455c-a9f4-e090754fe1d1.png",
+      "retained_path": "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-history/xstars-bata-de-bet/white-blue-stripe/2026-12-15-studio-set-v01/04-side-right-v01.png",
+      "sha256": "b0e4cb22f64801121e6c9b28112b01d4524e815b79371ead1f39a05dc18e6d25",
+      "bytes": 1684900
+    }
+  ],
+  "ready_path_relocations": {
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v3",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/01-hero-pair.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/01-hero-pair.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/01-hero-pair.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/01-hero-pair.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/02-outside.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/02-outside.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/02-outside.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/02-outside.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/03-top-pair.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/03-top-pair.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/04-material-detail.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/04-material-detail.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/05-outsole.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/05-outsole.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/06-toe-front.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/06-toe-front.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/07-lacing-detail.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/07-lacing-detail.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v2/08-side-seam-detail.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/08-side-seam-detail.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/03-top-pair.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/03-top-pair.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/04-material-detail.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/04-material-detail.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/05-outsole.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/05-outsole.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/06-toe-front.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/06-toe-front.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/07-lacing-detail.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/07-lacing-detail.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v2/08-rear-quarter.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v2/08-rear-quarter.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/01-hero-pair-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/01-hero-pair-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/05-oblique-pair-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/05-oblique-pair-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/09-material-detail-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/09-material-detail-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/04-side-right-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/04-side-right-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/03-side-left-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/03-side-left-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/06-outsole-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/06-outsole-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/07-heels-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/07-heels-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/02-top-pair-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/02-top-pair-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v3/08-front-v03.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/08-front-v03.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/01-hero-pair-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/01-hero-pair-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/02-top-pair-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/02-top-pair-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/03-side-left-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/03-side-left-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/04-side-right-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/04-side-right-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/05-oblique-pair-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/05-oblique-pair-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/06-outsole-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/06-outsole-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/07-heels-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/07-heels-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/08-front-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/08-front-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v4/09-material-detail-v4.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/09-material-detail-v4.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v1",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/01-hero-pair-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/01-hero-pair-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/02-top-pair-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/02-top-pair-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/03-side-left-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/03-side-left-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/04-side-right-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/04-side-right-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/05-oblique-pair-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/05-oblique-pair-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/06-outsole-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/06-outsole-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/07-heels-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/07-heels-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/08-front-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/08-front-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v3/09-material-detail-v3.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/09-material-detail-v3.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/01-ngang.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1/01-ngang.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/02-doi-goc-cheo.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1/02-doi-goc-cheo.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/03-nhin-tu-tren.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1/03-nhin-tu-tren.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-red-v1/04-can-chat-lieu.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1/04-can-chat-lieu.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/01-ngang.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1/01-ngang.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/02-doi-goc-cheo.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1/02-doi-goc-cheo.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/03-nhin-tu-tren.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1/03-nhin-tu-tren.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v1/04-can-chat-lieu.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v1/04-can-chat-lieu.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/01-ngang.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v1/01-ngang.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/02-doi-goc-cheo.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v1/02-doi-goc-cheo.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/03-nhin-tu-tren.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v1/03-nhin-tu-tren.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-turquoise-v1/04-can-chat-lieu.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v1/04-can-chat-lieu.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/01-hero-pair.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v3/01-hero-pair.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/02-outside.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v3/02-outside.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/04-material-detail.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v3/04-material-detail.png",
+    "photo-workshop/03-READY/By-product/xstars-bata-air-zoom/white-silver-v3/03-toe-front.png": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v3/03-toe-front.png"
+  },
+  "updated_reference_files": [
+    "photo-workshop/README.md",
+    "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/release.json",
+    "photo-workshop/04-WORKSPACE/catalog-sync-2026-12-11.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-11-08-12-color-refresh/selected-review-v01.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-11-08-12-color-refresh/release-v01.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-11-08-12-color-refresh/review-relocations.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/runs.jsonl",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-remaining-four-colors-v01.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-red-v3.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-silver-v4.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/release-bata-rap-de-white-turquoise-v3.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/review-remaining-four-colors-v01.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/BRIEF.md",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-15-bata-capture-intake/remaining-colors-inputs.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-04-xstars-ready-versions/release-legacy.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-04-xstars-ready-versions/version-locations.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/selected-review-v3.json",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/runs.jsonl",
+    "photo-workshop/04-WORKSPACE/jobs/2026-12-05-bata-white-silver-revision/release-v3.json",
+    "marketing/fanpage-posts/2026-12-04-ads-900k/posts.json"
+  ],
+  "note": "User renamed local Ready product directory xstars-bata-air-zoom to xstars-bata-rap-de; resolved references updated, product identity and publication data unchanged. Historical withdrawn paths not remapped. All original selected JPEGs, prepared JPEG inputs, exact prompts and material review history remain."
+}

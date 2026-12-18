@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-15",
+  "release": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/release.json",
+  "desktop_handoff": {
+    "name": "3 bài đăng Bata - 15-12-2026",
+    "captions_file": "Nội dung đăng.md"
+  },
+  "posts": [
+    {
+      "key": "B01",
+      "title": "Bata sọc đỏ — ráp đế TF và đế bệt",
+      "caption": "captions/B01.md",
+      "image_folder": "01 - Bata sọc đỏ",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/01-red-tf-diagonal-pair.png",
+          "desktop_filename": "01-tf-do-toan-doi.png",
+          "sha256": "8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/02-red-tf-top-pair.png",
+          "desktop_filename": "02-tf-do-nhin-tu-tren.png",
+          "sha256": "db872d6496cca8938af0da51682323f582d720b21dcfe7177acdb272528e13e5"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/03-red-tf-side-left.png",
+          "desktop_filename": "03-tf-do-ngang-trai.png",
+          "sha256": "0db54326dcdb68a376c57f2cac8e0b19528cd487f167c94cbac90d956da5f8fb"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/04-red-tf-material-detail.png",
+          "desktop_filename": "04-tf-do-can-chat-lieu.png",
+          "sha256": "6a64ead7b2d88cc95f221f51aa4c8f6b01dfd43adfbfde466857d471f1c4761a"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/05-red-tf-outsole.png",
+          "desktop_filename": "05-tf-do-mat-de.png",
+          "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/06-red-tf-side-right.png",
+          "desktop_filename": "06-tf-do-ngang-phai.png",
+          "sha256": "22f64d4536d9bbd39baa11bf9b6f9459711f52b44fff485049d01819a911c321"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/07-red-tf-oblique-pair.png",
+          "desktop_filename": "07-tf-do-goc-cheo.png",
+          "sha256": "0e6df9ccf58af426f7781d8152b9f708b5e137b53fa88820d1af3ebaf2fc9c29"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/08-red-tf-heels.png",
+          "desktop_filename": "08-tf-do-got-giay.png",
+          "sha256": "9fdc94f1af92839108c9f9108174bd952ad6d7ba102a233e2038eb39d05a13d1"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/09-red-tf-front.png",
+          "desktop_filename": "09-tf-do-mui-giay.png",
+          "sha256": "c43b745cf604fd7001fa3b8a3c1633d385a5148a0581067485aeaa62040e4547"
+        },
+        {
+          "order": 10,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/10-red-flat-diagonal-pair.png",
+          "desktop_filename": "10-bet-do-toan-doi.png",
+          "sha256": "16cd751a9034acc67e7145cf793b06cb5cd63ddc119ff8f4dd62ee3b8920582f"
+        },
+        {
+          "order": 11,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/11-red-flat-side-left.png",
+          "desktop_filename": "11-bet-do-ngang-trai.png",
+          "sha256": "dda16ec6db184e1f66a881c8906e45eb5147095730905ef8fcf03717ca963012"
+        },
+        {
+          "order": 12,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/12-red-flat-outsole.png",
+          "desktop_filename": "12-bet-do-mat-de.png",
+          "sha256": "7d092a2324100661c28f2272f63c7da9a0f5e14f2681e643330bc52b88479789"
+        },
+        {
+          "order": 13,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/13-red-flat-top-pair.png",
+          "desktop_filename": "13-bet-do-nhin-tu-tren.png",
+          "sha256": "fe4ff044e18e71490a0d206165812df8d55c1244b3b676778108577e54c09b71"
+        },
+        {
+          "order": 14,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/14-red-flat-side-right.png",
+          "desktop_filename": "14-bet-do-ngang-phai.png",
+          "sha256": "68fba04d3da17ddbbe7686f6c73496d18461558d9ee58e4b0af4b531884e9381"
+        },
+        {
+          "order": 15,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/15-red-flat-oblique-pair.png",
+          "desktop_filename": "15-bet-do-goc-cheo.png",
+          "sha256": "f196520322c6846e6a141ab788a6eb9c96fa980b56862dcde849e41a63a46182"
+        },
+        {
+          "order": 16,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/16-red-flat-material-detail.png",
+          "desktop_filename": "16-bet-do-can-chat-lieu.png",
+          "sha256": "e521531bfa20a44406fd522354ad186b5da621d99bc1cd96effd30f27ebb959d"
+        },
+        {
+          "order": 17,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/17-red-flat-heels.png",
+          "desktop_filename": "17-bet-do-got-giay.png",
+          "sha256": "628f60d13668571a1227e3367f6ebf6cc3c26389ff398217b2c3566f77d34ae0"
+        },
+        {
+          "order": 18,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/01-red/18-red-flat-front.png",
+          "desktop_filename": "18-bet-do-mui-giay.png",
+          "sha256": "7153862813bbaa493bf2b0acb8410566b8b02d322e1948920d9fee34ef2cd99f"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "status": "published",
+        "post_id": "693218564214489_1484579237221350",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1484579237221350",
+        "created_time": "2026-12-15T16:42:09+07:00",
+        "observed_at": "2026-12-15T17:00:02+07:00",
+        "source": "live_Meta_Graph_API_v24.0",
+        "caption_matches": true,
+        "image_count": 18,
+        "photo_ids_in_order": [
+          "1484589247220349", "1484589290553678", "1484589267220347",
+          "1484589233887017", "1484589223887018", "1484589820553625",
+          "1484589843886956", "1484589863886954", "1484590250553582",
+          "1484590410553566", "1484590393886901", "1484590660553541",
+          "1484589210553686", "1484590773886863", "1484590810553526",
+          "1484589663886974", "1484589857220288", "1484590973886843"
+        ],
+        "local_image_mapping_verified": false
+      }
+    },
+    {
+      "key": "B02",
+      "title": "Bata sọc xanh — đế bệt xanh dương và TF xanh ngọc",
+      "caption": "captions/B02.md",
+      "image_folder": "02 - Bata sọc xanh",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/01-blue-tf-diagonal-pair.png",
+          "desktop_filename": "01-tf-xanh-ngoc-toan-doi.png",
+          "sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/02-blue-tf-top-pair.png",
+          "desktop_filename": "02-tf-xanh-ngoc-nhin-tu-tren.png",
+          "sha256": "c5a8f8ddf8c45df72d7df83ba8484b0c68191afb31eb6cd68015d7fb72399482"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/03-blue-tf-side-left.png",
+          "desktop_filename": "03-tf-xanh-ngoc-ngang-trai.png",
+          "sha256": "083c54ce74affbbac148b9e2d34b94d1072321a5723d4211a983894dea8ff3e9"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/04-blue-tf-material-detail.png",
+          "desktop_filename": "04-tf-xanh-ngoc-can-chat-lieu.png",
+          "sha256": "6d25d4f5f8a813b2c5b1fe1fb5298173ac0ad44e36825c84b51c2d35984093ab"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/05-blue-tf-outsole.png",
+          "desktop_filename": "05-tf-xanh-ngoc-mat-de.png",
+          "sha256": "dec32fb78d63427b0f55bec30724a963d6eb6923fadffc83536bf9ab5bd6d50d"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/06-blue-tf-side-right.png",
+          "desktop_filename": "06-tf-xanh-ngoc-ngang-phai.png",
+          "sha256": "52ae12a0e00ee47ac0780a6071d77d7b127d7161f682264f5f5dcc97b9d411cd"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/07-blue-tf-oblique-pair.png",
+          "desktop_filename": "07-tf-xanh-ngoc-goc-cheo.png",
+          "sha256": "561a59be008d3a4ec118bfc437573b740b79c13b0eac8d78a7ce34916b77afc8"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/08-blue-tf-heels.png",
+          "desktop_filename": "08-tf-xanh-ngoc-got-giay.png",
+          "sha256": "f333b78ab24c1bda2f8ca9e4c2beacdfdd5a6ff0bd5e02302461c88f4cb75d4d"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/09-blue-tf-front.png",
+          "desktop_filename": "09-tf-xanh-ngoc-mui-giay.png",
+          "sha256": "5a852fb78e27f3a751fc28cf31a86b74399f09496db7839fa0a44944d86828d8"
+        },
+        {
+          "order": 10,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/10-blue-flat-diagonal-pair.png",
+          "desktop_filename": "10-bet-xanh-duong-toan-doi.png",
+          "sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060"
+        },
+        {
+          "order": 11,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/11-blue-flat-side-left.png",
+          "desktop_filename": "11-bet-xanh-duong-ngang-trai.png",
+          "sha256": "c58b5558c533d6bce6bd1e663d601adce7dff7d856598dbdd1b719c3ea23e6d1"
+        },
+        {
+          "order": 12,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/12-blue-flat-outsole.png",
+          "desktop_filename": "12-bet-xanh-duong-mat-de.png",
+          "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e"
+        },
+        {
+          "order": 13,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/13-blue-flat-top-pair.png",
+          "desktop_filename": "13-bet-xanh-duong-nhin-tu-tren.png",
+          "sha256": "b370ba5d230862fe9ddf4bf3b240f08daa217943c40a7b1b63a2d3d6b3636f04"
+        },
+        {
+          "order": 14,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/14-blue-flat-side-right.png",
+          "desktop_filename": "14-bet-xanh-duong-ngang-phai.png",
+          "sha256": "b0e4cb22f64801121e6c9b28112b01d4524e815b79371ead1f39a05dc18e6d25"
+        },
+        {
+          "order": 15,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/15-blue-flat-oblique-pair.png",
+          "desktop_filename": "15-bet-xanh-duong-goc-cheo.png",
+          "sha256": "1894c6c9f3a371a80e87bade91f7d8582246377ab3ec3e61e4ef128ae1efc4ba"
+        },
+        {
+          "order": 16,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/16-blue-flat-material-detail.png",
+          "desktop_filename": "16-bet-xanh-duong-can-chat-lieu.png",
+          "sha256": "e90b78580b6ca92894b6623a00e198b52f8223b85f71e74f72acf658237484ca"
+        },
+        {
+          "order": 17,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/17-blue-flat-heels.png",
+          "desktop_filename": "17-bet-xanh-duong-got-giay.png",
+          "sha256": "5d20aed97d3059f2a0689d60353e9dfffc97733ebae9990b7a241f3cebaa9573"
+        },
+        {
+          "order": 18,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v03/02-blue/18-blue-flat-front.png",
+          "desktop_filename": "18-bet-xanh-duong-mui-giay.png",
+          "sha256": "62a223d5a5828b03a4e82fec78e9f8bd6d7b09451fe409bd9fea156d285979c9"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "status": "published",
+        "post_id": "693218564214489_1484581837221090",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1484581837221090",
+        "created_time": "2026-12-15T16:42:50+07:00",
+        "observed_at": "2026-12-15T17:00:02+07:00",
+        "source": "live_Meta_Graph_API_v24.0",
+        "caption_matches": false,
+        "caption": "caption-variants/page-2026-12-15/B02.md",
+        "image_count": 18,
+        "photo_ids_in_order": [
+          "1484586013887339", "1484586023887338", "1484585987220675",
+          "1484586237220650", "1484586417220632", "1484586520553955",
+          "1484586627220611", "1484586900553917", "1484586980553909",
+          "1484587047220569", "1484587220553885", "1484587370553870",
+          "1484586210553986", "1484587450553862", "1484587523887188",
+          "1484586063887334", "1484586557220618", "1484587693887171"
+        ],
+        "local_image_mapping_verified": false
+      }
+    },
+    {
+      "key": "B03",
+      "title": "Bata ghi bạc — ráp đế TF",
+      "caption": "captions/B03.md",
+      "image_folder": "03 - Bata ghi bạc",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/01-silver-tf-diagonal-pair.png",
+          "desktop_filename": "01-tf-ghi-bac-toan-doi.png",
+          "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/02-silver-tf-top-pair.png",
+          "desktop_filename": "02-tf-ghi-bac-nhin-tu-tren.png",
+          "sha256": "b11edcf5c01c7a9d42c417f28292415903e20706cc15dc921d322fceda4543c2"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/03-silver-tf-side-left.png",
+          "desktop_filename": "03-tf-ghi-bac-ngang-trai.png",
+          "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/04-silver-tf-side-right.png",
+          "desktop_filename": "04-tf-ghi-bac-ngang-phai.png",
+          "sha256": "5d4428677d7a94702ba0c5939d6982aab254ec9f79384c40a95be36e1cdce563"
+        },
+        {
+          "order": 5,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/05-silver-tf-outsole.png",
+          "desktop_filename": "05-tf-ghi-bac-mat-de.png",
+          "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc"
+        },
+        {
+          "order": 6,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/06-silver-tf-material-detail.png",
+          "desktop_filename": "06-tf-ghi-bac-can-chat-lieu.png",
+          "sha256": "821c115cf3146bec27dbf054337018e1491ab6b5df4045c0bb3ef52b894a7c59"
+        },
+        {
+          "order": 7,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/07-silver-tf-oblique-pair.png",
+          "desktop_filename": "07-tf-ghi-bac-goc-cheo.png",
+          "sha256": "ed4277ce35e0dd9e5a0a7a68e84c6aed94d9dd96cabc580d1da9bb2f2ac54a22"
+        },
+        {
+          "order": 8,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/08-silver-tf-heels.png",
+          "desktop_filename": "08-tf-ghi-bac-got-giay.png",
+          "sha256": "bb35aa149c6e791a5bd12e6965c75298e496deb7af8039d1c99887fe12b35a6b"
+        },
+        {
+          "order": 9,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts-v02/03-silver/09-silver-tf-front.png",
+          "desktop_filename": "09-tf-ghi-bac-mui-giay.png",
+          "sha256": "8d09f98fc2b06710c0c184afda93ee53f05b2f0f574e09aba07afc9adc26d060"
+        }
+      ],
+      "publication": {
+        "page_id": "693218564214489",
+        "status": "published",
+        "post_id": "693218564214489_1484584423887498",
+        "permalink": "https://www.facebook.com/1036915915321020/posts/1484584423887498",
+        "created_time": "2026-12-15T16:44:26+07:00",
+        "observed_at": "2026-12-15T17:00:02+07:00",
+        "source": "live_Meta_Graph_API_v24.0",
+        "caption_matches": true,
+        "image_count": 9,
+        "photo_ids_in_order": [
+          "1484582840554323", "1484582957220978", "1484582817220992",
+          "1484583127220961", "1484583137220960", "1484582897220984",
+          "1484583263887614", "1484583470554260", "1484583483887592"
+        ],
+        "local_image_mapping_verified": false
+      }
+    }
+  ],
+  "previous_manifest": "posts-v02.json"
+}

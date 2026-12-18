@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-15",
+  "release": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/release.json",
+  "desktop_handoff": {
+    "name": "3 bài đăng Bata - 15-12-2026",
+    "captions_file": "Nội dung đăng.md"
+  },
+  "posts": [
+    {
+      "key": "B01",
+      "title": "Bata sọc đỏ — ráp đế TF và đế bệt",
+      "caption": "caption-variants/desktop-v01/B01.md",
+      "image_folder": "01 - Bata sọc đỏ",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/01-tf-hero.png",
+          "desktop_filename": "01-rap-de-tf-san-co.png",
+          "sha256": "c2ff3ce615f36ffe500bbd150bed902c9ac7e3f7eb16dd405ef7bcce7ee9ddfb"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/02-flat-hero.png",
+          "desktop_filename": "02-de-bet-san-be-tong.png",
+          "sha256": "de181dc5dcd9d2ac4eacb496853b4a6eb31560eb1414ed1d8968751d568c6eb0"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/03-tf-outsole.png",
+          "desktop_filename": "03-can-de-dinh-dam-tf.png",
+          "sha256": "46d7d3e40a1a90781b2475185065aa8dcfbeb023b78d629dc6825e06d47d71dc"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/01-red/04-sole-comparison.png",
+          "desktop_filename": "04-hai-loai-de.png",
+          "sha256": "6745c29a0164bc280f2875d311763e208cf4678d81b56369ed38156278609669"
+        }
+      ],
+      "publication": {
+        "page_id": "1036915915321020",
+        "status": "prepared",
+        "post_id": null,
+        "permalink": null
+      }
+    },
+    {
+      "key": "B02",
+      "title": "Bata sọc xanh — đế bệt xanh dương và TF xanh ngọc",
+      "caption": "caption-variants/desktop-v01/B02.md",
+      "image_folder": "02 - Bata sọc xanh",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/01-flat-hero.png",
+          "desktop_filename": "01-de-bet-xanh-duong.png",
+          "sha256": "0f846f3ce0361fce8bf161be6a1efaab3209b33f0fb7af44f8bc2d2286dad137"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/02-tf-hero.png",
+          "desktop_filename": "02-rap-de-tf-xanh-ngoc.png",
+          "sha256": "5c9418f1f33501baa3c3bfb90c75375504c27087a72b46fe432b975b087ea478"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/03-flat-outsole.png",
+          "desktop_filename": "03-can-de-cao-su-bet.png",
+          "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/02-blue/04-sole-comparison.png",
+          "desktop_filename": "04-hai-loai-de.png",
+          "sha256": "f62561d39c59690e4c8cb2304d14ebaee6670e82c366100a6fe499b03e09ba0b"
+        }
+      ],
+      "publication": {
+        "page_id": "1036915915321020",
+        "status": "prepared",
+        "post_id": null,
+        "permalink": null
+      },
+      "desktop_observed_order": [
+        {
+          "desktop_filename": "01-rap-de-tf-xanh-ngoc.png",
+          "sha256": "5c9418f1f33501baa3c3bfb90c75375504c27087a72b46fe432b975b087ea478"
+        },
+        {
+          "desktop_filename": "02-de-bet-xanh-duong.png",
+          "sha256": "0f846f3ce0361fce8bf161be6a1efaab3209b33f0fb7af44f8bc2d2286dad137"
+        },
+        {
+          "desktop_filename": "03-can-de-cao-su-bet.png",
+          "sha256": "3b170eb64c20188361d2be46193ff805f91e849eb6444ab6891056df0bb1540e"
+        },
+        {
+          "desktop_filename": "04-hai-loai-de.png",
+          "sha256": "f62561d39c59690e4c8cb2304d14ebaee6670e82c366100a6fe499b03e09ba0b"
+        }
+      ]
+    },
+    {
+      "key": "B03",
+      "title": "Bata ghi bạc — ráp đế TF",
+      "caption": "caption-variants/desktop-v01/B03.md",
+      "image_folder": "03 - Bata ghi bạc",
+      "images": [
+        {
+          "order": 1,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/01-tf-hero.png",
+          "desktop_filename": "01-toan-doi-bata-ghi-tf.png",
+          "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b"
+        },
+        {
+          "order": 2,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/02-tf-outsole.png",
+          "desktop_filename": "02-can-de-dinh-dam-tf.png",
+          "sha256": "6553f91293a4cde0180c1bdf5299964e68b75db01d2e5dfa31b01480ad123abc"
+        },
+        {
+          "order": 3,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/03-side-profile.png",
+          "desktop_filename": "03-phom-ngang.png",
+          "sha256": "9e9c042624f55f0dcc6f8a73b55d2835465ad7f2da06c7d4fbc7fea75995f375"
+        },
+        {
+          "order": 4,
+          "path": "photo-workshop/03-READY/By-campaign/2026-12-15-bata-posts/03-silver/04-material-detail.png",
+          "desktop_filename": "04-can-vai-va-soc-bac.png",
+          "sha256": "821c115cf3146bec27dbf054337018e1491ab6b5df4045c0bb3ef52b894a7c59"
+        }
+      ],
+      "publication": {
+        "page_id": "1036915915321020",
+        "status": "prepared",
+        "post_id": null,
+        "permalink": null
+      }
+    }
+  ]
+}
