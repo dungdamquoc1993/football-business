@@ -26,3 +26,34 @@ hội thoại từ 16/12 đến lúc đọc. Camp thử Bata ngày 15/12 vẫn `
 Dũng cân nhắc tạm dừng riêng nhóm này khi chờ
 [XStars đổi 13 đôi sai màu đế](../../../suppliers/xstars/README.md#đổi-bata-ráp-đế-giao-nhầm-màu-đế--17122026).
 Phương án còn đang bàn.
+
+## Rà hiệu quả ra đơn — 18/12/2026
+
+Meta Marketing API v24.0 lúc 16:54:25 giờ Việt Nam. Campaign, 10 nhóm và 10
+quảng cáo đều ACTIVE, mỗi nhóm 60.000đ/ngày. Từ 16/12 đến thời điểm đọc,
+Insights cấp campaign ghi 1.442.093đ, 111 lượt bắt đầu hội thoại và 15 lượt
+mua (omni_purchase). Đã lưu và đối chiếu đủ 30 dòng ad/ngày trong Admin.
+Ngày 18/12 mới có một phần ngày. Chưa cộng thuế và phí thẻ.
+
+| Nhóm | Chi tiêu (đ) | Hội thoại | Lượt mua Meta |
+| --- | ---: | ---: | ---: |
+| 01 Messi trắng hồng | 138.165 | 10 | 0 |
+| 02 Messi bạc sọc đen | 141.796 | 12 | 2 |
+| 03 Messi đen vàng | 138.831 | 6 | 1 |
+| 04 Vapor 16 trắng cam | 154.474 | 23 | 4 |
+| 05 Vapor 16 trắng móc tím | 149.201 | 10 | 0 |
+| 06 F50 xanh lá | 154.825 | 13 | 1 |
+| 07 F50 đỏ hồng | 136.105 | 6 | 0 |
+| 08 Bata đế bệt | 147.287 | 16 | 3 |
+| 09 Bata ráp đế TF | 143.667 | 8 | 3 |
+| 10 Messi ba màu | 137.742 | 7 | 1 |
+
+Admin chưa đối soát được số đơn theo nguồn ở cấp lượt mua. Đối chiếu
+Messenger và SaleNote cho thấy có khách đổi màu. Ví dụ, hội thoại từ nhóm
+03 chốt xanh than bạc sọc cam. Đã bổ sung nguồn cấp hội thoại và phối gửi
+trên lượt mua cũ trong Admin. Lượt mua Meta dùng để so ads, chưa xác nhận
+giao thành công hay tiền thu về.
+
+Đề xuất tạm dừng 01, 05, 07, giữ ngân sách từng nhóm còn lại và rà 03, 06,
+10 lúc 09:54 ngày 19/12 (72 giờ sau khi bật). Dũng đang cân nhắc giảm sâu
+hơn ở đợt xả sau. Chưa thay đổi quảng cáo hay giá.
