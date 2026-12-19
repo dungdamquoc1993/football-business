@@ -79,12 +79,18 @@ hoặc xác định nguồn Meta dùng để tạo tệp. Tin chữ sau đó v�
 giao hàng khi khách đang chọn màu. Chưa có xác nhận bản Instructions mới đã
 được lưu trên Meta ở thời điểm lượt thử này.
 
+Ngày 19/12/2026, Dũng xác nhận đã bổ sung Custom Instruction hướng dẫn khách
+xem ảnh trên Fanpage khi gửi ảnh lỗi, thiếu ảnh hoặc khách báo chưa thấy ảnh.
+Nội dung bổ sung được lưu tại mục 1 của [Instructions](instructions.md).
+Chưa có kết quả thử lại sau lần bổ sung này.
+
 Sau khi cập nhật Instructions, dùng
 [Test chat của Meta](https://business.facebook.com/business/learn/messenger-ai-agents)
 để hỏi lần lượt “Cho xem ảnh Tiempo đỏ trắng size 43” và “Cho xem đủ 4 màu
 Tiempo”. Kiểm thẻ có ảnh thực sự hiện đúng phối, một thẻ mỗi màu. Với câu
-“Tôi chưa thấy ảnh, gửi lại giúp tôi”, kiểm AI chuyển shop khi ảnh lỗi và
-giữ cuộc trò chuyện ở bước xem ảnh, không dán URL hay xin thông tin giao hàng.
+“Tôi chưa thấy ảnh, gửi lại giúp tôi”, kiểm AI báo lỗi hiển thị ảnh, hướng
+dẫn xem ảnh trên Fanpage, chuyển shop hỗ trợ gửi ảnh và giữ cuộc trò chuyện
+ở bước xem ảnh, không dán URL hay xin thông tin giao hàng.
 Nếu AI vẫn trả lời sai trong Test chat, dùng **Improve agent response** ở
 chính lượt đó. Xác minh tiếp trong Messenger sau khi Test chat đạt.
 
