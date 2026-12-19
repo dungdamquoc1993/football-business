@@ -56,12 +56,18 @@ Size đã hết: 42, 43.
 
 ## Bata vải ráp đế TF
 
+Ngày 19/12, Admin đã tách phối trắng sọc đỏ theo màu đế. Các dòng size của
+hai phối sọc đỏ bên dưới căn cứ tồn thực lúc 12:06, cần kiểm lại đơn đã chốt
+trước khi nhận đặt. Thẻ đế trắng cần ảnh riêng trước khi đưa vào CSV; Dũng dự
+định đăng bài bán mẫu này. Chưa cập nhật danh mục trên Meta.
+
 **Name**
 
 | Màu | Name |
 | --- | --- |
 | Trắng, sọc xanh ngọc | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Xanh |
-| Trắng, sọc đỏ | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Đỏ |
+| Trắng, sọc đỏ, đế đỏ | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Sọc đỏ, đế đỏ |
+| Trắng, sọc đỏ, đế trắng | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Sọc đỏ, đế trắng |
 | Trắng bạc | Giày Đá Bóng Bata Vải Ráp Đế TF Cỏ Nhân Tạo - Ghi |
 
 **Price**
@@ -79,12 +85,24 @@ Size đã hết: 39, 43.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
-### Trắng, sọc đỏ
+### Trắng, sọc đỏ, đế đỏ
 
-📏 Size còn hàng: 39, 40, 41, 42, 43.
+📏 Size còn hàng: 39, 41, 42, 43.
+Size đã hết: 40.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
-- Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
+- Đế cao su đinh dăm TF màu đỏ đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
+- Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
+
+Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
+
+### Trắng, sọc đỏ, đế trắng
+
+📏 Size còn hàng: 40, 41, 42.
+Size đã hết: 39, 43.
+
+- Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
+- Đế cao su đinh dăm TF màu trắng đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
 Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.

@@ -83,3 +83,11 @@ trắng sọc xanh ngọc đổi sang đế xanh ngọc (size 40, 41 và 42: m�
 Sáng 17/12, Dũng báo XStars số lượng 13 đôi. Xưởng hẹn vài hôm và sẽ gửi khi
 đủ hàng đổi, chưa chốt ngày. Dũng đề nghị gửi lại 13 đôi và nhờ xưởng báo trước
 khi có hàng. Chưa có xác nhận đã bàn giao kiện cho vận chuyển.
+
+Ngày 19/12, Dũng xác nhận lại 10 đôi trắng sọc đỏ còn trong kho: 4 đôi đế đỏ
+(mỗi size 39, 41, 42, 43 một đôi) và 6 đôi đế trắng (size 40: 3, 41: 2, 42: 1).
+Dũng chọn tách riêng SKU hai màu đế của phối sọc đỏ và dự định đăng bài bán
+đế trắng. Đã tách trong Admin qua plan `39170921-f9c4-4bd6-aa2c-171f7a6e1fe8`
+và đối chiếu phiếu kiểm `a72f3057-849d-44a5-8e6f-8d412ab54baa`, giữ giá vốn
+80.000đ/đôi. Danh sách đề nghị đổi ngày 17/12 là lịch sử; cần kiểm số đôi còn
+thực tế trước khi bàn giao đổi xưởng. Chưa có cập nhật thỏa thuận với XStars.
