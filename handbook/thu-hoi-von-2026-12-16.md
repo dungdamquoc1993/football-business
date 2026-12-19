@@ -111,3 +111,17 @@ còn khoảng 168.162đ thu hồi vốn, trong khi Messi ở giá Noel 243.275đ
 còn khoảng 45.104đ. Cần đo chi ads thực tế theo mẫu trước khi giảm giá sâu
 và cấp thêm tiền. Agent đề xuất thử theo đợt nội dung ngắn, dùng lại tài sản
 hiện có và xem kết quả cùng công vận hành. Đây là phương án đang trao đổi.
+
+### Kế hoạch quay footage TikTok — trao đổi 19/12/2026
+
+Dũng chọn giảm lượt đầu xuống **8 video mới**, mỗi phối một video (hai F50,
+sáu Messi), và dự định quay toàn bộ footage vào 20/12. Ưu tiên F50 trước vì
+Dũng nhận thấy giá bán trên TikTok cạnh tranh, có tín hiệu bán được và sẵn sàng
+chịu lỗ nhẹ khi thu hồi vốn. Chưa chốt giá hay ngân sách TikTok mới.
+
+Format Dũng chọn gồm một A-roll cầm giày nói trực tiếp và các B-roll thể hiện
+sản phẩm, lên chân. Dũng dự định chuyển footage gốc cho agent dựng.
+Đề xuất quay dọc 9:16, mỗi màu một thư mục, giữ tiếng A-roll rõ và quay thêm
+cảnh tổng thể, mặt bên, đế, lên chân khoảng 3–5 giây/cảnh. Dựng clip ngắn khoảng
+20–30 giây, tận dụng cùng thiết lập máy và ánh sáng. Các màu Vapor và Bata xem
+sau lượt đầu. Chưa có footage hay video hoàn tất cho đợt này.
