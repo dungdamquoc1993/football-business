@@ -119,8 +119,10 @@ sáu Messi), và dự định quay toàn bộ footage vào 20/12. Ưu tiên F50 
 Dũng nhận thấy giá bán trên TikTok cạnh tranh, có tín hiệu bán được và sẵn sàng
 chịu lỗ nhẹ khi thu hồi vốn. Chưa chốt giá hay ngân sách TikTok mới.
 
-Format Dũng chọn gồm một A-roll cầm giày nói trực tiếp và các B-roll thể hiện
-sản phẩm, lên chân. Dũng dự định chuyển footage gốc cho agent dựng.
+Format Dũng dự định dùng chung cho cả 8 video gồm ba shot: A-roll cầm giày
+nói trực tiếp, B-roll cầm và thao tác với giày, B-roll quay giày khi lên chân.
+Dũng dự định chuyển footage gốc cho agent dựng và qua đó luyện quy trình
+biên tập video bằng AI.
 Đề xuất quay dọc 9:16, mỗi màu một thư mục, giữ tiếng A-roll rõ và quay thêm
 cảnh tổng thể, mặt bên, đế, lên chân khoảng 3–5 giây/cảnh. Dựng clip ngắn khoảng
 20–30 giây, tận dụng cùng thiết lập máy và ánh sáng. Các màu Vapor và Bata xem
