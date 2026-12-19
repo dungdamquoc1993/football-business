@@ -140,6 +140,12 @@ liên hệ, SKU, số lượng và đã xuất kho, nên không trừ lại tồ
 Dũng xác nhận lúc 12:25 cùng ngày đôi Bata size 41 đã đặt là đế trắng. Đã sửa SKU trong SaleNote và CSV: đế đỏ còn 39, 41, 42, 43 (mỗi size một đôi); đế trắng còn 40 × 3, 41 × 1, 42 × 1 sau khi trừ đơn giữ. Tổng 221 đôi theo lượt rà không đổi.
 Chưa có xác nhận Dũng đã re-upload CSV 24 phối.
 
+Lượt rà 19/12 khoảng 17:28 sau khi tạo năm vận đơn J&T: 225 đôi tồn thực,
+6 đôi đã chốt chưa xuất (5 kiện chờ lấy và 1 đôi giữ theo hẹn), còn 219 đôi
+có thể nhận đơn mới theo các nguồn đã biết. CSV 24 phối cập nhật Bata đế bệt
+trắng sọc đỏ hết size 41; Messi bạc sọc đen size 39 còn một đôi cần kiểm;
+Messi trắng đỏ size 43 còn hai đôi. Chưa có xác nhận re-upload bản này.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
