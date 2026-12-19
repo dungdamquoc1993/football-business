@@ -94,3 +94,20 @@ Nếu cần điều chỉnh giá ở lượt tiếp theo, tính từ số tiền
 chi phí biến đổi. Cân nhắc giảm sâu hơn ở mẫu hoặc size cần thoát nhanh và giảm
 nhẹ với Tiempo 8 khi vẫn dùng ads và cần bù size. Trần 5–7 giờ/tuần cho việc
 thu hồi vốn vẫn là đề xuất.
+
+## Cân nhắc kênh TikTok Shop — 19/12/2026
+
+Dũng cho biết đã chi khoảng 1,1 triệu đồng cho TikTok, ghi nhận 8 đơn trong
+đó 4 đơn đã giao thành công, và thấy lượng công phục vụ nhẹ hơn Facebook.
+Đây là số Dũng báo, chưa đối chiếu chi tiêu/attribution và quyết toán Seller
+Center. Chi phí bình quân theo số đơn báo là 137.500đ/đơn. Dũng cân nhắc làm
+thêm video cho các mẫu sẵn có, tận dụng cơ hội luyện kỹ năng video và
+chuyển trọng tâm xả hàng sang TikTok. Chưa chốt chuyển ngân sách.
+
+Dự toán tham chiếu [phí TikTok theo mẫu](../outputs/gia-tiktok-bien-loi-10-2026-12-11.md)
+dùng 20,5% tiền hàng + 9.000đ/đơn và thêm 1.800đ phí giao dịch trên cước
+khách trả giả định. Nếu dùng cùng mức ads 137.500đ/đơn, Tiempo giá 398.066đ
+còn khoảng 168.162đ thu hồi vốn, trong khi Messi ở giá Noel 243.275đ chỉ
+còn khoảng 45.104đ. Cần đo chi ads thực tế theo mẫu trước khi giảm giá sâu
+và cấp thêm tiền. Agent đề xuất thử theo đợt nội dung ngắn, dùng lại tài sản
+hiện có và xem kết quả cùng công vận hành. Đây là phương án đang trao đổi.
