@@ -123,6 +123,9 @@ Format Dũng dự định dùng chung cho cả 8 video gồm ba shot: A-roll c�
 nói trực tiếp, B-roll cầm và thao tác với giày, B-roll quay giày khi lên chân.
 Dũng dự định chuyển footage gốc cho agent dựng và qua đó luyện quy trình
 biên tập video bằng AI.
+Dũng nhận xét lần quay trước nói theo kịch bản viết sẵn hơi cứng; lần này
+nghiêng về gạch đầu dòng để tự diễn đạt. Dũng cân nhắc giữ chung ý phần thân
+cho các màu của cùng mẫu và thay hook giữa các video.
 Đề xuất quay dọc 9:16, mỗi màu một thư mục, giữ tiếng A-roll rõ và quay thêm
 cảnh tổng thể, mặt bên, đế, lên chân khoảng 3–5 giây/cảnh. Dựng clip ngắn khoảng
 20–30 giây, tận dụng cùng thiết lập máy và ánh sáng. Các màu Vapor và Bata xem
