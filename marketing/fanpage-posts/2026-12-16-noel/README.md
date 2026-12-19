@@ -119,7 +119,7 @@ Nhắn shop màu và size từng đôi để kiểm tra trước khi đặt nhé
 
 Thân vải thoáng, mũi bọc da lộn, đế đinh dăm TF dành cho sân cỏ nhân tạo.
 
-Hiện chỉ còn 3 đôi size 39, 42, 43.
+Hiện chỉ còn 4 đôi size 39, 41, 42, 43.
 
 🎁 Rủ đồng đội mua chung để được giảm thêm
 - 2 đôi giảm 10%

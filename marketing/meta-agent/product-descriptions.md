@@ -59,7 +59,7 @@ Size đã hết: 42, 43.
 Ngày 19/12, Admin đã tách phối trắng sọc đỏ theo màu đế. Các dòng size của
 hai phối sọc đỏ bên dưới đã trừ hàng chốt chưa xuất; kiểm lại đúng màu đế
 trước khi nhận đặt. Thẻ đế trắng dùng ảnh đại diện V3 đã gắn trong Admin;
-Dũng dự định đăng bài bán mẫu này. Chưa cập nhật danh mục trên Meta.
+Dũng đã đăng bài bán bản đế đỏ; lúc 12:25 xác nhận đôi khách giữ size 41 là đế trắng. Chưa có xác nhận cập nhật danh mục trên Meta.
 
 **Name**
 
@@ -87,8 +87,8 @@ Size đã hết: 39, 41, 43.
 
 ### Trắng, sọc đỏ, đế đỏ
 
-📏 Size còn hàng: 39, 42, 43.
-Size đã hết: 40, 41.
+📏 Size còn hàng: 39, 41, 42, 43.
+Size đã hết: 40.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF màu đỏ đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.

@@ -590,7 +590,7 @@
       "created_at": "2026-12-19T05:19:56+0000",
       "permalink": "https://www.facebook.com/1036915915321020/posts/1488708700141737",
       "cta_type": "MESSAGE_PAGE",
-      "verified_at": "2026-12-19T05:23:07.981Z",
+      "verified_at": "2026-12-19T05:25:58.240Z",
       "caption_update": {
         "updated_at": "2026-12-19T05:22:44+0000",
         "operation_id": "4aba7ec6-5f6d-4bf1-bc84-836fe1ec2a41",
@@ -646,7 +646,13 @@
           "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v2/08-side-seam-detail.png",
           "sha256": "f03836bb58b941b5bc2c50c955b64ea0cdaef8edb1405003d6bd942ef370f2cd"
         }
-      ]
+      ],
+      "caption_correction": {
+        "updated_at": "2026-12-19T05:25:20+0000",
+        "operation_id": "c2224d91-56b4-4f80-9cde-6d2241e65dd9",
+        "previous_caption_file": "caption-variants/11-bata-rap-de-do-truoc-bo-sung-size-41.md",
+        "reason": "Dũng xác nhận khách đã đặt size 41 là đế trắng. Bản đế đỏ còn cả bốn size 39, 41, 42, 43. Caption đã kiểm lại trực tiếp trên Meta; SaleNote đã chuyển SKU của đơn giữ sang đế trắng."
+      }
     }
   ]
 }
