@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **17/12/2026 khoảng 16:35 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **19/12/2026 khoảng 12:13 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -57,7 +57,7 @@ Size đã hết: 42, 43.
 ## Bata vải ráp đế TF
 
 Ngày 19/12, Admin đã tách phối trắng sọc đỏ theo màu đế. Các dòng size của
-hai phối sọc đỏ bên dưới căn cứ tồn thực lúc 12:06, cần kiểm lại đơn đã chốt
+hai phối sọc đỏ bên dưới đã trừ hàng chốt chưa xuất; kiểm lại đúng màu đế
 trước khi nhận đặt. Thẻ đế trắng dùng ảnh đại diện V3 đã gắn trong Admin;
 Dũng dự định đăng bài bán mẫu này. Chưa cập nhật danh mục trên Meta.
 
@@ -78,8 +78,8 @@ Giá gốc 188.000đ/đôi. Giá Noel còn 163.162đ/đôi.
 
 ### Trắng, sọc xanh ngọc
 
-📏 Size còn hàng: 40, 41, 42.
-Size đã hết: 39, 43.
+📏 Size còn hàng: 40, 42.
+Size đã hết: 39, 41, 43.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -87,8 +87,8 @@ Size đã hết: 39, 43.
 
 ### Trắng, sọc đỏ, đế đỏ
 
-📏 Size còn hàng: 39, 41, 42, 43.
-Size đã hết: 40.
+📏 Size còn hàng: 39, 42, 43.
+Size đã hết: 40, 41.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF màu đỏ đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -135,8 +135,8 @@ Giá gốc 150.000đ/đôi. Giá Noel còn 137.592đ/đôi.
 
 ### Trắng, sọc xanh
 
-📏 Size còn hàng: 40, 41, 42, 43.
-Size đã hết: 39.
+📏 Size còn hàng: 40, 41, 42.
+Size đã hết: 39, 43.
 
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
@@ -174,7 +174,16 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 Giá gốc 291.462đ/đôi. Giá Noel còn 243.275đ/đôi.
 ```
 
-### Bạc, sọc đen / Đen vàng, sọc cam
+### Bạc, sọc đen
+
+📏 Size còn hàng: 38, 39, 40, 42, 43, 44.
+Size đã hết: 41.
+
+- Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
+- Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
+- Gợi ý cho anh em thích rê dắt, luồn lách, tăng tốc đoạn ngắn, sút chìm và dứt điểm nhanh.
+
+### Đen vàng, sọc cam
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43, 44.
 
@@ -184,8 +193,8 @@ Giá gốc 291.462đ/đôi. Giá Noel còn 243.275đ/đôi.
 
 ### Xanh bạc, sọc đen
 
-📏 Size còn hàng: 38, 39, 40, 41, 43.
-Size đã hết: 42.
+📏 Size còn hàng: 38, 39, 40, 41.
+Size đã hết: 42, 43.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -299,8 +308,8 @@ Giá gốc 452.088đ/đôi. Giá Noel còn 368.109đ/đôi.
 
 ### Trắng cam đế xanh
 
-📏 Size còn hàng: 38, 39, 40, 41, 43.
-Size đã hết: 42.
+📏 Size còn hàng: 39, 41, 43.
+Size đã hết: 38, 40, 42.
 
 - Đế TF đinh dăm thấp dạng khối, rải ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thuôn, thân có vân mịn. Lưỡi gà liền với cổ thun nên khi xỏ giày, phần cổ vẫn ôm chân ngay cả lúc chưa buộc dây. Giày có dây để chỉnh độ ôm ở mu bàn chân khi ra sân.

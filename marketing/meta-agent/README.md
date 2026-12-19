@@ -112,7 +112,7 @@ kết nối. Thẻ Winbro F50 đã hiện ảnh và nút **View listing** trong 
 CSV cấp ảnh từ `image_link` và trang đích của nút từ `link`.
 
 Khi cập nhật một danh mục đang dùng CSV, sửa các dòng liên quan trong
-[file 23 phối](../../meta-catalog-yeu-bong-da.csv) và giữ `id` cũ. Đưa size
+[file danh mục theo phối](../../meta-catalog-yeu-bong-da.csv) và giữ `id` cũ. Đưa size
 còn bán được và size đã hết vào `description`. Chỉ chuyển `availability`
 sang `out of stock` khi hết toàn bộ size của phối. Dùng `price` cho giá gốc
 đã chốt và `sale_price` cho giá giảm trực tiếp đang áp dụng, ghi dạng
@@ -127,16 +127,28 @@ catalogue cũ 225 mục. Chọn **Catalogue_Products**, bấm **Finished** rồi
 lại Products để xác nhận đang nối 23 mục. Trước khi chỉnh nguồn cũ, kiểm nó
 đang được Shop hoặc ads nào sử dụng.
 
+Ngày 19/12, ảnh Dũng cung cấp cho thấy nguồn **New data feed for
+Catalogue_Products** đang có 23 sản phẩm, lần tải lên cuối ngày 17/12 lúc 17:13.
+Đã chuẩn bị CSV mới gồm 24 phối, giữ 23 ID cũ và thêm
+`XS-BATA-RAP-DE-TRANG-SOC-DO-DE-TRANG` với ảnh đế trắng riêng. Lượt rà khoảng
+12:13 có 224 đôi tồn thực và 3 đôi đã chốt chưa xuất, còn 221 đôi có thể nhận
+đơn mới theo nguồn đã biết. Ba đôi giữ gồm Messi xanh bạc sọc đen size 43,
+Bata ráp đế sọc đỏ đế đỏ size 41 và Bata đế bệt sọc xanh size 43. 21 kiện đang
+vận chuyển đã xuất kho; tám create cũ còn unknown có vận đơn tiếp theo cùng
+liên hệ, SKU, số lượng và đã xuất kho, nên không trừ lại tồn cho các lượt này.
+Đã kiểm 24 ID, size, giá gốc, giá Noel và ảnh theo nguồn Admin và chính sách.
+Chưa có xác nhận Dũng đã re-upload CSV 24 phối.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
    và phối màu trong [CSV ở thư mục gốc](../../meta-catalog-yeu-bong-da.csv).
-   Với lượt cập nhật thông thường, giữ đủ 23 dòng cùng 23 giá trị `id` cũ.
+   Với lượt cập nhật thông thường, giữ đủ 24 dòng cùng các giá trị `id` hiện có.
 2. Mở [Data sources của Catalogue_Products](https://business.facebook.com/commerce/1476571854629825/data_sources/?business_id=411925580655960).
    Ở hàng **New data feed for Catalogue_Products**, bấm **Re-upload** và chọn
    CSV vừa sửa. `Re-upload` cập nhật nguồn hiện có. Thêm `id` mới có thể tạo
    sản phẩm mới. **New source** dùng khi cần tạo nguồn khác.
-3. Sau khi Meta xử lý, kiểm catalogue vẫn có 23 mục và mở thẻ vừa sửa trong
+3. Sau khi Meta xử lý, kiểm catalogue có đủ 24 mục và mở thẻ vừa sửa trong
    **Products** để đối chiếu size, giá và ảnh. Mở **Meta Agent → Add top
    products** kiểm đang chọn **Catalogue_Products**, rồi hỏi đúng màu, size
    và giá vừa sửa trong **Test chat**.
