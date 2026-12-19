@@ -57,3 +57,11 @@ giao thành công hay tiền thu về.
 Đề xuất tạm dừng 01, 05, 07, giữ ngân sách từng nhóm còn lại và rà 03, 06,
 10 lúc 09:54 ngày 19/12 (72 giờ sau khi bật). Dũng đang cân nhắc giảm sâu
 hơn ở đợt xả sau. Chưa thay đổi quảng cáo hay giá.
+
+## Đối chiếu sau 72 giờ — 19/12/2026
+
+[Chi tiêu, hội thoại, đơn, mẫu đã bán và đề xuất cho ba camp](doi-chieu-2026-12-19.md).
+Lúc 10h38–10h39 giờ Việt Nam, Meta trả cả 10 nhóm Noel ACTIVE, quảng cáo
+01, 05, 07 PAUSED, bảy nhóm còn ad bật có ngân sách 420.000đ/ngày. Cùng
+Tiempo và Vapor 17 là 800.000đ/ngày. Đã đối chiếu chi phí ad/ngày trong
+Admin. Đề xuất giảm tổng xuống 420.000đ/ngày chưa được áp dụng.
