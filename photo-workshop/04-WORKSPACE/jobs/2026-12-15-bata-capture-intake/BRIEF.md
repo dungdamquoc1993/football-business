@@ -45,3 +45,14 @@ Dũng explicitly approved all 36 images. Released nine images per color into whi
 ## Cleanup and local directory rename — 2026-12-15
 
 Removed 52 byte-identical generated render duplicates after verifying the retained job records and all 45 approved Ready images. Removed empty Bata review directories; preserved source JPEGs, prepared inputs, review-history, earlier releases and previews. The user renamed the local studded Bata Ready directory from xstars-bata-air-zoom to xstars-bata-rap-de. Live file references were updated only when the new location existed, keeping historical withdrawn references and catalog product identities unchanged. [Cleanup and relocation ledger](cleanup-2026-12-15.json).
+
+## Admin color thumbnail — 2026-12-19
+
+Dũng requested the correct thumbnail for the newly separated white/red stripe,
+white-outsole SKU group. The approved V3 hero `01-hero-pair-v03.png`
+(`IMG-bata-2026-12-15-rap-de-white-red-diagonal-pair-v02`, SHA-256
+`8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62`)
+was uploaded and linked to the color option `96aead90-c7ca-40ee-a96e-31bede90636a`
+via Admin plan `44954d6e-e8b7-44c8-88f6-459e40063857`. The resulting gallery
+media ID is `b428414c-9e01-44a2-9b24-bfef7169a29a`. All five SKU stock rows
+returned the new image URL, and the served image matched the approved hash.

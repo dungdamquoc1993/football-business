@@ -58,8 +58,8 @@ Size đã hết: 42, 43.
 
 Ngày 19/12, Admin đã tách phối trắng sọc đỏ theo màu đế. Các dòng size của
 hai phối sọc đỏ bên dưới căn cứ tồn thực lúc 12:06, cần kiểm lại đơn đã chốt
-trước khi nhận đặt. Thẻ đế trắng cần ảnh riêng trước khi đưa vào CSV; Dũng dự
-định đăng bài bán mẫu này. Chưa cập nhật danh mục trên Meta.
+trước khi nhận đặt. Thẻ đế trắng dùng ảnh đại diện V3 đã gắn trong Admin;
+Dũng dự định đăng bài bán mẫu này. Chưa cập nhật danh mục trên Meta.
 
 **Name**
 
