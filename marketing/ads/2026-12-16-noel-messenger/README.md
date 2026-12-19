@@ -65,3 +65,19 @@ Lúc 10h38–10h39 giờ Việt Nam, Meta trả cả 10 nhóm Noel ACTIVE, quả
 01, 05, 07 PAUSED, bảy nhóm còn ad bật có ngân sách 420.000đ/ngày. Cùng
 Tiempo và Vapor 17 là 800.000đ/ngày. Đã đối chiếu chi phí ad/ngày trong
 Admin. Đề xuất giảm tổng xuống 420.000đ/ngày chưa được áp dụng.
+
+## Đọc lại sau khi Dũng chỉnh — 19/12/2026
+
+Meta trả ba nhóm Noel còn ACTIVE: 04 Vapor 16 trắng cam, 08 Bata đế bệt,
+09 Bata ráp TF, tổng 180.000đ/ngày. Các nhóm Messi và hai nhóm F50 đã
+PAUSED ở cấp ad set, riêng F50 xanh lá có updated_time 10h48m53s giờ Việt
+Nam, ad bên trong vẫn ACTIVE ở cấu hình. Camp Tiempo còn đỏ đen, trắng
+vàng, xanh chanh (240.000đ/ngày); camp Vapor 17 còn 60.000đ/ngày. Tổng
+ngân sách nhóm đang bật 480.000đ/ngày. Dũng đang cân nhắc bật lại F50 xanh
+lá. Nếu bật riêng nhóm này, tổng cấu hình sẽ là 540.000đ/ngày.
+
+[FAQ chính thức của Meta về significant edits](https://www.facebook.com/business/tools/opportunity-score/faq/recommendations)
+nêu tạm dừng ad set từ 7 ngày trở lên đưa nhóm vào lại giai đoạn học khi
+bật lại. Tạm dừng ngắn không thuộc trường hợp này. Meta API không trả
+learning_stage_info cho các nhóm trên. Chưa có thao tác bật lại trong
+lượt kiểm tra.
