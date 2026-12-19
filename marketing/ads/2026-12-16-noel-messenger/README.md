@@ -81,3 +81,19 @@ nêu tạm dừng ad set từ 7 ngày trở lên đưa nhóm vào lại giai đo
 bật lại. Tạm dừng ngắn không thuộc trường hợp này. Meta API không trả
 learning_stage_info cho các nhóm trên. Chưa có thao tác bật lại trong
 lượt kiểm tra.
+
+## Thêm bài Bata sọc đỏ, đế đỏ — 19/12/2026
+
+Dũng duyệt chạy thêm bài [sọc đỏ đế đỏ](https://www.facebook.com/1036915915321020/posts/1488708700141737)
+trong nhóm 09 Bata ráp đế TF cũ `120255256973750057`, dùng chung 60.000đ/ngày.
+Bản đế đỏ có bốn đôi size 39, 41, 42, 43 tại lúc đăng. Dùng lại tệp, vị trí,
+đích Messenger và mẫu chào của nhóm hiện có. Quảng cáo bài gom màu cũ tiếp
+tục bật. Khi quảng cáo mới chi thêm 60.000đ mà chưa chốt được đơn có hàng,
+đánh giá để dừng.
+
+Đã tạo creative `3280097362183335` và bật ad `120255309523380057`.
+Kiểm chứng Meta lúc 12:29:49 giờ Việt Nam: cấu hình ad `ACTIVE`, trạng thái
+phân phối `PENDING_REVIEW`, chưa có Insights trả về hôm nay. Nhóm
+giữ ngân sách 60.000đ/ngày, cả Noel 180.000đ/ngày. Tổng ngân sách ngày đang bật
+trên tài khoản chính trước/sau đều 480.000đ. Đã lưu và đọc lại liên kết bài,
+creative và ad trong Admin (version 1). [Snapshot triển khai](2026-12-19-bata-de-do.json).

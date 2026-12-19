@@ -1,0 +1,108 @@
+{
+  "platform": "Meta Marketing API v24.0",
+  "verified_at": "2026-12-19T12:29:49+07:00",
+  "decision": "Dũng duyệt thêm bài Bata sọc đỏ đế đỏ vào nhóm 09 cũ, giữ ngân sách chung, xem kết quả sau 60.000đ chi thêm của quảng cáo mới.",
+  "page_id": "693218564214489",
+  "campaign_id": "120255256963380057",
+  "adset": {
+    "id": "120255256973750057",
+    "name": "MSG | Noel | 09-bata-rap-de-tf | 60k",
+    "campaign_id": "120255256963380057",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "daily_budget": "60000",
+    "lifetime_budget": "0",
+    "optimization_goal": "CONVERSATIONS",
+    "destination_type": "MESSENGER",
+    "promoted_object": {
+      "page_id": "693218564214489",
+      "smart_pse_enabled": false
+    },
+    "targeting": {
+      "age_max": 44,
+      "age_min": 18,
+      "genders": [
+        1
+      ],
+      "geo_locations": {
+        "countries": [
+          "VN"
+        ],
+        "location_types": [
+          "frequently_in",
+          "home",
+          "recent"
+        ]
+      },
+      "targeting_automation": {
+        "advantage_audience": 0
+      },
+      "publisher_platforms": [
+        "facebook"
+      ],
+      "facebook_positions": [
+        "feed"
+      ]
+    },
+    "attribution_spec": [
+      {
+        "event_type": "CLICK_THROUGH",
+        "window_days": 1
+      }
+    ],
+    "is_dynamic_creative": false,
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+    "billing_event": "IMPRESSIONS"
+  },
+  "adset_settings_unchanged": true,
+  "ad": {
+    "id": "120255309523380057",
+    "name": "MSG | Noel | 09-bata-rap-de-tf | Sọc đỏ đế đỏ 19-12",
+    "account_id": "814094494973387",
+    "campaign_id": "120255256963380057",
+    "adset_id": "120255256973750057",
+    "status": "ACTIVE",
+    "effective_status": "PENDING_REVIEW",
+    "creative": {
+      "id": "3280097362183335"
+    }
+  },
+  "creative": {
+    "id": "3280097362183335",
+    "name": "YBDS | 2026-12-19 | Noel Bata ráp TF sọc đỏ đế đỏ | Album Messenger 2026-12-18-81feec070edb16421fce424407781e40",
+    "object_story_id": "693218564214489_1488708700141737",
+    "effective_object_story_id": "693218564214489_1488708700141737",
+    "object_type": "STATUS",
+    "call_to_action": {
+      "type": "MESSAGE_PAGE",
+      "value": {
+        "app_destination": "MESSENGER",
+        "page": "693218564214489"
+      }
+    },
+    "call_to_action_type": "MESSAGE_PAGE"
+  },
+  "messenger_welcome_verified": true,
+  "creative_automation_opt_out_verified": true,
+  "other_ads_in_adset": [
+    {
+      "id": "120255256974100057",
+      "name": "MSG | Noel | 09-bata-rap-de-tf | Bài Page",
+      "account_id": "814094494973387",
+      "campaign_id": "120255256963380057",
+      "adset_id": "120255256973750057",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "creative": {
+        "id": "1008745071882326"
+      }
+    }
+  ],
+  "daily_budget_vnd_before": 480000,
+  "daily_budget_vnd_after": 480000,
+  "noel_daily_budget_vnd": 180000,
+  "budget_scope": "Tổng ngân sách ngày của ad set ACTIVE thuộc các campaign ACTIVE trên tài khoản chính; không cộng nhóm dùng lifetime budget.",
+  "insights_today": [],
+  "admin_catalog_version": 1,
+  "admin_catalog_operation_id": "39e27c82-ac0e-478a-a596-c09972c3d731"
+}
