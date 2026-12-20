@@ -1,8 +1,7 @@
 """Render the green F50 review from local MOVs. See README for dependencies."""
-import json
+import sys
 import subprocess as sp
 import tempfile
-import wave
 from pathlib import Path
 
 import numpy as np
@@ -14,7 +13,10 @@ FACE = SRC / "01-mat/IMG_3335.MOV"
 HAND = SRC / "03-pov/IMG_3379.MOV"
 FEET = SRC / "04-len-chan/IMG_3390.MOV"
 WORK = HERE.parents[3] / ".work"
-FPS, SR, END = 30, 48000, 528
+sys.path.insert(0, str(HERE.parent))
+from studio.media import FPS, SR, master, mono, picture, save
+
+END = 528
 # Timeline frame, camera, source frame at 30 fps, playback speed.
 SHOTS = [
     (0, FACE, 80, 1),
@@ -37,22 +39,6 @@ LINES = [
     (329, 102.62, 105.10, -1.1, .025),
     (411, 3760/30, 129.18, -1.5, .025),
 ]
-
-
-def ff(*args):
-    sp.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *map(str, args)], check=True)
-
-
-def mono(path, *filters):
-    raw = sp.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-vn", "-ac", "1",
-                           "-ar", str(SR), *filters, "-f", "f32le", "-"])
-    return np.frombuffer(raw, dtype="<f4")
-
-
-def save(path, samples):
-    with wave.open(str(path), "wb") as w:
-        w.setparams((samples.ndim, 2, SR, 0, "NONE", ""))
-        w.writeframes((np.clip(samples, -.999, .999) * 32767).astype("<i2").tobytes())
 
 
 def sound(tmp):
@@ -91,42 +77,10 @@ def add_effects(bed):
         bed[i:i+len(swish)] += (gain*swish/abs(swish).max())[:, None]
 
 
-def master(tmp, samples):
-    save(tmp/"mix.wav", samples)
-    # Two passes, one constant gain for the whole mix.
-    norm = "loudnorm=I=-15:TP=-1.6:LRA=8"
-    log = sp.run(["ffmpeg", "-i", str(tmp/"mix.wav"), "-af", norm+":print_format=json",
-                  "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
-    m = json.loads(log[log.rfind("{"):log.rfind("}")+1])
-    norm += (f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
-             f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-    ff("-i", tmp/"mix.wav", "-af", norm, "-ar", SR, tmp/"master.wav")
-
-
-def picture(tmp):
-    inputs, graph = [], []
-    for i, (at, path, first, rate) in enumerate(SHOTS):
-        count = (SHOTS[i+1][0] if i+1 < len(SHOTS) else END) - at
-        inputs.extend(["-ss", first/FPS, "-t", (count*rate+5)/FPS, "-i", path])
-        grade = ("eq=brightness=0.016:contrast=1.025:saturation=0.96" if path == FACE else
-                 "eq=contrast=1.018:saturation=0.97")
-        # Subdue reds in the piles of bags in the background.
-        if path != FACE:
-            grade += ",huesaturation=colors=r+m:saturation=-0.48"
-        graph.append(f"[{i}:v]setpts=(PTS-STARTPTS)/{rate},fps=30,trim=end_frame={count},"
-                     f"scale=1080:1920:flags=lanczos,setsar=1,{grade},format=yuv420p[s{i}]")
-    n = len(SHOTS)
-    graph.append("".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0,settb=1/30,setpts=N[base]")
-    graph.append(f"[base][{n}:v]overlay=x=0:y='if(between(n,261,325),134,1200)':shortest=1:format=yuv420,trim=end_frame={END}[v]")
-    ff("-filter_complex_threads", 4, *inputs, "-framerate", FPS, "-i", tmp/"sub%04d.png",
-       "-i", tmp/"master.wav", "-filter_complex", ";".join(graph),
-       "-map", "[v]", "-map", f"{n+1}:a", "-map_metadata", "-1", "-map_chapters", "-1",
-       "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-pix_fmt", "yuv420p",
-       "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
-       "-c:a", "aac", "-b:a", "224k", "-movflags", "+faststart", tmp/"review.mp4")
-    streams = json.loads(sp.check_output(["ffprobe", "-v", "error", "-show_streams", "-of",
-                                         "json", tmp/"review.mp4"]))["streams"]
-    assert int(streams[0]["nb_frames"]) == END and len(streams) == 2, streams
+def grade_for(path):
+    if path == FACE:
+        return "eq=brightness=0.016:contrast=1.025:saturation=0.96"
+    return "eq=contrast=1.018:saturation=0.97,huesaturation=colors=r+m:saturation=-0.48"
 
 
 if __name__ == "__main__":
@@ -135,5 +89,5 @@ if __name__ == "__main__":
         tmp = Path(scratch)
         sound(tmp)
         sp.run(["node", HERE/"captions.cjs", tmp, str(END)], check=True)
-        picture(tmp)
+        picture(tmp, SHOTS, END, grade_for, "if(between(n,261,325),134,1200)")
         (tmp/"review.mp4").replace(HERE/"F50-xanh-la-v1.mp4")

@@ -1,6 +1,6 @@
 # 01 · Winbro F50 Hyperfast TF · Xanh lá sọc đen
 
-**Chờ Dũng chọn bản phối âm.** Cả ba bản giữ cùng hình, lời thoại và thời lượng 17,6 giây, khung dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài đăng có giỏ hàng. [Quay lại danh sách 8 đôi](../README.md).
+**Dũng đã duyệt để chuẩn bị đăng TikTok.** Chưa chốt riêng A hay B. Cả ba bản giữ cùng hình, lời thoại và thời lượng 17,6 giây, khung dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài đăng có giỏ hàng. [Quay lại danh sách 8 đôi](../README.md).
 
 | Bản xem tại máy | Điểm khác biệt |
 |---|---|
@@ -34,6 +34,6 @@ Giữ tốc độ và thứ tự lời Dũng trong `IMG_3335.MOV`. Mốc dưới
 
 ## Dựng lại trên máy Dũng
 
-Từ thư mục này chạy `~/.local/share/video-workshop/.venv/bin/python render.py`. Lệnh thay bản V1 tại máy khi xuất thành công. Cần ba MOV liên kết trong `source/`, Python có NumPy, Node và Playwright kèm Chromium của video-workshop, file `sfx/fit-whoosh.short-bamboo_swish.wav`, FFmpeg và ffprobe. Nhịp nhạc ở [beat.py](beat.py), chữ ở [captions.cjs](captions.cjs), điểm cắt và phối âm ở [render.py](render.py). Video và liên kết nguồn nằm ngoài Git.
+Từ thư mục này chạy `~/.local/share/video-workshop/.venv/bin/python render.py`. Lệnh thay bản V1 tại máy khi xuất thành công. Cần ba MOV liên kết trong `source/`, Python có NumPy, Node và Playwright kèm Chromium của video-workshop, file `sfx/fit-whoosh.short-bamboo_swish.wav`, FFmpeg và ffprobe. Nhịp nhạc ở [beat.py](beat.py), chữ ở [captions.cjs](captions.cjs), điểm cắt và phối âm ở [render.py](render.py). Các hàm xử lý hình, âm thanh, nhạc và chữ dùng chung nằm ở [studio](../studio/). Video và liên kết nguồn nằm ngoài Git.
 
 Khi đã có V1, chạy `~/.local/share/video-workshop/.venv/bin/python remix.py` để xuất lại V2A và V2B. [Mã phối âm](remix.py) cần thêm SciPy, lấy giọng từ hai kênh gốc của 3335 và chép nguyên luồng hình V1. Lệnh này thay hai bản V2 tại máy và giữ nguyên V1.

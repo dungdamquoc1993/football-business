@@ -1,6 +1,8 @@
 # 8 video giày đá bóng · 20/12/2026
 
-**01 · F50 xanh lá đang chờ Dũng chọn [bản phối âm V2A hoặc V2B](01-f50-xanh-la/README.md).** Các đôi 02–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
+**01 · [F50 xanh lá](01-f50-xanh-la/README.md)** đã được Dũng duyệt để chuẩn bị đăng TikTok. Chưa ghi nhận bản nào được đăng.
+
+**02 · [F50 đỏ hồng](02-f50-do-hong/README.md)** đã có hai bản xem thử A và B, chờ Dũng xem. Các đôi 03–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
