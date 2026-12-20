@@ -1,6 +1,6 @@
 # 07 · XStars Nemeziz Messi 19 TF · Xanh than bạc sọc cam
 
-**Bản xem thử, chờ Dũng duyệt.** Hai bản cùng hình và nhạc, dài 27,13 giây, khung dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
+**Dũng đã duyệt để chuyển sang đôi cuối.** Hai bản cùng hình và nhạc, dài 27,13 giây, khung dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
 
 | Xem trên máy Dũng | Giọng |
 |---|---|

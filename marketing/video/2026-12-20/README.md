@@ -12,7 +12,9 @@
 
 **06 · [Messi xanh biển trắng](06-messi-xanh-bien/README.md)** đã được Dũng duyệt để chuyển sang xanh than bạc.
 
-**07 · [Messi xanh than bạc sọc cam](07-messi-xanh-than/README.md)** đã có hai bản giọng A và B, chờ Dũng duyệt. Đôi 08 còn ở bước chọn thoại và cảnh.
+**07 · [Messi xanh than bạc sọc cam](07-messi-xanh-than/README.md)** đã được Dũng duyệt để chuyển sang đôi cuối.
+
+**08 · [Messi trắng hồng](08-messi-trang-hong/README.md)** đã có A và B, chờ Dũng duyệt. Dùng cảnh tay bẻ và thả đế hồng, cận đinh dăm và câu về cảm giác bóng. Toàn bộ phần giữa dùng đúng hình 3376 vì đôi này thiếu cảnh lên chân.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
@@ -25,13 +27,11 @@
 | [07 · Nemeziz Messi · Xanh than bạc sọc cam](07-messi-xanh-than/README.md) | 3369–3371 | 3337–3343 | 3372 | 3381–3384 |
 | [08 · Nemeziz Messi · Trắng hồng](08-messi-trang-hong/README.md) | 3351–3357 | 3337–3343 | 3376 | Dùng cận cảnh thay thế |
 
-**08 · [Messi trắng hồng](08-messi-trang-hong/README.md)** không có cảnh lên chân. Dũng đã yêu cầu dựng với nguồn hiện có. Thay góc chân bằng cú lật đế hồng, cận đinh dăm và góc nghiêng đúng đôi từ 3376. Không chờ quay bổ sung.
-
 ## Hướng dựng đề xuất
 
 Giữ cảm giác Dũng đang cho người xem thử giày tại chỗ. **Nói đến đâu, cho thấy đến đó.** Khung dọc 9:16. Dũng ưu tiên nói trọn ý, để thời lượng theo nội dung. Giữ nhịp nghỉ tự nhiên giữa hai đặc tính và trước câu đặt hàng.
 
-**Thoại chung Messi sau góp ý bản bạc.** Khi mở project 08, đối chiếu lại lời nháp với [hai câu đầy đủ trong bản bạc V2](03-messi-bac/README.md#thoại-v2) trước khi duyệt. Giữ ý da microfiber và lưỡi gà ngang giúp ôm chân, cùng ý đế đàn hồi và đinh dăm phân bổ đều giúp bám sân. Bản nháp 08 còn thiếu ý về lưỡi gà và dừng sớm ở “phân bổ đều”.
+**Thoại chung Messi sau góp ý bản bạc.** Giữ [hai câu đầy đủ trong bản bạc V2](03-messi-bac/README.md#thoại-v2) cho cả sáu màu. Phần da microfiber và lưỡi gà ngang giúp ôm chân. Phần đế cần nói đến hết ý đinh dăm phân bổ đều giúp bám sân.
 
 - **Mở** ngay khi thấy mặt và giày. Giữ ánh mắt và giọng thật. Ưu tiên một take nói trọn câu mở. Giữ mặt đến hết cụm giới thiệu mẫu, rồi chuyển sang cận và để giọng chạy tiếp.
 - **Giữa** dùng tiếng trên cảnh tay và chân. Mỗi động tác khoảng 1–2 giây, giữ thêm một nhịp để thấy đế trở lại dáng cũ. Cắt thẳng lúc xoay giày, bẻ đế hoặc chạm sàn. Với các câu thu riêng, bỏ hình Dũng nhìn xuống mic.
