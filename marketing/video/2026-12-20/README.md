@@ -4,7 +4,7 @@
 
 **02 · [F50 đỏ hồng](02-f50-do-hong/README.md)** Dũng đã duyệt hai lựa chọn giọng để chuyển sang Messi.
 
-**03 · [Messi bạc](03-messi-bac/README.md)** là đôi Messi đầu tiên, đã có hai bản xem thử. Các đôi 04–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
+**03 · [Messi bạc](03-messi-bac/README.md)** đang chờ Dũng duyệt V2 với đủ hai câu giới thiệu sản phẩm. Các đôi 04–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
@@ -21,7 +21,9 @@
 
 ## Hướng dựng đề xuất
 
-Giữ cảm giác Dũng đang cho người xem thử giày tại chỗ. **Nói đến đâu, cho thấy đến đó.** Khung dọc 9:16, khoảng 17–21 giây, ưu tiên câu trọn ý.
+Giữ cảm giác Dũng đang cho người xem thử giày tại chỗ. **Nói đến đâu, cho thấy đến đó.** Khung dọc 9:16. Dũng ưu tiên nói trọn ý, để thời lượng theo nội dung. Giữ nhịp nghỉ tự nhiên giữa hai đặc tính và trước câu đặt hàng.
+
+**Thoại chung Messi sau góp ý bản bạc.** Khi mở từng project 04–08, đối chiếu lại lời nháp với [hai câu đầy đủ trong bản bạc V2](03-messi-bac/README.md#thoại-v2) trước khi duyệt. Giữ ý da microfiber và lưỡi gà ngang giúp ôm chân, cùng ý đế đàn hồi và đinh dăm phân bổ đều giúp bám sân. Các bản nháp cũ còn thiếu một trong hai ý hoặc dừng sớm ở “phân bổ đều”.
 
 - **Mở** ngay khi thấy mặt và giày. Giữ ánh mắt và giọng thật. Với câu dài, có thể chuyển sang cận khi Dũng đã gọi tên mẫu rồi để giọng chạy tiếp.
 - **Giữa** dùng tiếng trên cảnh tay và chân. Mỗi động tác khoảng 1–2 giây, giữ thêm một nhịp để thấy đế trở lại dáng cũ. Cắt thẳng lúc xoay giày, bẻ đế hoặc chạm sàn. Với các câu thu riêng, bỏ hình Dũng nhìn xuống mic.
