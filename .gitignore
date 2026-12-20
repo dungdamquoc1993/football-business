@@ -95,3 +95,7 @@ yeubongdashop-runtime/
 *.[wW][eE][bB][mM]
 *.[mM][4][vV]
 *.[mM][kK][vV]
+
+# Raw product footage stays on this machine, including sidecars.
+/source-8video/
+/marketing/video/2026-12-20/*/source/
