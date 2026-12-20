@@ -1,13 +1,13 @@
 # 03 · XStars Nemeziz Messi 19 TF · Bạc sọc đen
 
-**V2 chờ Dũng duyệt.** Hai bản cùng hình, nhạc và lời. Mỗi bản dài 21,67 giây, 650 khung hình, dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
+**Dũng đã duyệt V2.** Hai bản cùng hình, nhạc và lời. Mỗi bản dài 21,67 giây, 650 khung hình, dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
 
 | Xem tại máy | Giọng Dũng |
 |---|---|
 | [V2B · Trầm nhẹ](Messi-bac-V2B.mp4) | Hạ riêng giọng khoảng 0,81 bán âm, giữ nhịp nói. |
 | [V2A · Tự nhiên](Messi-bac-V2A.mp4) | Giữ cao độ gốc. |
 
-Bản đầu 16,67 giây dùng câu ngắn về da và dừng câu đế ở “phân bổ đều”. Dũng muốn nghe đủ thiết kế, tác dụng và cách giày ôm chân. V2 dành thêm 5 giây cho hai ý này và các khoảng nghỉ. Các bản đầu [A](Messi-bac-A.mp4) và [B](Messi-bac-B.mp4) vẫn còn để đối chiếu.
+Bản đầu 16,67 giây dùng câu ngắn về da và dừng câu đế ở “phân bổ đều”. Dũng muốn nghe đủ thiết kế, tác dụng và cách giày ôm chân. V2 dành thêm 5 giây cho hai ý này và các khoảng nghỉ. Đã xoá hai bản đầu theo yêu cầu của Dũng.
 
 ## Thoại V2
 
