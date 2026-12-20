@@ -141,3 +141,11 @@ Không cần ghi thay đổi. Dũng đang cân nhắc ROI 2,5 cho Product GMV Ma
 ngân sách 1 triệu. Chưa chốt hoặc áp dụng. [Điều kiện bảo vệ ROI](https://ads.tiktok.com/resources/help/article/about-roi-protection-for-gmv-max-campaigns?lang=en)
 yêu cầu trên 20 đơn SKU hợp lệ/ngày, loại trừ ngày tự tăng ROI, bù bằng
 tín dụng quảng cáo. Không tính khoản này vào dự toán.
+
+### Dũng bổ sung về phân phối TikTok chiều 20/12
+
+Dũng cho biết ban đầu đặt ROI 7,2 rồi hạ sau khi được tư vấn mức cao có
+thể khó phân phối. Chưa có số chi tách theo từng mức. Dũng đang nghiêng
+về khoảng 600.000đ/ngày, lo ROI 3,0 hạn chế phân phối. Phương án thảo luận
+là thử ROI 2,5 với 600.000đ/ngày, giữ trần thử thêm 1 triệu đồng. Chưa
+chốt trần, chưa đổi cấu hình hay cấp tiền.
