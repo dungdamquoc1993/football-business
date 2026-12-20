@@ -130,3 +130,12 @@ cho các màu của cùng mẫu và thay hook giữa các video.
 cảnh tổng thể, mặt bên, đế, lên chân khoảng 3–5 giây/cảnh. Dựng clip ngắn khoảng
 20–30 giây, tận dụng cùng thiết lập máy và ánh sáng. Các màu Vapor và Bata xem
 sau lượt đầu. Chưa có footage hay video hoàn tất cho đợt này.
+
+### Giá TikTok Shop ngày 20/12/2026
+
+Ảnh Seller Center Dũng gửi cho thấy cả sáu dòng khuyến mãi Live. Giá deal
+Tiempo 8 và Vapor 16 là 398.000đ, Vapor 17 và F50 298.000đ, Messi 19
+238.000đ, Bata vải ráp TF 168.000đ. Chỉ áp dụng TikTok, giữ riêng giá Messenger.
+Đối chiếu Admin lúc 15h28 giờ Việt Nam thấy tồn TikTok trên ảnh vượt tồn sổ
+ở Vapor 16, Messi và F50. Bata ráp hiển thị 1 đôi. Cần rà từng SKU và hàng
+đã giữ trước khi mở bán thêm. Chưa sửa tồn hoặc bật lại GMV Max.
