@@ -27,6 +27,10 @@
 | [07 · Nemeziz Messi · Xanh than bạc sọc cam](07-messi-xanh-than/README.md) | 3369–3371 | 3337–3343 | 3372 | 3381–3384 |
 | [08 · Nemeziz Messi · Trắng hồng](08-messi-trang-hong/README.md) | 3351–3357 | 3337–3343 | 3376 | Dùng cận cảnh thay thế |
 
+## Bộ đăng TikTok ngày 20/12
+
+Đã chép 01–07 ra Desktop, mỗi thư mục gồm một MP4 và `tiktok.md` với hai mục Description và Hashtags. Dùng bản B để đồng nhất với `F50-xanh-la-v2b.mp4` trong ảnh Dũng gửi, trong đó 01, 03 và 05 dùng V2B. Đây là lựa chọn khi đóng gói. Chưa ghi nhận Dũng chốt giọng cho cả đợt hoặc đã đăng bài. Mẫu 08 chờ duyệt.
+
 ## Hướng dựng đề xuất
 
 Giữ cảm giác Dũng đang cho người xem thử giày tại chỗ. **Nói đến đâu, cho thấy đến đó.** Khung dọc 9:16. Dũng ưu tiên nói trọn ý, để thời lượng theo nội dung. Giữ nhịp nghỉ tự nhiên giữa hai đặc tính và trước câu đặt hàng.
