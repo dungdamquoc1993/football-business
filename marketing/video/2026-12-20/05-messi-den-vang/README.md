@@ -21,7 +21,7 @@ Mốc tính bằng giây. Cột đầu gồm cả nhịp nghỉ trước câu k�
 
 ## Nhịp dựng
 
-- **Mở V2** dùng một lượt nói liền mạch trong 3364. Dũng thấy câu mở V1 bị cụt. V2 giữ hình Dũng cầm giày 2,13 giây đến hết “màu đen đồng này”, giữ tiếng đến hết “anh em nhá” rồi nghỉ một nhịp trước phần da. Tiêu đề chỉ ghi mẫu giày. “Đen đồng” là cách Dũng gọi phối màu “Đen vàng sọc cam” trong bản quay. Hai bản A/B cũ còn trên máy để so sánh.
+- **Mở V2** dùng một lượt nói liền mạch trong 3364. Dũng thấy câu mở V1 bị cụt. V2 giữ hình Dũng cầm giày 2,13 giây đến hết “màu đen đồng này”, giữ tiếng đến hết “anh em nhá” rồi nghỉ một nhịp trước phần da. Tiêu đề chỉ ghi mẫu giày. “Đen đồng” là cách Dũng gọi phối màu “Đen vàng sọc cam” trong bản quay. Khi giao bộ TikTok ngày 20/12, thư mục này chỉ còn V2A và V2B.
 - **Thân giày** giữ đủ ý như [bản bạc V2](../03-messi-bac/README.md#thoại-v2). Cận tay ấn da rồi mở lưỡi gà trong 3375. Chữ “Lưỡi gà ngang” diễn giải “lưỡi gà đặc biệt” trong tiếng gốc. Nối phần cảm giác bóng của 3339 khi Dũng xoay chân trong 3387. Giảm tốc độ riêng đoạn thoại này khoảng 8% để khớp nhịp với câu trước.
 - **Đế giày** từ tay gập và thả đế sang ngón tay chỉ dọc dàn đinh, rồi nối màu vàng với cảnh nhấc gót và tiếp đất. Cảm giác bóng và độ bám là nhận xét của Dũng trong bản quay.
 - **Chốt** trở lại đúng take 3365 khi Dũng xoay hông giày và mời đặt. Hạ nhạc, giữ nụ cười sau câu cuối.

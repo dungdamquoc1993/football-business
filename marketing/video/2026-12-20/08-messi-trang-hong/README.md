@@ -1,6 +1,6 @@
 # 08 · XStars Nemeziz Messi 19 TF · Trắng hồng
 
-**Bản xem thử, chờ Dũng duyệt.** Hai bản cùng hình và nhạc, dài 27,27 giây, khung dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
+**Đã giao cả A và B để Dũng chọn khi đăng.** Hai bản cùng hình và nhạc, dài 27,27 giây, khung dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
 
 | Xem trên máy Dũng | Giọng |
 |---|---|

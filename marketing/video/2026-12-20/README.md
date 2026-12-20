@@ -14,7 +14,7 @@
 
 **07 · [Messi xanh than bạc sọc cam](07-messi-xanh-than/README.md)** đã được Dũng duyệt để chuyển sang đôi cuối.
 
-**08 · [Messi trắng hồng](08-messi-trang-hong/README.md)** đã có A và B, chờ Dũng duyệt. Dùng cảnh tay bẻ và thả đế hồng, cận đinh dăm và câu về cảm giác bóng. Toàn bộ phần giữa dùng đúng hình 3376 vì đôi này thiếu cảnh lên chân.
+**08 · [Messi trắng hồng](08-messi-trang-hong/README.md)** đã giao cả A và B để Dũng chọn khi đăng. Dùng cảnh tay bẻ và thả đế hồng, cận đinh dăm và câu về cảm giác bóng. Toàn bộ phần giữa dùng đúng hình 3376 vì đôi này thiếu cảnh lên chân.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
@@ -29,7 +29,11 @@
 
 ## Bộ đăng TikTok ngày 20/12
 
-Đã chép 01–07 ra Desktop, mỗi thư mục gồm một MP4 và `tiktok.md` với hai mục Description và Hashtags. Dùng bản B để đồng nhất với `F50-xanh-la-v2b.mp4` trong ảnh Dũng gửi, trong đó 01, 03 và 05 dùng V2B. Đây là lựa chọn khi đóng gói. Chưa ghi nhận Dũng chốt giọng cho cả đợt hoặc đã đăng bài. Mẫu 08 chờ duyệt.
+Dũng muốn tự chọn bản trước khi đăng. Đã giao đủ 17 MP4 hiện có trong 8 thư mục tại `Desktop/TikTok 20-12-2026`. Mỗi mẫu có một file `tiktok.md` dùng chung cho các bản dựng, tách Description và Hashtags.
+
+- A là giọng tự nhiên, B là giọng trầm nhẹ. Mẫu 01, 03 và 05 dùng ký hiệu V2A và V2B.
+- Mẫu 01 có thêm V1 để đối chiếu âm thanh. Mẫu 03 và 05 chỉ còn hai bản V2 trong thư mục dự án.
+- Chưa ghi nhận bản Dũng chọn đăng hoặc kết quả đăng bài.
 
 ## Hướng dựng đề xuất
 
