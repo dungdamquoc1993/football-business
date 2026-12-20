@@ -113,3 +113,14 @@ Chưa tách đơn tự nhiên, hoàn, phí sàn hay hiệu quả video mới. Đ
 Tiempo đỏ đen, trắng vàng và Vapor 17 trên Facebook (220.000đ/ngày),
 thử thêm tối đa 300.000đ TikTok sau kiểm tra tiền còn lại mỗi đơn.
 Chưa có quyết định tăng hạn mức hay sửa ads.
+
+### Rà lại từng nhóm lúc 15h08 ngày 20/12 (giờ Việt Nam)
+
+Dũng cân nhắc tắt Vapor 17. SaleNote thu thập tới 17h22 ngày 19/12,
+ba đơn Vapor 17 thấy trong kỳ đều chốt ngày 16. Meta ghi thêm một lượt
+mua ngày 18, chưa xác minh sản phẩm. Đề xuất mới giữ hai nhóm Tiempo
+đỏ đen và trắng vàng 160.000đ/ngày, tạm dừng Vapor 17, xanh chanh,
+04 và 08. Nhóm 09 tách bài đế đỏ đã chi 74.605đ cho 11 hội thoại,
+0 lượt mua Meta, khỏi bài gom màu có lượt mua ngày 19. Đề xuất dừng
+bài đế đỏ, chỉ giữ bài gom nếu xác nhận có đơn đủ bù chi phí.
+Chưa sửa quảng cáo.
