@@ -1,6 +1,6 @@
 # 05 · XStars Nemeziz Messi 19 TF · Đen vàng sọc cam
 
-**V2 xem thử, chờ Dũng duyệt.** Hai bản dài 24,77 giây, cùng 743 khung hình dọc 1080 × 1920, 30 fps, cùng nhạc và lời. Câu chốt dùng cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
+**Dũng đã duyệt V2.** Hai bản dài 24,77 giây, cùng 743 khung hình dọc 1080 × 1920, 30 fps, cùng nhạc và lời. Câu chốt dùng cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
 
 | Xem trên máy Dũng | Giọng |
 |---|---|
