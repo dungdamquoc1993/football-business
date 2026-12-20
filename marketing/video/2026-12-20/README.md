@@ -8,7 +8,7 @@
 
 **04 · [Messi trắng đỏ](04-messi-trang-do/README.md)** Dũng đã đồng ý chuyển sang đôi tiếp theo.
 
-**05 · [Messi đen vàng sọc cam](05-messi-den-vang/README.md)** đã có hai bản xem thử A và B, chờ Dũng duyệt. Các đôi 06–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
+**05 · [Messi đen vàng sọc cam](05-messi-den-vang/README.md)** có V2A và V2B với lời mở liền mạch, chờ Dũng duyệt. Các đôi 06–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ Giữ cảm giác Dũng đang cho người xem thử giày tại chỗ. **Nói �
 
 **Thoại chung Messi sau góp ý bản bạc.** Khi mở từng project 06–08, đối chiếu lại lời nháp với [hai câu đầy đủ trong bản bạc V2](03-messi-bac/README.md#thoại-v2) trước khi duyệt. Giữ ý da microfiber và lưỡi gà ngang giúp ôm chân, cùng ý đế đàn hồi và đinh dăm phân bổ đều giúp bám sân. Các bản nháp cũ còn thiếu một trong hai ý hoặc dừng sớm ở “phân bổ đều”.
 
-- **Mở** ngay khi thấy mặt và giày. Giữ ánh mắt và giọng thật. Với câu dài, có thể chuyển sang cận khi Dũng đã gọi tên mẫu rồi để giọng chạy tiếp.
+- **Mở** ngay khi thấy mặt và giày. Giữ ánh mắt và giọng thật. Ưu tiên một take nói trọn câu mở. Giữ mặt đến hết cụm giới thiệu mẫu, rồi chuyển sang cận và để giọng chạy tiếp.
 - **Giữa** dùng tiếng trên cảnh tay và chân. Mỗi động tác khoảng 1–2 giây, giữ thêm một nhịp để thấy đế trở lại dáng cũ. Cắt thẳng lúc xoay giày, bẻ đế hoặc chạm sàn. Với các câu thu riêng, bỏ hình Dũng nhìn xuống mic.
 - **Kết** trở lại đúng take có mặt, đồng bộ môi tới hết lời mời bấm giỏ. Giữ khoảng 0,3 giây cho nụ cười. Các câu chốt giả định bài đăng có giỏ hàng.
 - **Âm thanh** thử nhạc không lời có bass gọn, trống nhẹ khoảng 104 BPM. Để vài chữ đầu nghe rõ trước khi nhạc vào, hạ nhạc dưới giọng và khi trở về mặt. Cân âm lượng các đoạn cận mic với hai đầu. Chọn một tiếng đế chạm sàn sạch, tránh lẫn tiếng người và tiếng xe. Không cần hiệu ứng ở mọi nhát cắt.
