@@ -1,6 +1,6 @@
 # 8 video giày đá bóng · 20/12/2026
 
-**Chờ duyệt từng video.** Mở tên đôi để xem lời đề xuất, mốc thoại và cảnh tương ứng. Chỉ dựng một đôi sau khi Dũng duyệt thoại và hướng dựng của đôi đó. Đề xuất bắt đầu với **01, F50 xanh lá** vì phần bóp mũi, bẻ đế và nhún chân đều khớp lời. Xem bản đầu rồi mới quyết định nhịp cho các đôi sau.
+**01 · F50 xanh lá đã có [bản dựng V1 tại máy](01-f50-xanh-la/F50-xanh-la-v1.mp4), chờ Dũng xem.** Các đôi 02–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
