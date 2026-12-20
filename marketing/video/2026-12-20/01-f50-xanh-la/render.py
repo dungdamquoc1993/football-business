@@ -70,6 +70,11 @@ def sound(tmp):
                   "highpass=f=85,equalizer=f=340:t=q:w=1:g=-1.8,equalizer=f=3300:t=q:w=1:g=1.3,"
                   "acompressor=threshold=0.105:ratio=2.5:attack=7:release=105:makeup=1.4")
     bed = score(SR, len(dlg))
+    add_effects(bed)
+    master(tmp, speech[:, None]+bed)
+
+
+def add_effects(bed):
     # Isolate the impacts, filtering out the sustained street noise above them.
     floor = mono(FEET, "-af", "highpass=f=70,lowpass=f=550:p=2,lowpass=f=700:p=2")
     for frame, start in [(48, 76/30), (325, 8.5), (377, 407/30)]:
@@ -84,7 +89,10 @@ def sound(tmp):
     for frame, gain in [(118, .032), (304, .025)]:
         i = frame*SR//FPS - abs(swish).argmax()
         bed[i:i+len(swish)] += (gain*swish/abs(swish).max())[:, None]
-    save(tmp/"mix.wav", speech[:, None]+bed)
+
+
+def master(tmp, samples):
+    save(tmp/"mix.wav", samples)
     # Two passes, one constant gain for the whole mix.
     norm = "loudnorm=I=-15:TP=-1.6:LRA=8"
     log = sp.run(["ffmpeg", "-i", str(tmp/"mix.wav"), "-af", norm+":print_format=json",
