@@ -97,3 +97,19 @@ phân phối `PENDING_REVIEW`, chưa có Insights trả về hôm nay. Nhóm
 giữ ngân sách 60.000đ/ngày, cả Noel 180.000đ/ngày. Tổng ngân sách ngày đang bật
 trên tài khoản chính trước/sau đều 480.000đ. Đã lưu và đọc lại liên kết bài,
 creative và ad trong Admin (version 1). [Snapshot triển khai](2026-12-19-bata-de-do.json).
+
+## So với TikTok Shop ngày 20/12/2026
+
+Kiểm tra 15h02–15h05 giờ Việt Nam. Meta Insights v24.0 tài khoản chính,
+ngân sách Messenger đang bật 480.000đ/ngày. Theo ngày 16–20/12, chi tiêu
+chưa cộng thuế/phí lần lượt 870.431, 1.066.789, 981.107, 442.609, 267.440đ,
+hội thoại 80, 87, 68, 44, 24 và omni_purchase 10, 13, 7, 5, 0.
+Ngày 20 chưa hết, sổ Admin chưa có dữ liệu ngày này, số Meta có thể cập nhật trễ.
+
+Dũng báo vừa đăng loạt video TikTok. Seller Center > Shop ads, kỳ hiển thị
+13–20/12, GMV Max ngày 16/12 đã hết hạn mức, ngừng phân phối. Tổng chi
+1.000.000đ, 14 SKU orders, gross revenue 5.381.414đ, ROI hiển thị 5,38.
+Chưa tách đơn tự nhiên, hoàn, phí sàn hay hiệu quả video mới. Đề xuất giữ
+Tiempo đỏ đen, trắng vàng và Vapor 17 trên Facebook (220.000đ/ngày),
+thử thêm tối đa 300.000đ TikTok sau kiểm tra tiền còn lại mỗi đơn.
+Chưa có quyết định tăng hạn mức hay sửa ads.
