@@ -1,6 +1,6 @@
 # 08 · Nemeziz Messi · Trắng hồng
 
-**Thiếu cảnh lên chân. Thoại nháp, chờ Dũng duyệt.** [Hướng dựng và nguồn của cả bộ](../README.md)
+**Dũng đã đồng ý dựng không có cảnh lên chân. Thoại nháp, chờ duyệt.** [Hướng dựng và nguồn của cả bộ](../README.md)
 
 Mở và chốt giữ hình Dũng cầm giày. Giữa video chỉ lấy tiếng của các câu dưới đây, phủ hình đúng màu. Mốc tính bằng giây trong file gốc.
 
@@ -13,7 +13,11 @@ Mở và chốt giữ hình Dũng cầm giày. Giữa video chỉ lấy tiếng 
 
 **Cảnh để tìm khi dựng**
 
-3376 · 31–36 giây, ấn thân trắng vân hồng. 6–9 giây, lật đế hồng. Dự kiến nối sang cảnh chân ở nửa sau câu đinh dăm. **Chờ đúng đôi trắng hồng** để đủ ba góc. Nếu Dũng duyệt riêng bản thiếu góc chân, nối bằng cận gót và hông 37–40 giây. Không lấy chân đôi khác.
+Dùng riêng `IMG_3376.MOV` cho phần giữa. Không lấy cảnh chân của màu khác. Không thêm tiếng bước chân. Chọn điểm cắt theo động tác tay.
+
+- Từ tên mẫu, cho thấy hông trắng sọc hồng bắt sáng ở 1–4 giây. Chuyển sang miết mũi ở 31–35 giây khi nói “siêu mềm”.
+- Đến câu đế, lấy cú xoay từ thân sang đáy hồng ở 6–8 giây. Nối theo đường zíc zắc đen sang cận toàn đế ở 24–28 giây, đúng lúc ngón tay chỉ các cụm đinh.
+- Nhả một nhịp cho góc nghiêng gót và thân 37–39 giây, rồi trở về mặt Dũng chốt giỏ. Nếu cần rút, ưu tiên giữ cú xoay và cận đinh.
 
 **Vì sao chọn**
 

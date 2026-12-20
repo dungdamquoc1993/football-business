@@ -1,6 +1,6 @@
 # 02 · Winbro F50 Hyperfast TF · Đỏ hồng sọc đen
 
-**Bản xem thử, chờ Dũng duyệt.** Hai bản dùng cùng hình và lời, dài 19 giây, dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài TikTok có gắn giỏ hàng. [Quay lại danh sách 8 đôi](../README.md).
+**Dũng đã duyệt để chuyển sang Messi.** Chưa chốt riêng A hay B. Hai bản dùng cùng hình và lời, dài 19 giây, dọc 1080 × 1920, 30 fps. Câu chốt dành cho bài TikTok có gắn giỏ hàng. [Quay lại danh sách 8 đôi](../README.md).
 
 | Video tại máy | Giọng Dũng |
 |---|---|

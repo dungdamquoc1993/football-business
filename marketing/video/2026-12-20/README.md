@@ -2,7 +2,9 @@
 
 **01 · [F50 xanh lá](01-f50-xanh-la/README.md)** đã được Dũng duyệt để chuẩn bị đăng TikTok. Chưa ghi nhận bản nào được đăng.
 
-**02 · [F50 đỏ hồng](02-f50-do-hong/README.md)** đã có hai bản xem thử A và B, chờ Dũng xem. Các đôi 03–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
+**02 · [F50 đỏ hồng](02-f50-do-hong/README.md)** Dũng đã duyệt hai lựa chọn giọng để chuyển sang Messi.
+
+**03 · [Messi bạc](03-messi-bac/README.md)** là đôi Messi đầu tiên, đã có hai bản xem thử. Các đôi 04–08 mới có lời nháp và cảnh đề xuất. Duyệt thoại và hướng dựng từng đôi trước khi làm tiếp.
 
 | Project | Mặt và các take riêng | Tiếng dùng chung | POV | Lên chân |
 |---|---|---|---|---|
@@ -13,9 +15,9 @@
 | [05 · Nemeziz Messi · Đen vàng sọc cam](05-messi-den-vang/README.md) | 3360–3365 | 3337–3343 | 3375 | 3387 |
 | [06 · Nemeziz Messi · Xanh biển trắng](06-messi-xanh-bien/README.md) | 3366–3368 | 3337–3343 | 3373 | 3386 |
 | [07 · Nemeziz Messi · Xanh than bạc sọc cam](07-messi-xanh-than/README.md) | 3369–3371 | 3337–3343 | 3372 | 3381–3384 |
-| [08 · Nemeziz Messi · Trắng hồng](08-messi-trang-hong/README.md) | 3351–3357 | 3337–3343 | 3376 | Thiếu |
+| [08 · Nemeziz Messi · Trắng hồng](08-messi-trang-hong/README.md) | 3351–3357 | 3337–3343 | 3376 | Dùng cận cảnh thay thế |
 
-**08 còn thiếu cảnh lên chân.** Cả bốn file 3381–3384 đều là xanh than bạc. Giữ 08 ở cuối để chờ cảnh trắng hồng. Có thể quay thêm một lượt dọc 6–8 giây, tất trắng, cùng nền sàn, bước ngang vào hình, nhún hai nhịp rồi xoay mũi về máy.
+**08 · [Messi trắng hồng](08-messi-trang-hong/README.md)** không có cảnh lên chân. Dũng đã yêu cầu dựng với nguồn hiện có. Thay góc chân bằng cú lật đế hồng, cận đinh dăm và góc nghiêng đúng đôi từ 3376. Không chờ quay bổ sung.
 
 ## Hướng dựng đề xuất
 
