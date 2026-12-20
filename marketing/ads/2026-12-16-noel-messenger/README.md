@@ -131,3 +131,13 @@ Meta Insights nhóm Messenger từ 08–20/12, xanh chanh 980.269đ, 126 hội
 thoại, 11 lượt mua Meta. Trắng vàng 988.978đ, 71 và 11. Đỏ đen 976.104đ,
 91 và 22. Riêng 17–20/12 xanh chanh 260.527đ, 33 hội thoại, 0 lượt mua.
 Đề xuất tạm dừng, xem lại nếu có đơn chốt muộn. Chưa chỉnh ads.
+
+### Chốt Facebook 160.000đ/ngày ngày 20/12
+
+Dũng chọn giảm còn 160.000đ/ngày. Lúc 15h15 giờ Việt Nam Meta tài khoản chính
+đã có đúng hai nhóm Messenger ACTIVE, Tiempo đỏ đen và trắng vàng, mỗi nhóm
+80.000đ/ngày, không có ngày kết thúc. Các nhóm PPE cũ đã hết lịch 07/12.
+Không cần ghi thay đổi. Dũng đang cân nhắc ROI 2,5 cho Product GMV Max và
+ngân sách 1 triệu. Chưa chốt hoặc áp dụng. [Điều kiện bảo vệ ROI](https://ads.tiktok.com/resources/help/article/about-roi-protection-for-gmv-max-campaigns?lang=en)
+yêu cầu trên 20 đơn SKU hợp lệ/ngày, loại trừ ngày tự tăng ROI, bù bằng
+tín dụng quảng cáo. Không tính khoản này vào dự toán.
