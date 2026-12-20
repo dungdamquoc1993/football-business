@@ -124,3 +124,10 @@ mua ngày 18, chưa xác minh sản phẩm. Đề xuất mới giữ hai nhóm T
 0 lượt mua Meta, khỏi bài gom màu có lượt mua ngày 19. Đề xuất dừng
 bài đế đỏ, chỉ giữ bài gom nếu xác nhận có đơn đủ bù chi phí.
 Chưa sửa quảng cáo.
+
+### Tiempo xanh chanh, 15h10 ngày 20/12 giờ Việt Nam
+
+Meta Insights nhóm Messenger từ 08–20/12, xanh chanh 980.269đ, 126 hội
+thoại, 11 lượt mua Meta. Trắng vàng 988.978đ, 71 và 11. Đỏ đen 976.104đ,
+91 và 22. Riêng 17–20/12 xanh chanh 260.527đ, 33 hội thoại, 0 lượt mua.
+Đề xuất tạm dừng, xem lại nếu có đơn chốt muộn. Chưa chỉnh ads.
