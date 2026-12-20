@@ -1,6 +1,6 @@
 # 06 · XStars Nemeziz Messi 19 TF · Xanh biển trắng
 
-**Bản xem thử, chờ Dũng duyệt.** Hai bản cùng hình và nhạc, dài 26,40 giây, khung dọc 1080 × 1920, 30 fps. Lời chốt dùng cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
+**Dũng đã duyệt để chuyển sang đôi tiếp theo.** Hai bản cùng hình và nhạc, dài 26,40 giây, khung dọc 1080 × 1920, 30 fps. Lời chốt dùng cho bài có giỏ hàng. [Danh sách 8 đôi](../README.md).
 
 | Xem trên máy Dũng | Giọng |
 |---|---|
