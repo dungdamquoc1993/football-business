@@ -146,6 +146,16 @@ có thể nhận đơn mới theo các nguồn đã biết. CSV 24 phối cập 
 trắng sọc đỏ hết size 41; Messi bạc sọc đen size 39 còn một đôi cần kiểm;
 Messi trắng đỏ size 43 còn hai đôi. Chưa có xác nhận re-upload bản này.
 
+Lượt rà 22/12 khoảng 08:43 sau khi ghi hàng hoàn và xuất TikTok: 208 đôi
+tồn thực, 1 đôi Messi xanh bạc sọc đen size 43 giữ theo hẹn, còn 207 đôi
+có thể nhận đơn mới theo các nguồn đã biết. SuperAI có 11 kiện đang vận
+chuyển đều đã xuất kho, không có kiện chờ lấy hàng hoặc create đang xếp hàng.
+Tám create cũ còn unknown đã đối chiếu ở lượt 19/12. CSV cập nhật 10 phối,
+gồm Tiempo xanh nhạt trắng móc chanh hết 45; Messi xanh than bạc sọc cam hết
+40; Bata ráp đế sọc đỏ đế đỏ hết 41 và 42; Bata đế bệt sọc xanh hết 40,
+sọc đỏ có lại 40 và hết 42. Các size chỉ còn một đôi cần shop kiểm trước
+khi nhận đặt. Giữ 24 ID và giá đã chốt. Chờ Dũng re-upload CSV và xác nhận.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
