@@ -233,3 +233,21 @@ Chỉ thêm JSON khi cần danh sách ID hoặc dữ liệu có cấu trúc đ�
 snapshot có thời điểm, không thay trạng thái live. Tránh chép lại cùng kết luận
 ở nhiều file. Payload, script, log và bản đọc trung gian dùng `.work/<việc>/`;
 lưu outcome/ID cần thiết vào hồ sơ rồi dọn file tạm theo quy ước chung.
+
+## Rà Tiempo 8 ngày 22/12/2026 khoảng 17h03 VN
+
+Meta v24.0 camp 120255133406070057 ACTIVE, cả bốn nhóm PAUSED. Messenger
+còn Noel Bata ráp TF 60k/ngày. Insights 08–22/12 đến lúc đọc, chi trước
+phí / hội thoại / omni_purchase, không phải tiền về.
+
+| Màu | Ảnh V4 | Reel AI |
+|---|---|---|
+| Đỏ đen |689899/75/17|350327/17/5|
+| Trắng vàng |369223/26/5|682873/49/7|
+| Xanh bạc |308994/13/2|588921/33/3|
+| Xanh chanh |95705/7/0|1020259/133/11|
+
+17–22/12 xanh chanh 396222/47/0. Admin chỉ khớp 2 đơn toàn kỳ,
+chi lưu thiếu. Dũng muốn chậm lại để thu vốn, nghiêng về TikTok 300k/ngày
+và hỏi về FB 300k. Đề xuất thử Tiempo 120k/ngày gồm ảnh đỏ đen 60k
+và nhóm video Hồ Thành Công 60k. Chưa chốt, chưa đăng hoặc sửa ads.
