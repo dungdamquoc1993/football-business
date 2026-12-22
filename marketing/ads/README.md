@@ -251,3 +251,9 @@ phí / hội thoại / omni_purchase, không phải tiền về.
 chi lưu thiếu. Dũng muốn chậm lại để thu vốn, nghiêng về TikTok 300k/ngày
 và hỏi về FB 300k. Đề xuất thử Tiempo 120k/ngày gồm ảnh đỏ đen 60k
 và nhóm video Hồ Thành Công 60k. Chưa chốt, chưa đăng hoặc sửa ads.
+
+## Campaign Messenger Tiempo 8 và Bata ngày 22/12/2026
+
+Dũng chốt chuyển sang campaign mới 180.000đ/ngày với ba nhóm 60.000đ,
+gồm một ảnh Tiempo đỏ đen, bốn Reel Hồ Thành Công và một quảng cáo gom
+bốn mẫu Bata còn hàng. [Hồ sơ triển khai](2026-12-22-tiempo-bata-messenger/README.md).
