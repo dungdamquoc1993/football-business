@@ -139,3 +139,16 @@ Tiempo 8 và Vapor 16 là 398.000đ, Vapor 17 và F50 298.000đ, Messi 19
 Đối chiếu Admin lúc 15h28 giờ Việt Nam thấy tồn TikTok trên ảnh vượt tồn sổ
 ở Vapor 16, Messi và F50. Bata ráp hiển thị 1 đôi. Cần rà từng SKU và hàng
 đã giữ trước khi mở bán thêm. Chưa sửa tồn hoặc bật lại GMV Max.
+
+### Cấp tồn TikTok Shop ngày 22/12/2026
+
+Dũng chốt cấp ít nhất một đôi cho mỗi SKU còn bán được, chia thêm cho TikTok
+khi tồn nhiều (ví dụ tồn 5 đôi thì cấp 3), chỉ để hết hàng khi số còn bán
+được bằng 0. Đối chiếu tồn Admin và hàng đã chốt trước khi cấp.
+
+Đợt Bulk restock theo file 27 SKU tồn thấp ngày 22/12 đã cấp thêm một đôi
+cho từng SKU Tiempo đỏ trắng 38, Tiempo xanh dương móc bạc 38, Bata ráp đế
+sọc đỏ đế đỏ 39 và 43. Tiempo xanh nhạt móc chanh 45 có một đôi khóa theo
+đơn trên sàn, lượng khả dụng bằng 0. Ảnh Seller Center do Dũng cung cấp xác
+nhận `27 SKUs updated`. Đây là kết quả đợt nhập file tồn thấp, chưa phải lượt
+đối chiếu toàn bộ SKU đang mở bán trên TikTok.
