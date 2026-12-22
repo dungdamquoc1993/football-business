@@ -90,3 +90,16 @@ từ chối mức 20.000đ/nhóm vì ngân sách tối thiểu 25.975đ. Dũng c
   [Bản ghi cấu hình lúc bật](deployment.json).
 - Đã lưu tám ánh xạ bài Page–ad–ad set–campaign trong Admin. Bản dựng thử
   `120255104152480057` đã được chuyển sang `ARCHIVED` khi camp chính hoàn tất.
+
+## Thay nhóm Bata bằng bốn Reel Tiempo 8 ngày 22/12/2026
+
+Dũng xác nhận chạy bốn video Hồ Thành Công vừa đăng, chung 60.000đ/ngày, và tắt nhóm Bata ráp đế TF. Đã dùng lại campaign Messenger Tiempo 8 `120255133406070057`, tạo ad set `120255349997900057` với đích Messenger, tối ưu hội thoại, cùng đối tượng của nhóm Tiempo cũ và không đặt ngày kết thúc.
+
+| Màu | Bài gốc | Post ID | Creative ID | Ad ID |
+|---|---|---|---|---|
+| Đỏ đen | [Reel](https://www.facebook.com/reel/1635502798347779/) | `693218564214489_1492139303132010` | `2999290677113051` | `120255350004440057` |
+| Trắng vàng | [Reel](https://www.facebook.com/reel/1824224355296576/) | `693218564214489_1492139633131977` | `4697756943704384` | `120255350007230057` |
+| Xanh bạc | [Reel](https://www.facebook.com/reel/1656361439848580/) | `693218564214489_1492139943131946` | `1190827540301800` | `120255350007260057` |
+| Xanh chanh | [Reel](https://www.facebook.com/reel/1673458744256081/) | `693218564214489_1492140183131922` | `1050489721433347` | `120255350007240057` |
+
+Meta v24.0 lúc 17:17:43 giờ Việt Nam xác nhận nhóm mới ACTIVE, cả bốn ad cấu hình ACTIVE và phân phối IN_PROCESS. Nhóm Bata cũ `120255256973750057` đã PAUSED, nhóm Messenger còn chạy duy nhất có ngân sách 60.000đ/ngày. Bốn nhóm Tiempo cũ vẫn tạm dừng. Đã lưu ánh xạ bốn ads vào Admin, version 1.
