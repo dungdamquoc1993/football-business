@@ -171,7 +171,7 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 **Price**
 
 ```text
-Giá gốc 291.462đ/đôi. Giá Noel còn 243.275đ/đôi.
+Giá gốc 291.462đ/đôi. Giá Noel còn 190.000đ/đôi.
 ```
 
 ### Bạc, sọc đen

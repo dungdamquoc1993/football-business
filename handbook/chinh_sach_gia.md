@@ -59,11 +59,14 @@ Nếu có chỉ dẫn/ngoại lệ mới thì cập nhật tài liệu này trư
   cho năm dòng giảm trực tiếp. Giá gốc tiếp tục lưu trong Admin. Tiempo 8 và
   XStars Vapor Elite 17 dùng giá hiện hành.
 - Cộng tiền giày theo giá sau giảm trực tiếp hoặc giá hiện hành nếu mẫu chỉ có
-  một mức giá. Tính bậc theo số đôi giày cùng đơn, kể cả phối mẫu, màu hoặc size:
-  2 đôi giảm thêm 10%, 3 đôi 15%, từ 4 đôi 20%. Một đôi dùng đơn giá tương ứng.
-  Áp một bậc lên tổng tiền giày rồi làm tròn đến đồng gần nhất.
+  một mức giá. Tính ưu đãi theo số đôi giày cùng đơn, kể cả phối mẫu, màu hoặc size:
+  từ 2 đôi giảm 20%, thay các bậc 10/15/20% theo quyết định của Dũng ngày 23/12/2026.
+  Một đôi dùng đơn giá tương ứng. Áp mức giảm lên tổng tiền giày rồi làm tròn
+  đến đồng gần nhất.
+- **Messi 19 TF giá 190.000đ/đôi trên Messenger từ 23/12/2026**, hai đôi 304.000đ
+  (152.000đ/đôi). Giá gốc 291.462đ giữ trong Admin. TikTok giữ giá riêng.
 - Freeship đơn giày toàn quốc. Tất, túi và quà nằm ngoài số đôi và tổng tiền
-  giày được giảm. Trong đợt Noel tính đơn Bata theo bảng Noel và bậc chung.
+  giày được giảm. Trong đợt Noel tính đơn Bata theo bảng Noel và mức giảm chung.
   Giá đã cam kết cho đơn cũ cần được đối chiếu trước khi xác nhận với khách.
 
 ### Giá Bata — Dũng chốt 13/12/2026

@@ -19,7 +19,7 @@ Dũng phụ trách toàn bộ vận hành, agent hỗ trợ theo đầu việc �
 
 - [ ] Rà khách thêm một lượt, xử lý tin mới và cập nhật các việc còn chờ.
 - [ ] Chốt danh sách gửi hôm nay. Kiểm đủ thông tin khách, hàng thực có thể gửi, số lượng, giá và COD; thiếu gì xử lý trước khi tạo đơn.
-  Với đơn Noel, kiểm đơn giá từng đôi và một bậc giảm trên tổng tiền giày.
+  Với đơn Noel, kiểm đơn giá từng đôi và mức giảm 20% trên tổng tiền giày khi mua từ 2 đôi.
   [Cách tính giá Noel](chinh_sach_gia.md#noel-và-cuối-năm-2026--đơn-messenger).
 
 ### 17h–18h30 — Tạo đơn, đóng và gửi hàng

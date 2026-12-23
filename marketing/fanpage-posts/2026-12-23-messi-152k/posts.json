@@ -1,0 +1,199 @@
+{
+ "campaign": "Messi 190k, từ 2 đôi giảm 20%",
+ "prepared_at": "2026-12-23",
+ "desktop_handoff": "/Users/dung/Desktop/Messi-152k-dang-bai-23-12",
+ "posts": [
+  {
+   "content_key": "1-den-vang",
+   "catalog_id": "XS-MESSI-DEN-VANG-SOC-CAM",
+   "ad_group": "A",
+   "caption_file": "captions/1-den-vang.md",
+   "status": "ready_for_dung_to_post",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/01-mat-ngoai.png",
+     "sha256": "9a2bd319e8b223689659bb39b58d52f0e448ffeef51e45cb0e483a9d2ca330ce"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/02-doi-goc-cheo.png",
+     "sha256": "8b8140061f4061cd1ec7c6bc2d4c5f40fb70190aa48f6358987b354cc0d1612c"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/03-nhin-tu-tren.png",
+     "sha256": "d1879edec6e6726bce12bffd779e4a32dc7569ccd72c86b5510af71ec89957e4"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/04-doi-lo-de.png",
+     "sha256": "f15ea4d63f6e2c17fe7668ff25db995af02e75632bca06f8f50947dd482fd50b"
+    }
+   ]
+  },
+  {
+   "content_key": "2-trang-hong",
+   "catalog_id": "XS-MESSI-TRANG-HONG",
+   "ad_group": "A",
+   "caption_file": "captions/2-trang-hong.md",
+   "status": "ready_for_dung_to_post",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/01-mat-ngoai.png",
+     "sha256": "4e8c648bb42aa59ce133983493717eb9c78daafc148e014f81b4117e854f8931"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/02-doi-goc-cheo.png",
+     "sha256": "84481966b69b7c7f806c3f8ba37c1611143fff6cd5291d16505eadcf1f81a7ee"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/03-nhin-tu-tren.png",
+     "sha256": "d72773b249496daa2bbcd31ba1b32e922de8fd0057cead6abeb71352ece174f6"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/04-can-chat-lieu.png",
+     "sha256": "3842f5c87f58e5e5e21259dfd09c80bae45025ce3e25096f7e6846cca1d61597"
+    }
+   ]
+  },
+  {
+   "content_key": "3-bac",
+   "catalog_id": "XS-MESSI-BAC-SOC-DEN",
+   "ad_group": "A",
+   "caption_file": "captions/3-bac.md",
+   "status": "ready_for_dung_to_post",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/01-mat-ngoai.png",
+     "sha256": "6951e7bfb5cbf83d74e0fd8bc289059b38766856924d6e009cfffdc0a0bc76db"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/02-doi-goc-cheo.png",
+     "sha256": "ed099ccb7b0c11cf2ae46fbcf65894d889cfafcb9aef30f7264a71b180407343"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/03-nhin-tu-tren.png",
+     "sha256": "7c1487d4119be420623c66b37adb3708b50e720442e8d8af93c1241b28d3abf3"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/04-doi-lo-de.png",
+     "sha256": "60a1db10aa7928e2b7a54b2b7beb05437fdb4b4ce27720410f9a0e60647f4042"
+    }
+   ]
+  },
+  {
+   "content_key": "4-trang-do",
+   "catalog_id": "XS-MESSI-TRANG-DO",
+   "ad_group": "B",
+   "caption_file": "captions/4-trang-do.md",
+   "status": "ready_for_dung_to_post",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/01-mat-ngoai.png",
+     "sha256": "47f6475f96eebca42f7cebbe9b628a9f032023dc57d8673a4d00a002c489f265"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/02-doi-goc-cheo.png",
+     "sha256": "73264a380be2c3accd12d7096a940114808c83bcf0f35d14eaa0265c1bea4e47"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/03-nhin-tu-tren.png",
+     "sha256": "a2d38a5a9318722c9d5c5af747aa251de41df0ebe79ef293a52a083ccdbea4aa"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/04-doi-lo-de.png",
+     "sha256": "b72705ec75968eead4f845ca634eef0a51871b7af6fa53cfde6664a8300ba02a"
+    }
+   ]
+  },
+  {
+   "content_key": "5-xanh-bac",
+   "catalog_id": "XS-MESSI-XANH-BAC-SOC-DEN",
+   "ad_group": "B",
+   "caption_file": "captions/5-xanh-bac.md",
+   "status": "ready_for_dung_to_post",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/01-mat-ngoai.png",
+     "sha256": "d46b6ffd56c0ffc123b4bc5b63220ea679cc6df588f75907f6695f66f0e3924a"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/02-doi-goc-cheo.png",
+     "sha256": "43d1659b4a240b1dc962f3755238b6ba30ce4cf68321eb0b7c515d7ca51061cd"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/03-nhin-tu-tren.png",
+     "sha256": "baa8af5ee1ef8baa9f372733d95a57fc18021a2ace0f0c7aeb0eb72b791bd1fb"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/04-doi-lo-de.png",
+     "sha256": "2ed5faed2076ea94afb1e55fb4a3336a95352bb2488d340631b794f7c6f220d7"
+    }
+   ]
+  },
+  {
+   "content_key": "6-xanh-than",
+   "catalog_id": "XS-MESSI-XANH-THAN-BAC-SOC-CAM",
+   "ad_group": "B",
+   "caption_file": "captions/6-xanh-than.md",
+   "status": "ready_for_dung_to_post",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/01-mat-ngoai.png",
+     "sha256": "695253745c1fb9c4a89711439bfc5ca51082224eccac9a72f2b3c1733cdeba5a"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/02-doi-goc-cheo.png",
+     "sha256": "a0b0f33552ef129abd6488dcd146482954faaf5aa7b7f635dd0d424edfefecb2"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/03-nhin-tu-tren.png",
+     "sha256": "537d0e7e5df8ff0b3620841a7c877bc8f2ea98733a6d3907bb4f93fc438ce3fe"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/04-doi-lo-de.png",
+     "sha256": "ade97783d047169d6e834050882d895319fa58ab835315b6f14f5680e575b78b"
+    }
+   ]
+  }
+ ]
+}

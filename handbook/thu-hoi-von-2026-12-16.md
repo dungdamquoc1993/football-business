@@ -20,6 +20,19 @@ liên tục giữa bán lẻ và kỹ thuật làm mất đà ở công việc c
 - Tiếp tục xử lý đơn đã nhận, đổi/hoàn, hậu mãi và đối soát theo
   cam kết với khách.
 
+## Điều chỉnh ngày 23/12/2026
+
+- Messi 19 TF giảm từ 243.275đ xuống **190.000đ/đôi** trên Messenger.
+- Toàn shop: **mua từ 2 đôi giảm 20%** tổng tiền giày, thay ba bậc 10/15/20%.
+  Dũng thấy bậc cũ chưa đủ hấp dẫn để kéo đơn đôi.
+- Sổ Messi trước khi giảm: 10 đơn chốt từ 16–21/12 (một đơn đã hoàn), chưa ghi
+  đơn mới ngày 22–23/12, ads Messi đã tắt từ 19/12. Tồn 48 đôi, một đôi giữ
+  theo hẹn. Đơn 2 đôi Messi thu về khoảng 280.000đ sau ship và hộp, gần bằng
+  giá vốn, chưa trừ ads.
+- Bài đăng và kế hoạch ads: [Messi 152k](../marketing/fanpage-posts/2026-12-23-messi-152k/README.md).
+
+Hai bảng dưới đây là ưu đãi lúc mở đợt 16/12. Phần nào khác mục này thì theo mục này.
+
 ## Ưu đãi cuối năm Dũng chọn
 
 Mục tiêu là bán và xả phần lớn hàng tồn. Tính lần lượt hai mức giảm.
