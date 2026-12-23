@@ -8,10 +8,10 @@
    "catalog_id": "XS-MESSI-DEN-VANG-SOC-CAM",
    "ad_group": "A",
    "caption_file": "captions/1-den-vang.md",
-   "status": "ready_for_dung_to_post",
+   "status": "published_verified",
    "page_id": "693218564214489",
-   "post_id": null,
-   "permalink": null,
+   "post_id": "693218564214489_1493195949693012",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1493195949693012",
    "photos": [
     {
      "position": 1,
@@ -33,17 +33,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/04-doi-lo-de.png",
      "sha256": "f15ea4d63f6e2c17fe7668ff25db995af02e75632bca06f8f50947dd482fd50b"
     }
-   ]
+   ],
+   "verified_at": "2026-12-23T17:21:29+07:00"
   },
   {
    "content_key": "2-trang-hong",
    "catalog_id": "XS-MESSI-TRANG-HONG",
    "ad_group": "A",
    "caption_file": "captions/2-trang-hong.md",
-   "status": "ready_for_dung_to_post",
+   "status": "published_verified",
    "page_id": "693218564214489",
-   "post_id": null,
-   "permalink": null,
+   "post_id": "693218564214489_1493196886359585",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1493196886359585",
    "photos": [
     {
      "position": 1,
@@ -65,17 +66,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/04-can-chat-lieu.png",
      "sha256": "3842f5c87f58e5e5e21259dfd09c80bae45025ce3e25096f7e6846cca1d61597"
     }
-   ]
+   ],
+   "verified_at": "2026-12-23T17:21:29+07:00"
   },
   {
    "content_key": "3-bac",
    "catalog_id": "XS-MESSI-BAC-SOC-DEN",
    "ad_group": "A",
    "caption_file": "captions/3-bac.md",
-   "status": "ready_for_dung_to_post",
+   "status": "published_verified",
    "page_id": "693218564214489",
-   "post_id": null,
-   "permalink": null,
+   "post_id": "693218564214489_1493197543026186",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1493197543026186",
    "photos": [
     {
      "position": 1,
@@ -97,17 +99,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-messi/silver-v1/04-doi-lo-de.png",
      "sha256": "60a1db10aa7928e2b7a54b2b7beb05437fdb4b4ce27720410f9a0e60647f4042"
     }
-   ]
+   ],
+   "verified_at": "2026-12-23T17:21:29+07:00"
   },
   {
    "content_key": "4-trang-do",
    "catalog_id": "XS-MESSI-TRANG-DO",
    "ad_group": "B",
    "caption_file": "captions/4-trang-do.md",
-   "status": "ready_for_dung_to_post",
+   "status": "published_verified",
    "page_id": "693218564214489",
-   "post_id": null,
-   "permalink": null,
+   "post_id": "693218564214489_1493198393026101",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1493198393026101",
    "photos": [
     {
      "position": 1,
@@ -129,17 +132,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-messi/red-white-v1/04-doi-lo-de.png",
      "sha256": "b72705ec75968eead4f845ca634eef0a51871b7af6fa53cfde6664a8300ba02a"
     }
-   ]
+   ],
+   "verified_at": "2026-12-23T17:21:29+07:00"
   },
   {
    "content_key": "5-xanh-bac",
    "catalog_id": "XS-MESSI-XANH-BAC-SOC-DEN",
    "ad_group": "B",
    "caption_file": "captions/5-xanh-bac.md",
-   "status": "ready_for_dung_to_post",
+   "status": "published_verified",
    "page_id": "693218564214489",
-   "post_id": null,
-   "permalink": null,
+   "post_id": "693218564214489_1493199203026020",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1493199203026020",
    "photos": [
     {
      "position": 1,
@@ -161,17 +165,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-messi/sky-blue-v1/04-doi-lo-de.png",
      "sha256": "2ed5faed2076ea94afb1e55fb4a3336a95352bb2488d340631b794f7c6f220d7"
     }
-   ]
+   ],
+   "verified_at": "2026-12-23T17:21:29+07:00"
   },
   {
    "content_key": "6-xanh-than",
    "catalog_id": "XS-MESSI-XANH-THAN-BAC-SOC-CAM",
    "ad_group": "B",
    "caption_file": "captions/6-xanh-than.md",
-   "status": "ready_for_dung_to_post",
+   "status": "published_verified",
    "page_id": "693218564214489",
-   "post_id": null,
-   "permalink": null,
+   "post_id": "693218564214489_1493199863025954",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1493199863025954",
    "photos": [
     {
      "position": 1,
@@ -193,7 +198,8 @@
      "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/04-doi-lo-de.png",
      "sha256": "ade97783d047169d6e834050882d895319fa58ab835315b6f14f5680e575b78b"
     }
-   ]
+   ],
+   "verified_at": "2026-12-23T17:21:29+07:00"
   }
  ]
 }

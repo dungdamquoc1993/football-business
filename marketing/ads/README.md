@@ -257,3 +257,8 @@ và nhóm video Hồ Thành Công 60k. Chưa chốt, chưa đăng hoặc sửa a
 Dũng chốt chuyển sang campaign mới 180.000đ/ngày với ba nhóm 60.000đ,
 gồm một ảnh Tiempo đỏ đen, bốn Reel Hồ Thành Công và một quảng cáo gom
 bốn mẫu Bata còn hàng. [Hồ sơ triển khai](2026-12-22-tiempo-bata-messenger/README.md).
+
+## Campaign Messenger Messi 152k ngày 23/12/2026
+
+Dũng duyệt camp mới 120.000đ/ngày, nhóm A 90.000đ và nhóm B 30.000đ, mỗi màu
+một quảng cáo. [Hồ sơ, ID và mốc tắt](2026-12-23-messi-152k-messenger/README.md).
