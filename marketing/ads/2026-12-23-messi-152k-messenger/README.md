@@ -40,3 +40,14 @@ không tự tắt theo mốc.
 Trước khi bật, Admin có 47 đôi còn bán được, A 32 và B 15, đã trừ đôi xanh bạc
 43 đang giữ. Bốn Reel Tiempo đang chạy vẫn ghi ưu đãi cũ 10/15/20%. Giữ nguyên
 vì khách nhận mức tốt hơn và sửa bài đang chạy có thể làm quảng cáo duyệt lại.
+
+## Dừng camp và xoá bài — 24/12/2026
+
+Dũng tắt camp chiều 24/12, đọc lại Meta lúc 17:01 thấy `PAUSED`. Số Meta đọc lúc
+16:53, trước khi tắt: chi 104.518đ, 13 hội thoại, 8.040đ/hội thoại, 0 đơn, 2/13 khách
+nhắn từ 2 tin. Bài màu bạc mang về 10/13 hội thoại nhưng hết size 41. Sáu bài Page
+đã xoá, muốn chạy lại phải dùng bài mới.
+
+Dũng nhận định giá 152k phải mua 2 đôi làm khách lấn cấn. Dũng sẽ đổi chính sách giá,
+chưa chốt mức và chưa áp dụng trong ngày 24/12. Camp Tiempo 8 giữ 120.000đ/ngày, rà
+lại khoảng 17h ngày 25/12.

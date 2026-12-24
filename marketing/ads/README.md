@@ -262,3 +262,5 @@ bốn mẫu Bata còn hàng. [Hồ sơ triển khai](2026-12-22-tiempo-bata-mess
 
 Dũng duyệt camp mới 120.000đ/ngày, nhóm A 90.000đ và nhóm B 30.000đ, mỗi màu
 một quảng cáo. [Hồ sơ, ID và mốc tắt](2026-12-23-messi-152k-messenger/README.md).
+
+**24/12:** Dũng tắt camp và xoá sáu bài trên Page.
