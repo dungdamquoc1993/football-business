@@ -91,3 +91,9 @@ Dũng chọn tách riêng SKU hai màu đế của phối sọc đỏ và dự �
 và đối chiếu phiếu kiểm `a72f3057-849d-44a5-8e6f-8d412ab54baa`, giữ giá vốn
 80.000đ/đôi. Danh sách đề nghị đổi ngày 17/12 là lịch sử; cần kiểm số đôi còn
 thực tế trước khi bàn giao đổi xưởng. Chưa có cập nhật thỏa thuận với XStars.
+
+## Nhập lẻ ngày 24/12/2026
+
+Dũng báo nhập 1 đôi Vapor Elite 17 đỏ size 43, giá mua 160.000đ, cước 1.000đ theo
+mức chuẩn. Phiếu nhập Admin `XSTARS-NHAN-20261224-1DOI` (ID
+`5e0c1f52-6b1e-4c0a-9d37-2f8a41c7b901`). Chưa có xác nhận thanh toán nên chưa ghi phiếu chi.

@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **22/12/2026 khoảng 08:43 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **24/12/2026 khoảng 16:17 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -87,8 +87,8 @@ Size đã hết: 39, 41, 43.
 
 ### Trắng, sọc đỏ, đế đỏ
 
-📏 Size còn hàng: 39, 43.
-Size đã hết: 40, 41, 42.
+📏 Size còn hàng: 39.
+Size đã hết: 40, 41, 42, 43.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF màu đỏ đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -109,8 +109,8 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 
 ### Trắng bạc
 
-📏 Size còn hàng: 39, 42, 43.
-Size đã hết: 40, 41.
+📏 Size còn hàng: 39, 42.
+Size đã hết: 40, 41, 43.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -244,7 +244,16 @@ Size đã hết: 43.
 398.066đ/đôi
 ```
 
-### Đỏ trắng, móc đen / Xanh dương, móc bạc
+### Đỏ trắng, móc đen
+
+📏 Size còn hàng: 38, 39, 40, 41, 42, 44.
+Size đã hết: 43, 45.
+
+- Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
+- Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
+- Gợi ý cho anh em thích điều tiết, kiểm soát bóng, chuyền chọc khe, sút mu và cứa lòng.
+
+### Xanh dương, móc bạc
 
 📏 Size còn hàng: 38, 39, 40, 41, 42, 43, 44, 45.
 
@@ -263,8 +272,8 @@ Size đã hết: 45.
 
 ### Trắng, móc vàng
 
-📏 Size còn hàng: 39, 40, 41, 42, 44, 45.
-Size đã hết: 38, 43.
+📏 Size còn hàng: 39, 40, 41, 42, 45.
+Size đã hết: 38, 43, 44.
 
 - Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
@@ -278,6 +287,7 @@ Size đã hết: 38, 43.
 | --- | --- |
 | Xanh lá sọc đen | Winbro F50 Hyperfast TF Xanh lá sọc đen |
 | Đỏ hồng sọc đen | Winbro F50 Hyperfast TF Đỏ hồng sọc đen |
+| Trắng đỏ sọc xanh | Winbro F50 Hyperfast TF Trắng đỏ sọc xanh |
 
 **Price**
 
@@ -301,6 +311,17 @@ Giá gốc 316.000đ/đôi. Giá Noel còn 262.701đ/đôi.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.
 - Gợi ý cho anh em thích giày dáng gọn để rê bóng hoặc tăng tốc đoạn ngắn. Chọn size theo đôi khách đang đi vừa và độ bè bàn chân.
 
+### Trắng đỏ sọc xanh
+
+📏 Size còn hàng: 43.
+Màu này hiện chỉ có size 43.
+
+- Đế TF đinh dăm thấp màu xanh, dành cho sân cỏ nhân tạo sân 5, sân 7.
+- Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân trắng chuyển đỏ về gót, sọc xanh chéo ở hông.
+- Chọn size theo đôi khách đang đi vừa và độ bè bàn chân.
+
+Shop kiểm lại size 43 trước khi nhận đặt.
+
 ## Winbro Mercurial Vapor 16 TF
 
 **Name**
@@ -309,6 +330,7 @@ Giá gốc 316.000đ/đôi. Giá Noel còn 262.701đ/đôi.
 | --- | --- |
 | Trắng cam đế xanh | Winbro Mercurial Vapor 16 TF Trắng cam đế xanh |
 | Trắng móc tím đế xanh | Winbro Mercurial Vapor 16 TF Trắng móc tím đế xanh |
+| Xanh coban sọc hồng | Winbro Mercurial Vapor 16 TF Xanh coban sọc hồng |
 
 **Price**
 
@@ -318,8 +340,8 @@ Giá gốc 452.088đ/đôi. Giá Noel còn 368.109đ/đôi.
 
 ### Trắng cam đế xanh
 
-📏 Size còn hàng: 39, 41, 43.
-Size đã hết: 38, 40, 42.
+📏 Size còn hàng: 41, 43.
+Size đã hết: 38, 39, 40, 42.
 
 - Đế TF đinh dăm thấp dạng khối, rải ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thuôn, thân có vân mịn. Lưỡi gà liền với cổ thun nên khi xỏ giày, phần cổ vẫn ôm chân ngay cả lúc chưa buộc dây. Giày có dây để chỉnh độ ôm ở mu bàn chân khi ra sân.
@@ -332,3 +354,14 @@ Size đã hết: 38, 40, 42.
 - Đế TF đinh dăm thấp dạng khối, rải ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thuôn, thân có vân mịn. Lưỡi gà liền với cổ thun nên khi xỏ giày, phần cổ vẫn ôm chân ngay cả lúc chưa buộc dây. Giày có dây để chỉnh độ ôm ở mu bàn chân khi ra sân.
 - Gợi ý cho anh em thích kiểu giày gọn khi rê dắt và đổi hướng. Với khách chân bè hoặc mu cao, hỏi thêm về độ ôm của đôi đang mang trước khi gợi ý size.
+
+### Xanh coban sọc hồng
+
+📏 Size còn hàng: 43.
+Màu này hiện chỉ có size 43.
+
+- Đế TF đinh dăm thấp, dành cho sân cỏ nhân tạo sân 5, sân 7.
+- Dáng giày thuôn, thân dệt vân nổi màu xanh coban, sọc hồng. Lưỡi gà liền với cổ thun, có dây để chỉnh độ ôm ở mu bàn chân.
+- Với khách chân bè hoặc mu cao, hỏi thêm về độ ôm của đôi đang mang trước khi gợi ý size.
+
+Shop kiểm lại size 43 trước khi nhận đặt.

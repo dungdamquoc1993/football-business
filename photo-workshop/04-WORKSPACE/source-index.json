@@ -6092,6 +6092,28 @@
         "photo-workshop/04-WORKSPACE/sources/own-photos/2026-12-15-bata/working-jpg/bata-de-bet/white-red/IMG_3281.jpg"
       ],
       "availability": "retained"
+    },
+    {
+      "asset_id": "SRC-0515",
+      "original_path": null,
+      "path": "photo-workshop/04-WORKSPACE/sources/user-provided/2026-12-24-winbro-samples/vapor16-xanh-coban-soc-hong.png",
+      "sha256": "a947c1bb444c59d3ede8e0d511a029061161ebb6f02c0110de3e7e764a5e7a72",
+      "bytes": 3599506,
+      "source_type": "user-provided",
+      "product_color": "Winbro Mercurial Vapor 16 / Xanh coban sọc hồng",
+      "visual_review": "Inspected: cobalt blue knit upper with pink stripes, blue TF outsole, white midsole; upright pair on tan ledge.",
+      "provenance_note": "Supplied by the user in chat on 2026-12-24 with the product and color mapping; original filename and editing history unknown. Used as the Admin catalog image for this color."
+    },
+    {
+      "asset_id": "SRC-0516",
+      "original_path": null,
+      "path": "photo-workshop/04-WORKSPACE/sources/user-provided/2026-12-24-winbro-samples/f50-trang-do-soc-xanh.png",
+      "sha256": "a712ba3de213ea114a8bd0be76d73a0cde39685bedc3cbb691b82f90ac12d4ab",
+      "bytes": 2217637,
+      "source_type": "user-provided",
+      "product_color": "Winbro F50 Hyperfast / Trắng đỏ sọc xanh",
+      "visual_review": "Inspected: white-to-red upper with blue stripes, blue TF outsole; side view and outsole on grey concrete.",
+      "provenance_note": "Supplied by the user in chat on 2026-12-24 with the product and color mapping; original filename and editing history unknown. Used as the Admin catalog image for this color."
     }
   ]
 }

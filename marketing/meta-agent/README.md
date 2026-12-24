@@ -156,16 +156,25 @@ gồm Tiempo xanh nhạt trắng móc chanh hết 45; Messi xanh than bạc sọ
 sọc đỏ có lại 40 và hết 42. Các size chỉ còn một đôi cần shop kiểm trước
 khi nhận đặt. Giữ 24 ID và giá đã chốt. Chờ Dũng re-upload CSV và xác nhận.
 
+Lượt rà 24/12 khoảng 16:17 sau khi nhập 1 đôi XStars Vapor 17 đỏ size 43 và
+2 đôi hàng thử Winbro size 43: 203 đôi tồn thực, 1 đôi Messi xanh bạc sọc đen
+size 43 giữ theo hẹn, còn 202 đôi có thể nhận đơn mới theo các nguồn đã biết.
+Không có kiện chờ lấy hàng. CSV có 26 phối, giữ 24 ID cũ và thêm
+`WINBRO-VAPOR16-XANH-COBAN-SOC-HONG` cùng `WINBRO-F50-HYPERFAST-TRANG-DO-SOC-XANH`,
+giá gốc và giá Noel theo dòng. Size hết thêm: Tiempo đỏ trắng 43, 45; Tiempo
+trắng móc vàng 44; Bata ráp đế sọc đỏ đế đỏ 43; Bata trắng bạc 43; Vapor 16
+trắng cam 39. Chờ Dũng re-upload CSV và xác nhận.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
    và phối màu trong [CSV ở thư mục gốc](../../meta-catalog-yeu-bong-da.csv).
-   Với lượt cập nhật thông thường, giữ đủ 24 dòng cùng các giá trị `id` hiện có.
+   Với lượt cập nhật thông thường, giữ đủ 26 dòng cùng các giá trị `id` hiện có.
 2. Mở [Data sources của Catalogue_Products](https://business.facebook.com/commerce/1476571854629825/data_sources/?business_id=411925580655960).
    Ở hàng **New data feed for Catalogue_Products**, bấm **Re-upload** và chọn
    CSV vừa sửa. `Re-upload` cập nhật nguồn hiện có. Thêm `id` mới có thể tạo
    sản phẩm mới. **New source** dùng khi cần tạo nguồn khác.
-3. Sau khi Meta xử lý, kiểm catalogue có đủ 24 mục và mở thẻ vừa sửa trong
+3. Sau khi Meta xử lý, kiểm catalogue có đủ 26 mục và mở thẻ vừa sửa trong
    **Products** để đối chiếu size, giá và ảnh. Mở **Meta Agent → Add top
    products** kiểm đang chọn **Catalogue_Products**, rồi hỏi đúng màu, size
    và giá vừa sửa trong **Test chat**.

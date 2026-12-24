@@ -26,3 +26,16 @@ Phiếu chi Admin ngày 26/11 (`dcc34abc-4682-4e51-bccf-6c6de801157a`) ghi
 Dũng xác nhận tồn trước lô bằng 0 cho cả 25 SKU. Admin đã ghi tồn đầu và lưu
 phiếu nhập `WINBRO-20261129-61DOI` (ID `de28eb70-65f4-4325-bf45-5e1e7a762a1f`)
 gồm 61 đôi và cước nhập 238.000đ. Đã kiểm tra đủ tồn từng SKU sau khi lưu.
+
+## Hàng thử ngày 24/12/2026
+
+Dũng báo nhập 2 đôi hàng thử size 43, mỗi mẫu một đôi. Đã tạo màu và SKU mới
+trong Admin qua plan `76321e5f-2a11-497c-9061-8636a3213368`:
+
+- Mercurial Vapor 16 xanh coban sọc hồng (`WINBRO-VAPOR16-XANH-COBAN-SOC-HONG-43`),
+  giá mua 220.000đ, giá bán 452.088đ theo dòng.
+- F50 Hyperfast trắng đỏ sọc xanh (`WINBRO-F50-HYPERFAST-TRANG-DO-SOC-XANH-43`),
+  giá mua 150.000đ, giá bán 316.000đ theo dòng.
+
+Phiếu nhập `WINBRO-MAU-THU-20261224-2DOI` (ID `c3a7d8e4-15f9-4b62-8a0d-7e94b6f2d102`),
+cước 9.000đ theo mức chuẩn Dũng chọn. Chưa có xác nhận thanh toán nên chưa ghi phiếu chi.
