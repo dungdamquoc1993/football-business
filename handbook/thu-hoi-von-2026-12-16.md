@@ -165,3 +165,15 @@ sọc đỏ đế đỏ 39 và 43. Tiempo xanh nhạt móc chanh 45 có một đ
 đơn trên sàn, lượng khả dụng bằng 0. Ảnh Seller Center do Dũng cung cấp xác
 nhận `27 SKUs updated`. Đây là kết quả đợt nhập file tồn thấp, chưa phải lượt
 đối chiếu toàn bộ SKU đang mở bán trên TikTok.
+
+### Nguyên tắc chia tồn TikTok Shop từ ngày 24/12/2026
+
+Dũng đổi cách chia, thay ví dụ "tồn 5 cấp 3" ngày 22/12:
+
+- F50 và Bata vải ráp: TikTok để đủ size và số lượng bằng tồn Admin.
+- Các mẫu còn lại: tồn 1 cấp 1; tồn từ 2 chia đôi, TikTok nhận phần ít hơn
+  (3 cấp 1, 5 cấp 2). Hết hàng thì để 0.
+
+File tồn thấp tải 16h19 ngày 24/12 có 35 SKU, chưa phải toàn shop. Tổng lượng
+trong file đã khớp nguyên tắc này, riêng Bata sọc đỏ 42 giữ tổng 1 vì sàn đang
+khóa 1 đôi. Các SKU ngoài file chưa đối chiếu.
