@@ -15,9 +15,9 @@ Quy tắc trả lời khách nằm trong
 [Custom Instructions](instructions.md).
 
 Mức giảm trên từng mẫu nằm trong Price. Bậc giảm theo số đôi nằm ở mục 8
-của Instructions, áp dụng chung khi tính các đơn giày Noel. Đối chiếu
-[chính sách giá](../../handbook/chinh_sach_gia.md#noel-và-cuối-năm-2026--đơn-messenger)
-khi sửa ưu đãi. Hết đợt, thay lại các ô Price có giá Noel và gỡ mục 8 cùng
+của Instructions, áp dụng chung khi tính các đơn giày xả kho. Đối chiếu
+[chính sách giá](../../handbook/chinh_sach_gia.md#xả-kho-đóng-cửa--dũng-chốt-25122026-đơn-messenger)
+khi sửa ưu đãi. Hết đợt, thay lại các ô Price có giá xả kho và gỡ mục 8 cùng
 tham chiếu ở phần báo giá. Dùng giá và ưu đãi đã xác nhận tại thời điểm đó.
 
 Chỉnh file không tự cập nhật Meta. Chỉ ghi đã áp dụng khi thực sự lưu trên Meta
@@ -164,6 +164,24 @@ Không có kiện chờ lấy hàng. CSV có 26 phối, giữ 24 ID cũ và thê
 giá gốc và giá Noel theo dòng. Size hết thêm: Tiempo đỏ trắng 43, 45; Tiempo
 trắng móc vàng 44; Bata ráp đế sọc đỏ đế đỏ 43; Bata trắng bạc 43; Vapor 16
 trắng cam 39. Chờ Dũng re-upload CSV và xác nhận.
+
+Lượt rà sáng 25/12 theo tồn Admin, không có kiện chờ lấy hàng: size còn và hết của
+26 phối không đổi, Tiempo trắng móc vàng size 41 có 2 đôi nên bỏ khỏi câu cần kiểm.
+Messi xanh bạc sọc đen 43 vẫn để hết vì còn một đôi từng hẹn giữ, dù hồ sơ đã đóng.
+Đã đổi sang giá xả kho. Chờ Dũng re-upload CSV, dán mục 8 và xác nhận.
+
+Lượt rà chiều 25/12 khoảng 16:30: 206 đôi tồn thực, trừ 6 đôi đã lên vận đơn J&T
+chờ lấy, còn 200 đôi có thể nhận đơn mới theo các nguồn đã biết. Đổi bốn phối:
+Vapor 17 trắng vàng hết 42, đỏ hết 40 và size 41 còn một đôi, xanh ngọc hết 41;
+Messi trắng hồng size 39 còn một đôi cần kiểm. 22 phối còn lại giữ nguyên. Lúc
+16:02 AI vẫn báo khách Vapor trắng vàng còn 38 đến 43. Chờ Dũng re-upload CSV.
+
+Lượt rà sáng 26/12 khoảng 10:05, sau khi xuất 7 đôi TikTok và nhập hàng hoàn:
+194 đôi tồn thực, trừ 4 đôi đã lên vận đơn J&T chờ lấy, còn 190 đôi có thể nhận
+đơn mới theo các nguồn đã biết. Size đổi ở bốn phối: Vapor 17 đỏ hết 39; Bata ráp
+đế trắng bạc hết 42; F50 đỏ hồng sọc đen hết 38; Bata đế bệt sọc đỏ có lại 41.
+Bốn phối khác chỉ thêm size cần kiểm. Vapor 17 đỏ 43 cần kiểm vì một trong hai
+đôi đang chờ khách chốt. Chờ Dũng re-upload CSV.
 
 ### Cập nhật size hoặc giá trên Meta
 

@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **24/12/2026 khoảng 16:17 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **26/12/2026 khoảng 10:05 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -16,7 +16,7 @@ Size tra Admin và đối chiếu hàng đã chốt ngày **24/12/2026 khoảng 
 **Price**
 
 ```text
-327.534đ/đôi
+Giá gốc 327.534đ/đôi. Giá xả kho còn 168.000đ/đôi.
 ```
 
 ### Hồng
@@ -30,8 +30,8 @@ Size đã hết: 38, 39.
 
 ### Đỏ
 
-📏 Size còn hàng: 39, 40, 41, 43.
-Size đã hết: 38, 42.
+📏 Size còn hàng: 41, 43.
+Size đã hết: 38, 39, 40, 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -39,7 +39,8 @@ Size đã hết: 38, 42.
 
 ### Trắng vàng
 
-📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
+📏 Size còn hàng: 38, 39, 40, 41, 43.
+Size đã hết: 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -47,8 +48,8 @@ Size đã hết: 38, 42.
 
 ### Xanh ngọc
 
-📏 Size còn hàng: 38, 39, 40, 41, 44.
-Size đã hết: 42, 43.
+📏 Size còn hàng: 38, 39, 40, 44.
+Size đã hết: 41, 42, 43.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -73,7 +74,7 @@ Dũng đã đăng bài bán bản đế đỏ; lúc 12:25 xác nhận đôi khá
 **Price**
 
 ```text
-Giá gốc 188.000đ/đôi. Giá Noel còn 163.162đ/đôi.
+Giá gốc 188.000đ/đôi. Giá xả kho còn 100.000đ/đôi.
 ```
 
 ### Trắng, sọc xanh ngọc
@@ -109,8 +110,8 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 
 ### Trắng bạc
 
-📏 Size còn hàng: 39, 42.
-Size đã hết: 40, 41, 43.
+📏 Size còn hàng: 39.
+Size đã hết: 40, 41, 42, 43.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -130,7 +131,7 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 **Price**
 
 ```text
-Giá gốc 150.000đ/đôi. Giá Noel còn 137.592đ/đôi.
+Giá gốc 150.000đ/đôi. Giá xả kho còn 80.000đ/đôi.
 ```
 
 ### Trắng, sọc xanh
@@ -146,8 +147,8 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 
 ### Trắng, sọc đỏ
 
-📏 Size còn hàng: 40, 43.
-Size đã hết: 39, 41, 42.
+📏 Size còn hàng: 40, 41, 43.
+Size đã hết: 39, 42.
 
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
@@ -171,7 +172,7 @@ Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt
 **Price**
 
 ```text
-Giá gốc 291.462đ/đôi. Giá Noel còn 190.000đ/đôi.
+Giá gốc 291.462đ/đôi. Giá xả kho còn 168.000đ/đôi.
 ```
 
 ### Bạc, sọc đen
@@ -241,7 +242,7 @@ Size đã hết: 43.
 **Price**
 
 ```text
-398.066đ/đôi
+Giá gốc 398.066đ/đôi. Giá xả kho còn 248.000đ/đôi.
 ```
 
 ### Đỏ trắng, móc đen
@@ -292,7 +293,7 @@ Size đã hết: 38, 43, 44.
 **Price**
 
 ```text
-Giá gốc 316.000đ/đôi. Giá Noel còn 262.701đ/đôi.
+Giá gốc 316.000đ/đôi. Giá xả kho còn 168.000đ/đôi.
 ```
 
 ### Xanh lá sọc đen
@@ -305,7 +306,8 @@ Giá gốc 316.000đ/đôi. Giá Noel còn 262.701đ/đôi.
 
 ### Đỏ hồng sọc đen
 
-📏 Size còn hàng: 38, 39, 40, 41, 42, 43.
+📏 Size còn hàng: 39, 40, 41, 42, 43.
+Size đã hết: 38.
 
 - Đế TF đinh dăm thấp, cụm đinh góc cạnh ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.
@@ -335,7 +337,7 @@ Shop kiểm lại size 43 trước khi nhận đặt.
 **Price**
 
 ```text
-Giá gốc 452.088đ/đôi. Giá Noel còn 368.109đ/đôi.
+Giá gốc 452.088đ/đôi. Giá xả kho còn 248.000đ/đôi.
 ```
 
 ### Trắng cam đế xanh

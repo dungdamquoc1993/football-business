@@ -264,3 +264,11 @@ Dũng duyệt camp mới 120.000đ/ngày, nhóm A 90.000đ và nhóm B 30.000đ,
 một quảng cáo. [Hồ sơ, ID và mốc tắt](2026-12-23-messi-152k-messenger/README.md).
 
 **24/12:** Dũng tắt camp và xoá sáu bài trên Page.
+
+## Hai campaign Messenger xả kho 168k ngày 25/12/2026
+
+Vapor 17 bật 09:17, Messi 19 bật 16:13, mỗi camp 100.000đ/ngày. Hồ sơ, ID và mốc xử lý:
+[Vapor](2026-12-25-vapor17-168k-messenger/README.md),
+[Messi](2026-12-25-messi-168k-messenger/README.md).
+
+**26/12:** Messi thêm nhóm 2 gồm ba màu ít hàng, 50.000đ/ngày, trong cùng campaign.

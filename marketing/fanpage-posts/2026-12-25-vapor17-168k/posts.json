@@ -1,0 +1,139 @@
+{
+  "campaign": "Xả kho đóng cửa, Vapor Elite 17 168k",
+  "prepared_at": "2026-12-25",
+  "desktop_handoff": "/Users/dung/Desktop/Vapor17-168k-dang-bai-25-12",
+  "posts": [
+    {
+      "content_key": "1-trang-vang",
+      "catalog_id": "XS-VAPOR17-TRANG-VANG",
+      "caption_file": "captions/1-trang-vang.md",
+      "status": "published",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1494967679515839",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1494967679515839",
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/01-mat-ngoai.png",
+          "sha256": "6f99283ce1a2bff402b2ecab91c0c915752a7181f40c0316171e827ad5e3a92e"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/03-doi-goc-cheo.png",
+          "sha256": "98e34a28b58458eb46ed9a2fea2b9693c021f0a934b547f10679fd47a7d0251b"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/04-nhin-tu-tren.png",
+          "sha256": "0f2f3082295518aae71b9b0a9ef5e8aa338cfdfad965c3404a2c9d29cb112fec"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/05-doi-lo-de.png",
+          "sha256": "20f8554088b54d49ce10cd444f2510373831a5f698b380f76f69d0b2211ea6ce"
+        }
+      ],
+      "created_time": "2026-12-25T02:06:20+0000",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "content_key": "2-hong",
+      "catalog_id": "XS-VAPOR17-HONG",
+      "caption_file": "captions/2-hong.md",
+      "status": "published",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1494968489515758",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1494968489515758",
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/01-mat-ngoai.png",
+          "sha256": "7f083eb8301afd9ffbf4aad412af1ee6cce6ee29e34eb8831d8a6ea0fbf2c595"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/03-doi-goc-cheo.png",
+          "sha256": "b997aba106b84070da2e9dce940acaa8fa3204ad882fa5db65016943bbe6c5d7"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/04-nhin-tu-tren.png",
+          "sha256": "1d3d9535165f05c59e2de4dfe7e5c1fe479654fdeb020a0fd949d212a1dfadf2"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/pink-black-v1/05-doi-lo-de.png",
+          "sha256": "d343a9051c8f00fd564116a521a9352bd49955c1bb2f76b4ee454a3fbf9cfbdc"
+        }
+      ],
+      "created_time": "2026-12-25T02:06:55+0000",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "content_key": "3-do",
+      "catalog_id": "XS-VAPOR17-DO",
+      "caption_file": "captions/3-do.md",
+      "status": "published",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1494969559515651",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1494969559515651",
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/01-mat-ngoai.png",
+          "sha256": "0247fd96444e6f60bbdb5f4ed819dc4f00b1332db555dfacc5e72b33a6cb759e"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/03-doi-goc-cheo.png",
+          "sha256": "b0ab7d59c899cfc79be521c49da5ca4ff4044a534b4febafb4109bdc601a4ee1"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/04-nhin-tu-tren.png",
+          "sha256": "b8f86fb275065245006158b92d691dda6f5b9a1938d6c7dd81301b2247ace94a"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/05-doi-lo-de.png",
+          "sha256": "ab917ea66a24e1abe2cad97804e53b6553412e6ec6928e35004d39dd36514557"
+        }
+      ],
+      "created_time": "2026-12-25T02:07:29+0000",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "content_key": "4-xanh-ngoc",
+      "catalog_id": "XS-VAPOR17-XANH-NGOC",
+      "caption_file": "captions/4-xanh-ngoc.md",
+      "status": "published",
+      "page_id": "693218564214489",
+      "post_id": "693218564214489_1494970249515582",
+      "permalink": "https://www.facebook.com/1036915915321020/posts/1494970249515582",
+      "photos": [
+        {
+          "position": 1,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/01-mat-ngoai.png",
+          "sha256": "17955cf9923dae5450ce53246af5de2ed0c6739da02120209357c1a3eb342977"
+        },
+        {
+          "position": 2,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/03-doi-goc-cheo.png",
+          "sha256": "73c0314eb68ce38dcee8187b55497c79c0a5df74b2f7ba83247185408e926c30"
+        },
+        {
+          "position": 3,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/04-nhin-tu-tren.png",
+          "sha256": "c3780debe1fa2f1db2d741c670f120cb8a01caaab9bbed303e6140e09aec2feb"
+        },
+        {
+          "position": 4,
+          "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/aqua-purple-v1/05-doi-lo-de.png",
+          "sha256": "fe4da53facd7d64b8c4bed3abf00b5e960010e7f6ad8b55b9f639a16a08ae67c"
+        }
+      ],
+      "created_time": "2026-12-25T02:07:53+0000",
+      "verified_at": "2026-12-25"
+    }
+  ]
+}

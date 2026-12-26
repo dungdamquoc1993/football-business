@@ -53,6 +53,25 @@ Nếu có chỉ dẫn/ngoại lệ mới thì cập nhật tài liệu này trư
 
 ## Khi thêm hàng hoặc tư vấn tiếp
 
+### Xả kho đóng cửa — Dũng chốt 25/12/2026, đơn Messenger
+
+Phần này thay giá và mức giảm ở mục Noel bên dưới. Giá gốc giữ trong Admin.
+TikTok giữ giá riêng.
+
+| Mẫu | Giá mỗi đôi | Từ 2 đôi, giảm 10% |
+| --- | ---: | ---: |
+| XStars Vapor Elite 17, Winbro F50 Hyperfast, XStars Messi 19 TF | 168.000đ | 151.200đ |
+| XStars Tiempo 8, Winbro Mercurial Vapor 16 | 248.000đ | 223.200đ |
+| Bata vải ráp đế TF | 100.000đ | 90.000đ |
+| Bata đế bệt | 80.000đ | 72.000đ |
+
+- Từ 2 đôi giảm 10% trên tổng tiền giày, được phối mẫu, thay mức 20%. Chỉ áp
+  dụng khi khách mua từ 2 đôi và tự xin giảm thêm. Không chủ động giới thiệu, không
+  đưa vào bài đăng. Bình thường báo một giá.
+- Bao ship đơn giày. Giá các mẫu giảm cùng lúc, bài đăng và camp lên dần theo mẫu,
+  bắt đầu từ Vapor Elite 17.
+- Đơn giá cũ đang giao mà khách phàn nàn thì có thể hạ COD, Dũng quyết từng đơn.
+
 ### Noel và cuối năm 2026 — đơn Messenger
 
 - Dùng [giá Noel đã chốt theo mẫu](thu-hoi-von-2026-12-16.md#giá-ưu-đãi-trực-tiếp-dũng-chốt)

@@ -20,6 +20,12 @@ liên tục giữa bán lẻ và kỹ thuật làm mất đà ở công việc c
 - Tiếp tục xử lý đơn đã nhận, đổi/hoàn, hậu mãi và đối soát theo
   cam kết với khách.
 
+## Xả kho đóng cửa — 25/12/2026
+
+Dũng chốt đợt này là sale đóng cửa cả shop, kể thẳng lý do thu không bù chi. Giá
+giảm đồng loạt theo [bảng giá xả kho](chinh_sach_gia.md#xả-kho-đóng-cửa--dũng-chốt-25122026-đơn-messenger),
+bài và camp lên dần, Vapor Elite 17 trước. Phần nào bên dưới khác mục này thì theo mục này.
+
 ## Điều chỉnh ngày 23/12/2026
 
 - Messi 19 TF giảm từ 243.275đ xuống **190.000đ/đôi** trên Messenger.

@@ -10,6 +10,9 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
+- [26/12 — 3 bài Messi 168k nhóm 2 (trắng đỏ, xanh bạc, xanh than), đã đăng, đã chạy ads](2026-12-26-messi-168k-nhom-2/README.md).
+- [25/12 — 3 bài Messi 168k xả kho đóng cửa, đã đăng, đang chạy ads](2026-12-25-messi-168k/README.md).
+- [25/12 — 4 bài Vapor Elite 17 168k xả kho đóng cửa, đã đăng, đang chạy ads](2026-12-25-vapor17-168k/README.md).
 - [23/12 — 6 bài Messi 152k khi mua 2 đôi, đã xoá khỏi Page ngày 24/12](2026-12-23-messi-152k/README.md).
 - [16/12 — 10 caption Sale Noel cho bộ ảnh cùng đợt](2026-12-16-noel/README.md).
 - [15/12 — 3 bài Bata sọc đỏ, sọc xanh và ghi bạc, đã đối chiếu bài trên Page](2026-12-15-bata/posts.json).
