@@ -183,6 +183,14 @@ Lượt rà sáng 26/12 khoảng 10:05, sau khi xuất 7 đôi TikTok và nhập
 Bốn phối khác chỉ thêm size cần kiểm. Vapor 17 đỏ 43 cần kiểm vì một trong hai
 đôi đang chờ khách chốt. Chờ Dũng re-upload CSV.
 
+Lượt rà chiều 26/12 khoảng 17:00: 190 đôi tồn thực, trừ 6 đôi đã lên vận đơn J&T
+chờ lấy và 1 đôi Bata ráp đế sọc đỏ đế trắng size 40 Dũng bán ngoài (Admin chưa ghi
+xuất), còn 183 đôi có thể nhận đơn mới theo các nguồn đã biết. Size đổi ở ba phối
+Vapor 17: hồng hết 42; trắng vàng hết 40, 41; xanh ngọc hết 39. Messi đen vàng sọc
+cam 41, Bata đế trắng 40 và Vapor trắng vàng 43 còn một đôi, thêm vào câu cần kiểm.
+Vapor 17 đỏ 43 vẫn cần kiểm vì một trong hai đôi đang chờ khách chốt. Chờ Dũng
+re-upload CSV.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu

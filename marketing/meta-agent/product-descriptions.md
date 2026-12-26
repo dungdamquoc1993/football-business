@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **26/12/2026 khoảng 10:05 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **26/12/2026 khoảng 17:00 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -21,8 +21,8 @@ Giá gốc 327.534đ/đôi. Giá xả kho còn 168.000đ/đôi.
 
 ### Hồng
 
-📏 Size còn hàng: 40, 41, 42, 43.
-Size đã hết: 38, 39.
+📏 Size còn hàng: 40, 41, 43.
+Size đã hết: 38, 39, 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -39,8 +39,8 @@ Size đã hết: 38, 39, 40, 42.
 
 ### Trắng vàng
 
-📏 Size còn hàng: 38, 39, 40, 41, 43.
-Size đã hết: 42.
+📏 Size còn hàng: 38, 39, 43.
+Size đã hết: 40, 41, 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -48,8 +48,8 @@ Size đã hết: 42.
 
 ### Xanh ngọc
 
-📏 Size còn hàng: 38, 39, 40, 44.
-Size đã hết: 41, 42, 43.
+📏 Size còn hàng: 38, 40, 44.
+Size đã hết: 39, 41, 42, 43.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
