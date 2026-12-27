@@ -201,6 +201,11 @@ dương móc bạc 45; F50 đỏ hồng sọc đen 43. Vapor 17 hồng 41 còn m
 cần kiểm. Vapor 17 đỏ 43 vẫn cần kiểm vì một trong hai đôi đang chờ khách chốt. Chờ
 Dũng re-upload CSV.
 
+Cập nhật 27/12 khoảng 16:04: thêm một vận đơn J&T lấy đôi Vapor 17 hồng 41 cuối cùng.
+Vapor 17 hồng chuyển 41 sang hết, còn 40 và 43, mỗi size một đôi. Còn 164 đôi có thể
+nhận đơn mới, 25 phối còn lại giữ nguyên. Bản CSV này thay bản 15:57. Chờ Dũng
+re-upload CSV.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
