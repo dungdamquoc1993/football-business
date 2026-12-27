@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **26/12/2026 khoảng 17:00 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **27/12/2026 khoảng 15:57 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -30,8 +30,8 @@ Size đã hết: 38, 39, 42.
 
 ### Đỏ
 
-📏 Size còn hàng: 41, 43.
-Size đã hết: 38, 39, 40, 42.
+📏 Size còn hàng: 43.
+Size đã hết: 38, 39, 40, 41, 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -48,8 +48,8 @@ Size đã hết: 40, 41, 42.
 
 ### Xanh ngọc
 
-📏 Size còn hàng: 38, 40, 44.
-Size đã hết: 39, 41, 42, 43.
+📏 Size còn hàng: 44.
+Size đã hết: 38, 39, 40, 41, 42, 43.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -177,8 +177,8 @@ Giá gốc 291.462đ/đôi. Giá xả kho còn 168.000đ/đôi.
 
 ### Bạc, sọc đen
 
-📏 Size còn hàng: 38, 39, 40, 42, 43, 44.
-Size đã hết: 41.
+📏 Size còn hàng: 43, 44.
+Size đã hết: 38, 39, 40, 41, 42.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -186,7 +186,8 @@ Size đã hết: 41.
 
 ### Đen vàng, sọc cam
 
-📏 Size còn hàng: 38, 39, 40, 41, 42, 43, 44.
+📏 Size còn hàng: 38, 39, 40, 42, 43, 44.
+Size đã hết: 41.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -194,8 +195,8 @@ Size đã hết: 41.
 
 ### Xanh bạc, sọc đen
 
-📏 Size còn hàng: 38, 39, 40, 41.
-Size đã hết: 42, 43.
+📏 Size còn hàng: 38, 40, 41.
+Size đã hết: 39, 42, 43.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -203,8 +204,8 @@ Size đã hết: 42, 43.
 
 ### Trắng đỏ
 
-📏 Size còn hàng: 38, 39, 42, 43.
-Size đã hết: 40, 41.
+📏 Size còn hàng: 43.
+Size đã hết: 38, 39, 40, 41, 42.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -212,8 +213,8 @@ Size đã hết: 40, 41.
 
 ### Xanh than bạc, sọc cam
 
-📏 Size còn hàng: 38, 39, 41, 42, 43.
-Size đã hết: 40.
+📏 Size còn hàng: 38, 41, 42, 43.
+Size đã hết: 39, 40.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -256,7 +257,8 @@ Size đã hết: 43, 45.
 
 ### Xanh dương, móc bạc
 
-📏 Size còn hàng: 38, 39, 40, 41, 42, 43, 44, 45.
+📏 Size còn hàng: 38, 39, 40, 41, 42, 43, 44.
+Size đã hết: 45.
 
 - Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
@@ -306,8 +308,8 @@ Giá gốc 316.000đ/đôi. Giá xả kho còn 168.000đ/đôi.
 
 ### Đỏ hồng sọc đen
 
-📏 Size còn hàng: 39, 40, 41, 42, 43.
-Size đã hết: 38.
+📏 Size còn hàng: 39, 40, 41, 42.
+Size đã hết: 38, 43.
 
 - Đế TF đinh dăm thấp, cụm đinh góc cạnh ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.

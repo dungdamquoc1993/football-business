@@ -191,6 +191,16 @@ cam 41, Bata đế trắng 40 và Vapor trắng vàng 43 còn một đôi, thêm
 Vapor 17 đỏ 43 vẫn cần kiểm vì một trong hai đôi đang chờ khách chốt. Chờ Dũng
 re-upload CSV.
 
+Lượt rà chiều 27/12 khoảng 15:57, sau khi xuất 2 đôi TikTok: 182 đôi tồn thực, trừ
+16 đôi đã đóng và lên vận đơn J&T chờ lấy cùng 1 đôi Bata ráp đế sọc đỏ đế trắng
+size 40 bán ngoài ngày 26/12 (Admin vẫn chưa ghi xuất), còn 165 đôi có thể nhận đơn
+mới theo các nguồn đã biết. Size hết thêm ở chín phối: Messi bạc sọc đen 38, 39, 40,
+42; Messi trắng đỏ 38, 39, 42; Messi xanh bạc sọc đen 39; Messi xanh than bạc sọc cam
+39; Messi đen vàng sọc cam 41; Vapor 17 đỏ 41; Vapor 17 xanh ngọc 38, 40; Tiempo xanh
+dương móc bạc 45; F50 đỏ hồng sọc đen 43. Vapor 17 hồng 41 còn một đôi, thêm vào câu
+cần kiểm. Vapor 17 đỏ 43 vẫn cần kiểm vì một trong hai đôi đang chờ khách chốt. Chờ
+Dũng re-upload CSV.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
