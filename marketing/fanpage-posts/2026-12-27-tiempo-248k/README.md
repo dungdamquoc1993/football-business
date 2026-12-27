@@ -1,7 +1,7 @@
-# Tiempo 8 248k, xả kho đóng cửa — soạn 27/12/2026
+# Tiempo 8 248k, xả kho đóng cửa — đăng 27/12/2026
 
 Bốn bài, mỗi màu một bài với đủ chín ảnh V4 theo thứ tự 01–09.
-Đã soạn, Dũng tự đăng, chưa có post ID. [Metadata và hash ảnh](posts.json),
+Dũng đăng khoảng 16h24–16h26 ngày 27/12. Đã đọc lại trên Page: caption khớp, đủ chín ảnh, có nút nhắn tin. [Metadata và hash ảnh](posts.json),
 caption trong `captions/`. Size theo tồn Admin chiều 27/12.
 [Giá xả kho](../../../handbook/chinh_sach_gia.md#xả-kho-đóng-cửa--dũng-chốt-25122026-đơn-messenger).
 
