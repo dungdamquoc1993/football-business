@@ -206,6 +206,10 @@ Vapor 17 hồng chuyển 41 sang hết, còn 40 và 43, mỗi size một đôi. 
 nhận đơn mới, 25 phối còn lại giữ nguyên. Bản CSV này thay bản 15:57. Chờ Dũng
 re-upload CSV.
 
+Cập nhật 27/12 khoảng 16:39: thêm hai đơn lấy đôi Messi xanh bạc sọc đen 40 và Vapor 16
+trắng móc tím 39 cuối cùng, cả hai size chuyển sang hết. Còn 162 đôi có thể nhận đơn mới,
+24 phối còn lại giữ nguyên. Bản CSV này thay bản 16:04. Chờ Dũng re-upload CSV.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
