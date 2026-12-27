@@ -210,6 +210,10 @@ Cập nhật 27/12 khoảng 16:39: thêm hai đơn lấy đôi Messi xanh bạc 
 trắng móc tím 39 cuối cùng, cả hai size chuyển sang hết. Còn 162 đôi có thể nhận đơn mới,
 24 phối còn lại giữ nguyên. Bản CSV này thay bản 16:04. Chờ Dũng re-upload CSV.
 
+Cập nhật 27/12 khoảng 16:47: thêm một đơn lấy đôi Messi xanh bạc sọc đen 41 cuối cùng,
+phối này chỉ còn size 38 một đôi. Còn 161 đôi có thể nhận đơn mới, 25 phối còn lại giữ
+nguyên. Bản CSV này thay bản 16:39. Chờ Dũng re-upload CSV.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
