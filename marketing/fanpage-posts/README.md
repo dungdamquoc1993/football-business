@@ -10,6 +10,7 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
+- [27/12 — 4 bài Tiempo 8 248k xả kho đóng cửa, đã soạn, chờ Dũng đăng](2026-12-27-tiempo-248k/README.md).
 - [26/12 — 3 bài Messi 168k nhóm 2 (trắng đỏ, xanh bạc, xanh than), đã đăng, đã chạy ads](2026-12-26-messi-168k-nhom-2/README.md).
 - [25/12 — 3 bài Messi 168k xả kho đóng cửa, đã đăng, đang chạy ads](2026-12-25-messi-168k/README.md).
 - [25/12 — 4 bài Vapor Elite 17 168k xả kho đóng cửa, đã đăng, đang chạy ads](2026-12-25-vapor17-168k/README.md).

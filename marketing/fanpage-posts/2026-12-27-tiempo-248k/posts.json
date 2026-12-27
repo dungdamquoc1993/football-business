@@ -1,0 +1,131 @@
+{
+ "campaign": "Xả kho đóng cửa, Tiempo 8 248k",
+ "prepared_at": "2026-12-27",
+ "desktop_handoff": "/Users/dung/Desktop/Tiempo-248k-dang-bai-27-12",
+ "posts": [
+  {
+   "content_key": "1-do-den",
+   "catalog_id": "XS-T8-DO-TRANG-MOC-DEN",
+   "caption_file": "captions/1-do-den.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/01-hero-pair-v4.png",
+     "sha256": "f0bbf44624cbdb7108c1ceadb6eb354d8ec08025b17a5f82993235d6042ed906"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/03-outer-side-v4.png",
+     "sha256": "ea04d804ca014a948947f91a979e32ad5f025c49ed18b5d31d024f4d2e0db01b"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/02-top-pair-v4.png",
+     "sha256": "7bc709e64918fbfba839c0545f977573c5e98b129482f3b3ee38d79ef6f03f46"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/05-full-outsole-v4.png",
+     "sha256": "ab501d2329faa95b19d43fce2ad0a568c3bd7e41dc3a4563b2e62c8b13e92e24"
+    }
+   ]
+  },
+  {
+   "content_key": "2-xanh-duong",
+   "catalog_id": "XS-T8-XANH-DUONG-MOC-BAC",
+   "caption_file": "captions/2-xanh-duong.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/royal-blue-silver/01-hero-pair.png",
+     "sha256": "f98cf106a228456f726d2be677720c97248749ec403c384883d7a58bba564391"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/royal-blue-silver/02-outside.png",
+     "sha256": "bd414b7b89fbc8229618efc4d482e158d51695778634e6d70a1bf60e62cb2fd3"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/royal-blue-silver/03-top-pair.png",
+     "sha256": "d5528106b9124aff068a31d19194b83c06eec307e60d4d0654d4c97615711488"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/royal-blue-silver/06-outsole.png",
+     "sha256": "65d0303600e2f0f850195735626cf710541a8eb393f2273a29868dba95125320"
+    }
+   ]
+  },
+  {
+   "content_key": "3-xanh-chanh",
+   "catalog_id": "XS-T8-XANH-NHAT-MOC-CHANH",
+   "caption_file": "captions/3-xanh-chanh.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/sky-blue-lime/01-hero-pair.png",
+     "sha256": "042c7392055d07e4cbb8325769890800010e82bcd550162d2f81ed48c4e52070"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/sky-blue-lime/02-outside.png",
+     "sha256": "a800ec6c9c7fd5c7283f8d0c705d9485188c1dd41e44bed36adf7c1576c2cf3c"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/sky-blue-lime/03-top-pair.png",
+     "sha256": "b6ddccd36b66dc6d494f999c9e0cb65af75833aa0d618460042364bf6a238191"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/sky-blue-lime/06-outsole.png",
+     "sha256": "7b344e015631a11f5dfd1910233be948d871687d757e23e875354f009b34253d"
+    }
+   ]
+  },
+  {
+   "content_key": "4-trang-vang",
+   "catalog_id": "XS-T8-TRANG-MOC-VANG",
+   "caption_file": "captions/4-trang-vang.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/01-hero-pair-v4.png",
+     "sha256": "8774463bd53099e2c283428d9fb261eb6ea195b40508115e72dd1069694aa320"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/03-outer-side-v4.png",
+     "sha256": "9849cd2baf8b0ce546d492ac196b9f217745fa1ef813e8c7917fbc182e44ef61"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/02-top-pair-v4.png",
+     "sha256": "5aad85690b60f58b99e069f7df840aceda48ecc4ddac43f3b588e66156dbfe0f"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/05-full-outsole-v4.png",
+     "sha256": "9a7cc8b35cdb95f026567a02d87b62974bc46188e8f34054ad535cda2f4ceb50"
+    }
+   ]
+  }
+ ]
+}
