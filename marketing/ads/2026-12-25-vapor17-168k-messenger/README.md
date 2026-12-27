@@ -1,5 +1,8 @@
 # Messenger Vapor 17 168k — 25/12/2026
 
+**Đã tắt khoảng 16:36 ngày 27/12/2026**, Dũng chuyển sang
+[camp Tiempo 248k](../2026-12-27-tiempo-248k-messenger/README.md).
+
 Dũng duyệt camp 100.000đ/ngày, mở đầu đợt xả kho đóng cửa. Một nhóm chung bốn
 màu vì mỗi màu chỉ còn 5–7 đôi, tổng 24 đôi theo Admin sáng 25/12.
 [Bài Page, caption và ảnh](../../fanpage-posts/2026-12-25-vapor17-168k/README.md).

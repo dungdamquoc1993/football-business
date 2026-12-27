@@ -9,4 +9,5 @@ Dũng chọn đăng trọn bộ V4 cho cả bốn màu, cùng bộ ảnh đợt
 [06/12](../2026-12-06-tiempo-8/README.md). Caption theo khung bài
 [Messi 168k](../2026-12-25-messi-168k/README.md), thêm một dòng về thân và đế giày.
 
-Ads để lượt sau theo yêu cầu của Dũng ngày 27/12.
+[Camp Messenger 150.000đ/ngày](../../ads/2026-12-27-tiempo-248k-messenger/README.md)
+đã bật ngày 27/12.
