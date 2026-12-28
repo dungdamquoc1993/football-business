@@ -231,6 +231,10 @@ và đôi Vapor 17 xanh ngọc 44 cuối cùng. Vapor 17 xanh ngọc hết toàn
 `out of stock`. Còn 145 đôi có thể nhận đơn mới, 25 phối còn lại giữ nguyên. Bản CSV này
 thay bản 13:50. Chờ Dũng re-upload CSV.
 
+Lúc 14:08 ngày 28/12 đã ghi phiếu xuất Admin `BAN-20261226-8B1B148D` cho đôi Bata ráp đế
+sọc đỏ đế trắng size 40 bán ngoài ngày 26/12. Tồn Admin còn 162 đôi và đã gồm lần xuất này,
+các lượt rà sau không trừ riêng nữa. Số bán được vẫn là 145 đôi, CSV không đổi.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
