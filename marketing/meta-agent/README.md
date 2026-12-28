@@ -224,7 +224,12 @@ chưa ghi xuất), còn 147 đôi có thể nhận đơn mới theo các nguồn
 phối: Tiempo trắng móc vàng hết 41; Vapor 17 hồng hết 40; Vapor 17 đỏ có lại 42 do nhận
 hàng hoàn. Bỏ câu “Shop kiểm lại size …” ở mọi phối và sửa mục 2, mục 3 của Instructions,
 vì AI báo khách chờ kiểm kho cả với size còn nhiều đôi. Bản CSV này thay bản 27/12 16:47.
-Chờ Dũng re-upload CSV, dán lại mục 2 và mục 3.
+Dũng báo đã dán mục 2 và mục 3 lên Meta chiều 28/12.
+
+Cập nhật 28/12 khoảng 14:00: thêm hai đơn, gồm Winbro Vapor 16 trắng cam 41 (còn một đôi)
+và đôi Vapor 17 xanh ngọc 44 cuối cùng. Vapor 17 xanh ngọc hết toàn bộ size, chuyển
+`out of stock`. Còn 145 đôi có thể nhận đơn mới, 25 phối còn lại giữ nguyên. Bản CSV này
+thay bản 13:50. Chờ Dũng re-upload CSV.
 
 ### Cập nhật size hoặc giá trên Meta
 
