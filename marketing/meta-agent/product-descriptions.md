@@ -185,8 +185,8 @@ Size đã hết: 41.
 
 ### Xanh bạc, sọc đen
 
-📏 Size còn hàng: 38.
-Size đã hết: 39, 40, 41, 42, 43.
+📏 Màu này đã hết toàn bộ size.
+Size đã hết: 38, 39, 40, 41, 42, 43.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.

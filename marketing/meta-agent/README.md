@@ -240,6 +240,10 @@ Lượt rà 28/12 khoảng 15:30: thêm ba đơn, bốn đôi Tiempo size 41 (đ
 Size 41 còn đỏ 1, xanh nhạt 4, xanh dương 2 nên không phối nào hết thêm size, CSV giữ nguyên bản
 14:00. Lúc 14:28 AI đã báo Tiempo trắng vàng không còn 41, khớp size mới trong CSV.
 
+Lượt rà 28/12 khoảng 17:30: 21 đôi của 17 đơn trên đã xuất kho, Admin còn 141 đôi. Thêm một đơn
+lấy đôi Messi xanh bạc sọc đen 38 cuối cùng, còn 140 đôi có thể nhận đơn mới. Phối này hết toàn bộ
+size nên CSV chuyển sang `out of stock`; 25 dòng còn lại không đổi. Chờ Dũng tải CSV lên Meta.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
