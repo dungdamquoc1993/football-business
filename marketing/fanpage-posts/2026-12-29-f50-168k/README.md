@@ -8,6 +8,14 @@ Tồn Admin 14h ngày 28/12: xanh lá 21 đôi (38×1, 39×4, 40×3, 41×5, 42×
 (39×2, 40×2, 41×3, 42×1), trắng đỏ 1. Rà lại tồn và số đôi trong caption trước khi đăng.
 [Giá xả kho](../../../handbook/chinh_sach_gia.md#xả-kho-đóng-cửa--dũng-chốt-25122026-đơn-messenger).
 
+## Góc so giá
+
+Dũng muốn học cách nhấn giá rẻ từ [bài Vapor 16](../2026-12-28-vapor16-248k/README.md). Căn cứ câu
+"shop khác đang bán 350K", xem website ngày 28/12: Định Lực Soccer bán F50 Hyperfast Xanh Cốm TF và
+Đỏ Trắng TF 350.000đ, ảnh trùng phối xanh lá và đỏ hồng của shop. Hưng Thịnh Sport có mẫu F50 Xanh
+Ngọc Đen giảm còn 250.000đ, chưa so được ảnh. Chưa tìm giá cho đôi trắng đỏ sọc xanh, nên câu so
+giá ở bài 1 chỉ nói đôi xanh lá. Chưa xem Shopee và TikTok.
+
 ## Kế hoạch ads
 
 Dũng dự định lên F50 ngày 29/12. Các số sau là đề xuất của agent, Dũng chưa chốt riêng:
