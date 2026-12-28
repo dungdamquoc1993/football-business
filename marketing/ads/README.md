@@ -279,3 +279,8 @@ Vapor 17 bật 09:17, Messi 19 bật 16:13, mỗi camp 100.000đ/ngày. Hồ sơ
 
 Bốn bài ảnh chung một nhóm 150.000đ/ngày, bật khoảng 16:36. Cùng Messi, tổng
 đang chạy là 300.000đ/ngày. [Hồ sơ, ID và mốc xử lý](2026-12-27-tiempo-248k-messenger/README.md).
+
+## Campaign Messenger Winbro Vapor 16 248k ngày 28/12/2026
+
+Hai bài chung một nhóm 100.000đ/ngày, bật 11:35. Tổng đang chạy là 400.000đ/ngày.
+[Hồ sơ, ID và mốc xử lý](2026-12-28-vapor16-248k-messenger/README.md).
