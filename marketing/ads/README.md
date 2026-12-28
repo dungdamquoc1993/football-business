@@ -275,6 +275,8 @@ Vapor 17 bật 09:17, Messi 19 bật 16:13, mỗi camp 100.000đ/ngày. Hồ sơ
 
 **27/12:** Tắt Vapor 17 khoảng 16:36, Messi giữ nguyên.
 
+**28/12:** Tắt bài Messi bạc và trắng đỏ vì gần hết hàng, giữ ngân sách cả hai nhóm.
+
 ## Campaign Messenger Tiempo 248k ngày 27/12/2026
 
 Bốn bài ảnh chung một nhóm 150.000đ/ngày, bật khoảng 16:36. Cùng Messi, tổng

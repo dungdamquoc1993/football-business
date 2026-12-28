@@ -61,3 +61,26 @@ Cấu hình chép từ nhóm 1 và đã đối chiếu khớp trước khi bật
 Mốc đã đề xuất, tắt tay: hết 100.000đ chưa có đơn thì tắt nhóm 2; màu nào gần hết
 hàng thì tắt riêng bài đó; bài nào bị từ chối vì sở hữu trí tuệ thì để tắt, không
 đăng lại.
+
+## Tắt bài bạc và trắng đỏ — 28/12/2026
+
+Dũng chốt giữ ngân sách cả hai nhóm (100.000đ và 50.000đ/ngày), chỉ tắt hai bài gần hết
+hàng để tiền chia sang màu còn hàng. Đã đặt PAUSED ad bạc `120255387543570057` và trắng đỏ
+`120255394837780057` trưa 28/12, đọc lại Meta xác nhận.
+
+Số Meta 25/12 đến 11:39 ngày 28/12, tồn Admin cùng lúc:
+
+| Bài | Chi (đ) | Hội thoại | Lượt mua Meta | Tồn |
+| --- | ---: | ---: | ---: | --- |
+| Bạc | 228.446 | 33 | 12 | 2 đôi: 43, 44 |
+| Đen vàng | 83.751 | 9 | 2 | 12 đôi: 38, 39, 40, 42, 43, 44 |
+| Trắng hồng (hai ad) | 10.596 | 2 | 1 | 8 đôi: 38–42 |
+| Trắng đỏ | 68.074 | 9 | 2 | 2 đôi: 43 |
+| Xanh than | 33.691 | 4 | 1 | 5 đôi: 38, 41, 42, 43 |
+| Xanh bạc | 7.069 | 0 | 0 | 1 đôi: 38 |
+
+Từ 16h ngày 27/12, khi bạc chỉ còn 43 và 44, tìm trong Messenger thấy khoảng 8 khách hỏi bạc,
+6 người hỏi đúng size đã hết, 2 người đổi màu và chốt.
+
+Mốc đã đề xuất: nhóm 1 hết thêm 100.000đ mà dưới 2 đơn thì soạn một bài gom các màu còn lại,
+ghi đúng size.
