@@ -84,3 +84,14 @@ Từ 16h ngày 27/12, khi bạc chỉ còn 43 và 44, tìm trong Messenger thấ
 
 Mốc đã đề xuất: nhóm 1 hết thêm 100.000đ mà dưới 2 đơn thì soạn một bài gom các màu còn lại,
 ghi đúng size.
+
+## Dự định từ 29/12 — trao đổi chiều 28/12/2026
+
+Dũng nghiêng về: ngày 29/12 khi lên F50 thì xem tình hình, khả năng tắt nhóm 2 (50.000đ/ngày) để
+Messi còn 100.000đ/ngày, chạy tiếp có thể đến thứ Hai 04/01 rồi tính. Chưa đổi gì trên Meta.
+Nếu tuần sau còn chậm, Dũng cân nhắc giảm Messi xuống khoảng 150.000đ, chấp nhận lỗ thêm để hết
+hàng. Chưa chốt giá mới, giá hiện hành vẫn 168.000đ.
+
+Tồn bán được chiều 28/12 là 27 đôi: đen vàng 11, trắng hồng 7, xanh than 5, bạc 2, trắng đỏ 1,
+xanh bạc 1. Agent đề xuất mốc phanh: hai ngày tiêu 200.000đ mà dưới 3 đơn thì xem lại ngay, không
+chờ thứ Hai.
