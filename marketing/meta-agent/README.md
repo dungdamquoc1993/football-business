@@ -235,6 +235,11 @@ Lúc 14:08 ngày 28/12 đã ghi phiếu xuất Admin `BAN-20261226-8B1B148D` cho
 sọc đỏ đế trắng size 40 bán ngoài ngày 26/12. Tồn Admin còn 162 đôi và đã gồm lần xuất này,
 các lượt rà sau không trừ riêng nữa. Số bán được vẫn là 145 đôi, CSV không đổi.
 
+Lượt rà 28/12 khoảng 15:30: thêm ba đơn, bốn đôi Tiempo size 41 (đỏ 1, xanh nhạt 2, xanh dương 1).
+162 đôi tồn thực, trừ 21 đôi của 17 đơn đã chốt chưa có vận đơn, còn 141 đôi có thể nhận đơn mới.
+Size 41 còn đỏ 1, xanh nhạt 4, xanh dương 2 nên không phối nào hết thêm size, CSV giữ nguyên bản
+14:00. Lúc 14:28 AI đã báo Tiempo trắng vàng không còn 41, khớp size mới trong CSV.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
