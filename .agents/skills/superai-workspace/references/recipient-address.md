@@ -32,6 +32,13 @@ hoặc đã đối chiếu được với nguồn. Giữ mốc riêng khi khách
 có nhiều cơ sở. Không thêm số nhà, tên đường hoặc tên cơ sở cụ thể chỉ vì
 kết quả tìm kiếm có vẻ khớp.
 
+**Mức kỹ cần thiết — Dũng xác nhận 28/12/2026:** Không cần địa chỉ đủ số nhà,
+thôn hoặc tên đường mới tạo đơn. Shipper còn gọi khách và nhiều khách nông thôn
+không có địa chỉ chi tiết. Tra nhanh, chọn tỉnh/huyện/xã sát nhất trong danh mục
+SuperAI, giữ nguyên lời khách ở `address` (kèm tên xã mới nếu khác tên cũ) và ghi
+`note` nhờ shipper gọi trước. Không giữ đơn chỉ vì thiếu chi tiết này. Báo Dũng
+đơn nào chọn xã theo phỏng đoán. SĐT vẫn phải có.
+
 ## Đối chiếu tên SuperAI và điền yêu cầu
 
 1. Dùng `superai_reference(resource="provinces")` → `districts` với
