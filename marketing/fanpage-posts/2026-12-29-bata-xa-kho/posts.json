@@ -1,0 +1,53 @@
+{
+ "campaign": "Xả kho đóng cửa, Bata 100k và 80k",
+ "prepared_at": "2026-12-28",
+ "desktop_handoff": "/Users/dung/Desktop/Bata-xa-kho-cho-dang",
+ "posts": [
+  {
+   "content_key": "1-bata-gom",
+   "catalog_ids": [
+    "XS-BATA-RAP-DE-TRANG-SOC-DO-DE-TRANG",
+    "XS-BATA-RAP-DE-TRANG-SOC-XANH-NGOC",
+    "XS-BATA-DE-BET-TRANG-SOC-DO",
+    "XS-BATA-DE-BET-TRANG-SOC-XANH",
+    "XS-BATA-RAP-DE-TRANG-BAC",
+    "XS-BATA-RAP-DE-TRANG-SOC-DO"
+   ],
+   "caption_file": "captions/1-bata-gom.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v3/01-hero-pair-v03.png",
+     "sha256": "8522df7dae78dd5045104897428d8469a23d42594ca7645eca3110586f400a62"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-turquoise-v3/01-hero-pair-v3.png",
+     "sha256": "11fb502be20f5c5320ce7ce985ee536a2c855cabf09755038c7fc7b469d5f954"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-red-stripe-v02/01-hero-pair-v02.png",
+     "sha256": "16cd751a9034acc67e7145cf793b06cb5cd63ddc119ff8f4dd62ee3b8920582f"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-bata-de-bet/white-blue-stripe-v02/01-hero-pair-v02.png",
+     "sha256": "fcedef401db86db09026980159671944e0a7d85e679c22ce0e0a4c4dd066e060"
+    },
+    {
+     "position": 5,
+     "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-silver-v4/01-hero-pair-v4.png",
+     "sha256": "9a4188ba4b73e850b14117ca17d64841bb81b984245fa1421138a0c54145b66b"
+    },
+    {
+     "position": 6,
+     "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1/02-doi-goc-cheo.png",
+     "sha256": "a2adc6860ca120ecc21ef77f2e7df82f78e8b684c452a8a7efb26ae074d2b006"
+    }
+   ]
+  }
+ ]
+}
