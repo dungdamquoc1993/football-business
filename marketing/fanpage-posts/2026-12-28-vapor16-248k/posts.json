@@ -1,0 +1,79 @@
+{
+ "campaign": "Xả kho đóng cửa, Winbro Vapor 16 248k",
+ "prepared_at": "2026-12-28",
+ "desktop_handoff": "/Users/dung/Desktop/Vapor16-248k-dang-bai-28-12",
+ "posts": [
+  {
+   "content_key": "1-trang-moc-tim",
+   "catalog_ids": [
+    "WINBRO-VAPOR16-TRANG-MOC-TIM"
+   ],
+   "caption_file": "captions/1-trang-moc-tim.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/01-than-ngang.png",
+     "sha256": "6a043d4ffa4eef4484d925450d27001b3add50d7664bb201f7d6733131f5c7e5"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/02-doi-goc-cheo.png",
+     "sha256": "1849f1e32fa681fb4c255bc9ce77fd0b3d0647937215f275e0d2f9b9edf2f7bb"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/03-doi-lo-de.png",
+     "sha256": "667af4323d19b5ce2932d8f3f196b5db7d828016ff110cacb2d5eb7ea90ee882"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/04-can-than.png",
+     "sha256": "16accfcc66bf1e05189940dcebaee65072e37e60702cc2cc8e7925822539f5fc"
+    }
+   ]
+  },
+  {
+   "content_key": "2-trang-cam-coban",
+   "catalog_ids": [
+    "WINBRO-VAPOR16-TRANG-CAM-DE-XANH",
+    "WINBRO-VAPOR16-XANH-COBAN-SOC-HONG"
+   ],
+   "caption_file": "captions/2-trang-cam-coban.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "post_id": null,
+   "permalink": null,
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/01-than-ngang.png",
+     "sha256": "6879993b666e467902ac31dbbcaf79c79688e37b073d3658863aea1bb8865ea3"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/02-doi-goc-cheo.png",
+     "sha256": "63b859f9e59e3c39b4f402e1db11ab4ecce7c3944b82f7cd4352b171557fbd3b"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/03-doi-lo-de.png",
+     "sha256": "c9b34214d61ba4515a09aec89fcef1774ee77ea428fd650a6b40b626a8af56d8"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-peach-navy-v1/04-can-than.png",
+     "sha256": "2fcab49b4c4d3314fa660bbcf7bff19de5b87d66030bc39867ad7278978f3ec6"
+    },
+    {
+     "position": 5,
+     "path": "photo-workshop/04-WORKSPACE/sources/user-provided/2026-12-24-winbro-samples/vapor16-xanh-coban-soc-hong.png",
+     "sha256": "a947c1bb444c59d3ede8e0d511a029061161ebb6f02c0110de3e7e764a5e7a72"
+    }
+   ]
+  }
+ ]
+}
