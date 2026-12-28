@@ -10,7 +10,7 @@
 
 Giữ nội dung dán vào ô mô tả dưới 1.000 ký tự, tính cả khoảng trắng và xuống dòng,
 để sửa được trên điện thoại. Đặt “Size còn hàng” và “Size đã hết” ở đầu,
-rồi đến các đặc điểm giúp khách chọn giày và yêu cầu kiểm riêng của màu nếu có.
+rồi đến các đặc điểm giúp khách chọn giày và mặt sân phù hợp.
 Quy tắc trả lời khách nằm trong
 [Custom Instructions](instructions.md).
 
@@ -33,23 +33,27 @@ kho, gồm đơn đã xác nhận trong SaleNote và vận đơn SuperAI chờ l
 xuất đã giảm tồn Admin. Hàng hoàn chỉ bán lại sau khi shop kiểm và nhập kho.
 
 Đưa size còn bán được vào “Size còn hàng” và size đã hết để nhận đơn mới
-vào “Size đã hết”. Khi size chỉ còn một đôi, thêm size đó vào câu “Shop kiểm
-lại size … trước khi nhận đặt qua Messenger”. Khách mới hỏi giá hoặc chọn
-size để tư vấn vẫn có thể được giới thiệu mẫu. Khách muốn đặt size cần
-kiểm thì chuyển shop kiểm tồn trước khi hứa giữ. Size tồn chưa rõ cũng cần
-shop xác nhận. Tách mô tả nếu danh sách size khác giữa hai phối.
+vào “Size đã hết”. Dũng chốt 28/12: size còn đủ hàng thì để AI chốt luôn, không
+báo khách chờ kiểm kho. Bản hiện tại áp dụng cả cho size còn một đôi, phần này
+là đề xuất của agent, Dũng có thể đổi lại. Mô tả không còn câu
+“Shop kiểm lại size …”. Size tồn chưa rõ hoặc đang giữ cho khách khác thì để
+vào “Size đã hết” cho đến khi rõ. AI vẫn chuyển shop khi khách muốn từ 2 đôi
+cùng màu và cùng size. Tách mô tả nếu danh sách size khác giữa hai phối.
+
+AI chỉ biết tồn theo bản CSV gần nhất. Size một đôi vừa có người chốt thì
+cập nhật và re-upload CSV sớm để tránh hai khách cùng chốt một đôi. Nếu bị
+trùng, ưu tiên khách chốt trước và mời khách sau đổi màu hoặc mẫu còn size.
 
 Tách trạng thái bật bán web khỏi tồn thực. Bata ráp đế sọc đỏ và trắng bạc
-có bài bán qua Messenger và đang tắt bán web ở lượt rà 16/12. Danh sách
-size của hai màu này để tư vấn sơ bộ, shop kiểm màu, size và lượng trước
-khi nhận đặt. Dũng xác nhận nhận đặt XStars Vapor Elite 17 xanh ngọc size 44
+có bài bán qua Messenger và đang tắt bán web ở lượt rà 16/12, vẫn nhận đặt
+qua Messenger theo danh sách size còn hàng. Dũng xác nhận nhận đặt XStars Vapor Elite 17 xanh ngọc size 44
 qua Messenger khi còn tồn. SKU này đang tắt bán trên web ở lượt rà 16/12.
 
 Đối chiếu danh sách size mới với Description đã xác nhận trên Meta. Cập nhật
-các dòng size và mốc kiểm kho trong [Products](product-descriptions.md) rồi báo
+các dòng size trong [Products](product-descriptions.md) rồi báo
 Dũng tên mẫu, màu và size đổi trạng thái, kèm nguyên khối size mới để dán.
-Lượng tồn đổi thì cập nhật Description khi thay đổi danh sách size còn,
-size đã hết hoặc size cần kiểm. Nếu các danh sách vẫn khớp, báo hôm đó không
+Lượng tồn đổi thì cập nhật Description khi thay đổi danh sách size còn
+hoặc size đã hết. Nếu các danh sách vẫn khớp, báo hôm đó không
 có mục cần sửa.
 
 Khi Agent dùng danh mục quản lý bằng CSV, đưa các dòng size đã đối chiếu vào
@@ -213,6 +217,14 @@ trắng móc tím 39 cuối cùng, cả hai size chuyển sang hết. Còn 162 �
 Cập nhật 27/12 khoảng 16:47: thêm một đơn lấy đôi Messi xanh bạc sọc đen 41 cuối cùng,
 phối này chỉ còn size 38 một đôi. Còn 161 đôi có thể nhận đơn mới, 25 phối còn lại giữ
 nguyên. Bản CSV này thay bản 16:39. Chờ Dũng re-upload CSV.
+
+Lượt rà 28/12 khoảng 13:50: 163 đôi tồn thực, trừ 15 đôi của 12 đơn đã chốt chưa có
+vận đơn và 1 đôi Bata ráp đế sọc đỏ đế trắng size 40 bán ngoài ngày 26/12 (Admin vẫn
+chưa ghi xuất), còn 147 đôi có thể nhận đơn mới theo các nguồn đã biết. Size đổi ở ba
+phối: Tiempo trắng móc vàng hết 41; Vapor 17 hồng hết 40; Vapor 17 đỏ có lại 42 do nhận
+hàng hoàn. Bỏ câu “Shop kiểm lại size …” ở mọi phối và sửa mục 2, mục 3 của Instructions,
+vì AI báo khách chờ kiểm kho cả với size còn nhiều đôi. Bản CSV này thay bản 27/12 16:47.
+Chờ Dũng re-upload CSV, dán lại mục 2 và mục 3.
 
 ### Cập nhật size hoặc giá trên Meta
 

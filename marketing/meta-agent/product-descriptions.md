@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **27/12/2026 khoảng 16:47 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Danh sách size cần shop kiểm trước khi nhận đặt nằm trong [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **28/12/2026 khoảng 13:50 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -21,8 +21,8 @@ Giá gốc 327.534đ/đôi. Giá xả kho còn 168.000đ/đôi.
 
 ### Hồng
 
-📏 Size còn hàng: 40, 43.
-Size đã hết: 38, 39, 41, 42.
+📏 Size còn hàng: 43.
+Size đã hết: 38, 39, 40, 41, 42.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -30,8 +30,8 @@ Size đã hết: 38, 39, 41, 42.
 
 ### Đỏ
 
-📏 Size còn hàng: 43.
-Size đã hết: 38, 39, 40, 41, 42.
+📏 Size còn hàng: 42, 43.
+Size đã hết: 38, 39, 40, 41.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.
@@ -95,8 +95,6 @@ Size đã hết: 40, 41, 42, 43.
 - Đế cao su đinh dăm TF màu đỏ đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
-Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
-
 ### Trắng, sọc đỏ, đế trắng
 
 📏 Size còn hàng: 40, 41, 42.
@@ -106,8 +104,6 @@ Size đã hết: 39, 43.
 - Đế cao su đinh dăm TF màu trắng đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
 
-Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
-
 ### Trắng bạc
 
 📏 Size còn hàng: 39.
@@ -116,8 +112,6 @@ Size đã hết: 40, 41, 42, 43.
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
 - Form bata dễ làm quen, hợp lối chơi vê gầm, chích mũi và xử lý bóng gần chân. Với chân bè hoặc mu cao, hỏi thêm về độ ôm trước khi gợi ý size.
-
-Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
 
 ## Bata đế bệt
 
@@ -143,8 +137,6 @@ Size đã hết: 39, 40, 43.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
 - Nếu khách cần đế đinh dăm cho sân cỏ nhân tạo, giới thiệu Bata ráp đế TF.
 
-Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
-
 ### Trắng, sọc đỏ
 
 📏 Size còn hàng: 40, 41, 43.
@@ -153,8 +145,6 @@ Size đã hết: 39, 42.
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
 - Nếu khách cần đế đinh dăm cho sân cỏ nhân tạo, giới thiệu Bata ráp đế TF.
-
-Shop kiểm lại đúng màu, size và số lượng trước khi nhận đặt.
 
 ## XStars Nemeziz Messi 19 TF
 
@@ -275,8 +265,8 @@ Size đã hết: 45.
 
 ### Trắng, móc vàng
 
-📏 Size còn hàng: 39, 40, 41, 42, 45.
-Size đã hết: 38, 43, 44.
+📏 Size còn hàng: 39, 40, 42, 45.
+Size đã hết: 38, 41, 43, 44.
 
 - Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
@@ -324,8 +314,6 @@ Màu này hiện chỉ có size 43.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân trắng chuyển đỏ về gót, sọc xanh chéo ở hông.
 - Chọn size theo đôi khách đang đi vừa và độ bè bàn chân.
 
-Shop kiểm lại size 43 trước khi nhận đặt.
-
 ## Winbro Mercurial Vapor 16 TF
 
 **Name**
@@ -368,5 +356,3 @@ Màu này hiện chỉ có size 43.
 - Đế TF đinh dăm thấp, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thuôn, thân dệt vân nổi màu xanh coban, sọc hồng. Lưỡi gà liền với cổ thun, có dây để chỉnh độ ôm ở mu bàn chân.
 - Với khách chân bè hoặc mu cao, hỏi thêm về độ ôm của đôi đang mang trước khi gợi ý size.
-
-Shop kiểm lại size 43 trước khi nhận đặt.
