@@ -139,8 +139,8 @@ Size đã hết: 39, 40, 43.
 
 ### Trắng, sọc đỏ
 
-📏 Size còn hàng: 40, 41, 43.
-Size đã hết: 39, 42.
+📏 Size còn hàng: 41, 43.
+Size đã hết: 39, 40, 42.
 
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.

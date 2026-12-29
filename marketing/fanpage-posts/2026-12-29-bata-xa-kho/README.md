@@ -1,10 +1,10 @@
 # Bata 100k và 80k, xả kho đóng cửa — chờ sau F50
 
-Một bài gom 13 đôi, chưa đăng. Dũng quyết ngày 28/12: lên F50 trước, xem ổn rồi mới lên Bata.
+Một bài gom 12 đôi, chưa đăng. Dũng quyết ngày 28/12: lên F50 trước, xem ổn rồi mới lên Bata.
 [Metadata và hash ảnh](posts.json), caption trong `captions/`. Bộ giao Desktop: `Bata-xa-kho-cho-dang`.
 
-Tồn Admin 14h ngày 28/12: ráp đế TF 8 đôi (sọc đỏ đế trắng 40, 41, 42; xanh ngọc 40×1, 42×2;
-bạc 39; sọc đỏ đế đỏ 39), đế bệt 5 (sọc đỏ 40, 41, 43; sọc xanh 41, 42). Rà lại tồn, sửa size,
+Tồn Admin 08:45 ngày 29/12, sau khi xuất đôi đế bệt sọc đỏ 40 qua TikTok: ráp đế TF 8 đôi (sọc đỏ đế trắng 40, 41, 42; xanh ngọc 40×1, 42×2;
+bạc 39; sọc đỏ đế đỏ 39), đế bệt 4 (sọc đỏ 41, 43; sọc xanh 41, 42). Rà lại tồn, sửa size,
 số đôi trong caption và bỏ ảnh màu đã hết trước khi đăng.
 
 ## Kế hoạch ads
