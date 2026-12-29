@@ -15,7 +15,7 @@ liên tục giữa bán lẻ và kỹ thuật làm mất đà ở công việc c
   marketing, tìm công cụ bán hàng và phát triển hệ thống phục vụ mở rộng.
   Dùng ảnh, bài đăng, công cụ và gian hàng đã có. Ngân sách Facebook phục vụ bán
   tồn theo quyết định riêng.
-- Chỉ nhập bổ sung **Tiempo 8** để bù size cho nhu cầu từ ads
+- (Đã thay ngày 29/12: dừng nhập hẳn.) Chỉ nhập bổ sung **Tiempo 8** để bù size cho nhu cầu từ ads
   đang chạy. Phạm vi nhập giới hạn ở size thiếu cần phục vụ bán hiện tại.
 - Tiếp tục xử lý đơn đã nhận, đổi/hoàn, hậu mãi và đối soát theo
   cam kết với khách.
@@ -25,6 +25,14 @@ liên tục giữa bán lẻ và kỹ thuật làm mất đà ở công việc c
 Dũng chốt đợt này là sale đóng cửa cả shop, kể thẳng lý do thu không bù chi. Giá
 giảm đồng loạt theo [bảng giá xả kho](chinh_sach_gia.md#xả-kho-đóng-cửa--dũng-chốt-25122026-đơn-messenger),
 bài và camp lên dần, Vapor Elite 17 trước. Phần nào bên dưới khác mục này thì theo mục này.
+
+### Dừng nhập hàng — Dũng chốt 29/12/2026
+
+Không nhập thêm mẫu nào, kể cả bù size Tiempo 8 đã cho phép ngày 16/12. Bán nốt hàng
+hiện có. Ở giá xả, một đôi Tiempo nhập mới còn khoảng 25.000đ trước ads theo ước tính,
+các mẫu 168.000đ gần hòa hoặc lỗ.
+
+Các camp đang chạy giữ nguyên thêm vài hôm, 30–31/12 xem lại rồi mới tính điều chỉnh.
 
 ## Điều chỉnh ngày 23/12/2026
 
