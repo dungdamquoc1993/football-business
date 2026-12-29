@@ -264,6 +264,11 @@ Lượt rà 29/12 khoảng 14:07: tồn thực 134 đôi sau phiếu xuất 1 đ
 có thể nhận đơn mới. Một phối đổi: F50 xanh lá sọc đen hết thêm 38, còn 39, 40, 41, 42. 25 dòng còn
 lại giữ nguyên. Bản CSV này thay bản 11:31. Chờ Dũng tải CSV lên Meta.
 
+Lượt rà 29/12 khoảng 16:41: tồn thực vẫn 134 đôi. Thêm 2 đơn F50 xanh lá sọc đen 39 trong khi size này
+chỉ còn 1 đôi chưa có người chốt, nên thiếu 1 đôi. Tổng 20 đơn 21 đôi chưa có vận đơn, còn 114 đôi có
+thể nhận đơn mới. Một phối đổi: F50 xanh lá sọc đen hết thêm 39, còn 40, 41, 42. 25 dòng còn lại giữ
+nguyên. Bản CSV này thay bản 14:07. Chờ Dũng tải CSV lên Meta.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
