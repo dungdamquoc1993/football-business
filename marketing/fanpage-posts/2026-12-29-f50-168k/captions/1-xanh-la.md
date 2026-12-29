@@ -1,6 +1,6 @@
 ĐÓNG CỬA SHOP, XẢ HẾT KHO
 Winbro F50 Hyperfast chỉ 168K/ĐÔI, BAO SHIP (giá cũ 316K)
-Xanh lá sọc đen còn 21 đôi, đủ size 38 đến 44
+Xanh lá sọc đen còn 18 đôi, đủ size 38 đến 44
 Trắng đỏ sọc xanh (ảnh cuối) còn đúng 1 đôi, size 43
 
 Đúng đôi xanh lá này shop khác đang bán 350K. Anh em cứ lên mạng, lên sàn search "Winbro F50 Hyperfast" so giá rồi hẵng nhắn mình. Thấy đôi mới nào rẻ hơn thì gửi link mình xem với.
