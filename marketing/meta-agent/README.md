@@ -259,6 +259,11 @@ Lượt rà 29/12 khoảng 11:31: tồn thực vẫn 135 đôi, chưa có phiế
 còn 121 đôi có thể nhận đơn mới. Hai phối đổi: F50 xanh lá sọc đen hết 43, 44; Vapor 16 trắng móc tím
 đế xanh hết 38. 24 dòng còn lại giữ nguyên. Bản CSV này thay bản 09:27. Chờ Dũng tải CSV lên Meta.
 
+Lượt rà 29/12 khoảng 14:07: tồn thực 134 đôi sau phiếu xuất 1 đôi TikTok. Trừ một lần 19 đôi của 18
+đơn đã chốt chưa có vận đơn (14 đôi của 13 đơn đã tính lúc 11:31 và 5 đôi của 5 đơn mới), còn 115 đôi
+có thể nhận đơn mới. Một phối đổi: F50 xanh lá sọc đen hết thêm 38, còn 39, 40, 41, 42. 25 dòng còn
+lại giữ nguyên. Bản CSV này thay bản 11:31. Chờ Dũng tải CSV lên Meta.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
