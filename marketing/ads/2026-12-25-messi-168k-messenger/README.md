@@ -95,3 +95,10 @@ hàng. Chưa chốt giá mới, giá hiện hành vẫn 168.000đ.
 Tồn bán được chiều 28/12 là 27 đôi: đen vàng 11, trắng hồng 7, xanh than 5, bạc 2, trắng đỏ 1,
 xanh bạc 1. Agent đề xuất mốc phanh: hai ngày tiêu 200.000đ mà dưới 3 đơn thì xem lại ngay, không
 chờ thứ Hai.
+
+## Tắt nhóm 2 — 29/12/2026
+
+Dũng tự tắt nhóm 2 `120255394836920057` (50.000đ/ngày) theo dự định chiều 28/12. Đọc lại Meta lúc
+09:27: ad set PAUSED từ 09:26, nhóm 1 vẫn ACTIVE 100.000đ/ngày với hai bài đen vàng và trắng hồng.
+Hôm nay nhóm 2 đã chi 7.196đ, 2 hội thoại. Tồn Messi bán được sau khi trừ đơn đã chốt là 24 đôi:
+đen vàng 11, trắng hồng 6, xanh than 5, bạc 2.

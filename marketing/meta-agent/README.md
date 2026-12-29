@@ -249,6 +249,11 @@ Cập nhật 29/12 khoảng 08:45 sau khi xuất 5 đôi TikTok (phiếu `TIKTOK
 Lượt này chỉ đối chiếu Admin, chưa quét đơn Messenger và vận đơn mới từ sau 17:30 ngày 28/12.
 Dũng báo đã tải bản CSV này lên Meta sáng 29/12; chưa kiểm lại thẻ trong Products.
 
+Lượt rà 29/12 khoảng 09:27: 135 đôi tồn thực, trừ 6 đôi của 5 đơn đã chốt chưa có vận đơn, còn
+129 đôi có thể nhận đơn mới. Ba phối đổi: Tiempo đỏ trắng móc đen hết 41; Messi trắng hồng hết 40;
+Messi trắng đỏ hết toàn bộ size, chuyển `out of stock`. 23 dòng còn lại giữ nguyên. Bản CSV này thay
+bản 08:45. Chờ Dũng tải CSV lên Meta.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu

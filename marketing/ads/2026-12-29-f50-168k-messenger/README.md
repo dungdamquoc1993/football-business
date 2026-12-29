@@ -18,6 +18,7 @@ Tài khoản `814094494973387`, campaign `120255422737270057`, ad set
   chỉnh ngân sách.
 - Tổng ngân sách đang chạy là 500.000đ/ngày: F50 100.000đ, Vapor 16 100.000đ, Tiempo 150.000đ,
   Messi 150.000đ.
+- Cập nhật 09:26 cùng ngày: Dũng tắt nhóm 2 của Messi, tổng còn 450.000đ/ngày.
 
 ## Mốc xử lý agent đề xuất, tắt tay, Dũng chưa chốt riêng
 
