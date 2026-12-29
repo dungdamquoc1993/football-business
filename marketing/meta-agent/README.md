@@ -254,6 +254,11 @@ Lượt rà 29/12 khoảng 09:27: 135 đôi tồn thực, trừ 6 đôi của 5 
 Messi trắng đỏ hết toàn bộ size, chuyển `out of stock`. 23 dòng còn lại giữ nguyên. Bản CSV này thay
 bản 08:45. Chờ Dũng tải CSV lên Meta.
 
+Lượt rà 29/12 khoảng 11:31: tồn thực vẫn 135 đôi, chưa có phiếu xuất mới từ lượt 09:27. Trừ một lần
+14 đôi của 13 đơn đã chốt chưa có vận đơn (6 đôi của 5 đơn đã tính lúc 09:27 và 8 đôi của 8 đơn mới),
+còn 121 đôi có thể nhận đơn mới. Hai phối đổi: F50 xanh lá sọc đen hết 43, 44; Vapor 16 trắng móc tím
+đế xanh hết 38. 24 dòng còn lại giữ nguyên. Bản CSV này thay bản 09:27. Chờ Dũng tải CSV lên Meta.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu

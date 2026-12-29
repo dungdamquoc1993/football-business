@@ -29,6 +29,12 @@ Tài khoản `814094494973387`, campaign `120255422737270057`, ad set
 - F50 trên TikTok được chia bằng tồn Admin. Khi Messenger chốt size còn một đôi (xanh lá 38, 44; đỏ
   hồng 42; trắng đỏ 43) thì hạ tồn TikTok ngay.
 
+## Kết quả ghi nhận
+
+- 29/12 khoảng 11:31: 7 đơn F50 chốt qua Messenger, 7 đôi, chưa có vận đơn. Xanh lá đã chốt hết size
+  43, 44, cần hạ hai size này trên TikTok. Hội thoại của cả 7 đơn đều gắn quảng cáo bài xanh lá, một
+  hội thoại gắn thêm quảng cáo cũ. Chưa đối chiếu chi tiêu.
+
 ## Cấu hình và kiểm chứng
 
 Chép từ camp Vapor 16 ngày 28/12, tạo ở trạng thái tắt và đối chiếu từng phần trước khi bật: nam
