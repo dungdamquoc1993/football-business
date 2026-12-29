@@ -247,7 +247,7 @@ size nên CSV chuyển sang `out of stock`; 25 dòng còn lại không đổi. C
 Cập nhật 29/12 khoảng 08:45 sau khi xuất 5 đôi TikTok (phiếu `TIKTOK-20261229-A4D1F6C2`): Admin còn
 135 đôi giày. Bata đế bệt trắng sọc đỏ hết size 40, còn 41 và 43; 25 dòng CSV còn lại khớp tồn Admin.
 Lượt này chỉ đối chiếu Admin, chưa quét đơn Messenger và vận đơn mới từ sau 17:30 ngày 28/12.
-Chờ Dũng tải CSV lên Meta.
+Dũng báo đã tải bản CSV này lên Meta sáng 29/12; chưa kiểm lại thẻ trong Products.
 
 ### Cập nhật size hoặc giá trên Meta
 
