@@ -130,8 +130,8 @@ Giá gốc 150.000đ/đôi. Giá xả kho còn 80.000đ/đôi.
 
 ### Trắng, sọc xanh
 
-📏 Size còn hàng: 41, 42.
-Size đã hết: 39, 40, 43.
+📏 Size còn hàng: 41.
+Size đã hết: 39, 40, 42, 43.
 
 - Đế cao su bệt, phù hợp đá bóng trên sân futsal mặt phẳng (IC), sân bê tông và các mặt sân cứng.
 - Ngoài đá bóng, có thể mang đi bộ, tập nhẹ hoặc đi lại hằng ngày.
@@ -238,8 +238,8 @@ Giá gốc 398.066đ/đôi. Giá xả kho còn 248.000đ/đôi.
 
 ### Đỏ trắng, móc đen
 
-📏 Size còn hàng: 38, 39, 40, 41, 42, 44.
-Size đã hết: 43, 45.
+📏 Size còn hàng: 39, 40, 42.
+Size đã hết: 38, 41, 43, 44, 45.
 
 - Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
@@ -256,8 +256,8 @@ Size đã hết: 45.
 
 ### Xanh nhạt trắng, móc chanh
 
-📏 Size còn hàng: 38, 39, 40, 41, 42, 43, 44.
-Size đã hết: 45.
+📏 Size còn hàng: 38, 39, 40, 41, 42, 44.
+Size đã hết: 43, 45.
 
 - Thân giày mềm, mũi dập vân kim cương 3D hỗ trợ cảm giác khi chạm bóng. Lót trong êm, cổ có đệm và khung gót gia cố để giữ form.
 - Đế cao su TF, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Đinh dăm chữ nhật và đa giác rải đều, hỗ trợ di chuyển và đổi hướng. Độ bám tùy tình trạng mặt sân.
