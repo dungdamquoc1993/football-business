@@ -269,6 +269,20 @@ chỉ còn 1 đôi chưa có người chốt, nên thiếu 1 đôi. Tổng 20 đ
 thể nhận đơn mới. Một phối đổi: F50 xanh lá sọc đen hết thêm 39, còn 40, 41, 42. 25 dòng còn lại giữ
 nguyên. Bản CSV này thay bản 14:07. Chờ Dũng tải CSV lên Meta.
 
+Lượt rà 30/12 khoảng 09:05: tồn thực 117 đôi sau khi xuất các đơn gửi 29/12, nhập hàng hoàn và kiểm kho.
+Tính thêm 2 đôi F50 xanh lá sọc đen 40 Dũng báo hoàn về trong ngày; 2 đôi này chưa nhập kho Admin. Trừ
+9 đôi giữ cho đơn đã chốt, đơn chờ khách trả lời và một khách hẹn qua shop, còn 110 đôi có thể nhận đơn
+mới. Tiempo đỏ trắng móc đen 44 có 2 khách chốt nhưng chỉ còn 1 đôi, thiếu 1 đôi. Bảy phối đổi:
+
+- Tiempo đỏ trắng móc đen hết 44. Tiempo trắng móc vàng có lại 44.
+- Messi bạc sọc đen có lại 38, 40.
+- F50 xanh lá sọc đen có lại 38, vẫn nhận 40. F50 trắng đỏ sọc xanh hết 43, chuyển `out of stock`.
+- Vapor 16 trắng cam đế xanh hết 41.
+- Vapor 17 hồng chuyển `out of stock` vì đôi 43 cuối giữ cho khách hẹn trưa 30/12. Khách không lấy thì
+  mở lại 43.
+
+19 dòng còn lại giữ nguyên. Bản CSV này thay bản 29/12 16:41. Chờ Dũng tải CSV lên Meta.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
