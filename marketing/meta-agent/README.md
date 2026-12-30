@@ -303,6 +303,10 @@ Trừ 21 đôi của các đơn đã chốt và 3 đôi để dành mời khách
 16 dòng còn lại giữ nguyên. Bản CSV này thay bản 09:05. Chờ Dũng tải CSV lên Meta. Khách từ chối đôi
 để dành thì mở lại size đó.
 
+Lúc 14:09 ngày 30/12 đã nhập kho 2 đôi F50 xanh lá sọc đen 40 hoàn về, phiếu `TIKTOK-HOAN-20261230-F50XANH-40`.
+Tồn Admin thành 117 đôi và đã gồm 2 đôi này, các lượt rà sau không cộng riêng nữa. Cả 3 đôi size 40 đã có
+khách chốt nên CSV không đổi.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
