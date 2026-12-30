@@ -312,8 +312,11 @@ Phối này còn 39, 40, 42; 25 dòng còn lại giữ nguyên, còn 94 đôi c�
 14:03. Chờ Dũng tải CSV lên Meta.
 
 Cập nhật 30/12 khoảng 14:28: để dành đôi F50 đỏ hồng sọc đen 40 cuối cùng cho đơn mới, nên đỏ hồng còn 39, 42.
-F50 xanh lá sọc đen 38 vẫn giữ cho khách chốt trước. 25 dòng còn lại giữ nguyên, còn 93 đôi có thể nhận đơn mới. Bản này thay
+F50 xanh lá sọc đen 38 đã hết suất từ trước. 25 dòng còn lại giữ nguyên, còn 93 đôi có thể nhận đơn mới. Bản này thay
 bản 14:12. Chờ Dũng tải CSV lên Meta.
+
+Lúc 14:50 30/12: có thêm đơn lấy 1 đôi Vapor 16 trắng móc tím 42, size này còn 1 đôi nên CSV không đổi, còn 92 đôi
+có thể nhận đơn mới. 14:46 AI vẫn báo còn F50 xanh lá sọc đen 42 dù CSV từ 14:03 đã ghi hết.
 
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
