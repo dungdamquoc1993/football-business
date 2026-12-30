@@ -36,13 +36,15 @@ xuất đã giảm tồn Admin. Hàng hoàn chỉ bán lại sau khi shop kiểm
 vào “Size đã hết”. Dũng chốt 28/12: size còn đủ hàng thì để AI chốt luôn, không
 báo khách chờ kiểm kho. Bản hiện tại áp dụng cả cho size còn một đôi, phần này
 là đề xuất của agent, Dũng có thể đổi lại. Mô tả không còn câu
-“Shop kiểm lại size …”. Size tồn chưa rõ hoặc đang giữ cho khách khác thì để
-vào “Size đã hết” cho đến khi rõ. AI vẫn chuyển shop khi khách muốn từ 2 đôi
+“Shop kiểm lại size …”. Size tồn chưa rõ thì để vào “Size đã hết” cho
+đến khi rõ. AI vẫn chuyển shop khi khách muốn từ 2 đôi
 cùng màu và cùng size. Tách mô tả nếu danh sách size khác giữa hai phối.
 
 Khách mới hẹn qua shop xem hoặc lấy thì chưa trừ, kể cả khi shop đã nhắn giữ
 đôi đó. Size vẫn để “Size còn hàng” cho tới khi khách mua hoặc chốt đơn
-(Dũng chốt 30/12).
+(Dũng chốt 30/12). Đôi đang mời khách đổi mẫu, hoặc của khách còn thiếu địa
+chỉ hay chưa chọn xong, cũng để “Size còn hàng”. Chỉ trừ đôi đã xác định
+đóng cho một đơn cụ thể (Dũng chốt 30/12).
 
 AI chỉ biết tồn theo bản CSV gần nhất. Size một đôi vừa có người chốt thì
 cập nhật và re-upload CSV sớm để tránh hai khách cùng chốt một đôi. Nếu bị
@@ -321,6 +323,11 @@ có thể nhận đơn mới. 14:46 AI vẫn báo còn F50 xanh lá sọc đen 4
 Lúc 15:00 30/12: có đơn lấy 1 đôi Tiempo xanh nhạt trắng móc chanh 40, size này còn 2 đôi. Khách này bỏ đôi F50 đỏ
 hồng sọc đen 40, đôi đó để dành mời khách đang thiếu xanh lá 40 nên CSV vẫn ghi hết. Đôi Bata trắng sọc đỏ đế đỏ 39
 để dành đã có khách nhận. CSV không đổi, còn 91 đôi có thể nhận đơn mới.
+
+Cập nhật 30/12 khoảng 15:18: theo quy tắc Dũng chốt, mở lại 3 đôi trước đó để dành cho khách chưa chốt xong. F50 đỏ
+hồng sọc đen còn 39, 40, 41, 42; Vapor 16 trắng móc tím đế xanh còn 40, 41, 42, 43. 24 dòng còn lại giữ nguyên. Tồn
+Admin 116 đôi, trừ 22 đôi của 17 đơn chờ hãng lấy, còn 94 đôi có thể nhận đơn mới. Bản này thay bản 14:28. Chờ Dũng
+tải CSV lên Meta.
 
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
