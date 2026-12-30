@@ -167,8 +167,8 @@ Giá gốc 291.462đ/đôi. Giá xả kho còn 168.000đ/đôi.
 
 ### Bạc, sọc đen
 
-📏 Size còn hàng: 43, 44.
-Size đã hết: 38, 39, 40, 41, 42.
+📏 Size còn hàng: 40, 44.
+Size đã hết: 38, 39, 41, 42, 43.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -176,8 +176,8 @@ Size đã hết: 38, 39, 40, 41, 42.
 
 ### Đen vàng, sọc cam
 
-📏 Size còn hàng: 38, 39, 40, 42, 43, 44.
-Size đã hết: 41.
+📏 Size còn hàng: 38, 39, 40, 42, 44.
+Size đã hết: 41, 43.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -341,8 +341,8 @@ Size đã hết: 38, 39, 40, 42.
 
 ### Trắng móc tím đế xanh
 
-📏 Size còn hàng: 38, 40, 41, 42, 43.
-Size đã hết: 39.
+📏 Size còn hàng: 40, 41, 43.
+Size đã hết: 38, 39, 42.
 
 - Đế TF đinh dăm thấp dạng khối, rải ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thuôn, thân có vân mịn. Lưỡi gà liền với cổ thun nên khi xỏ giày, phần cổ vẫn ôm chân ngay cả lúc chưa buộc dây. Giày có dây để chỉnh độ ôm ở mu bàn chân khi ra sân.

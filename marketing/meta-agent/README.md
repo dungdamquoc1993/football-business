@@ -329,6 +329,11 @@ hồng sọc đen còn 39, 40, 41, 42; Vapor 16 trắng móc tím đế xanh cò
 Admin 116 đôi, trừ 22 đôi của 17 đơn chờ hãng lấy, còn 94 đôi có thể nhận đơn mới. Bản này thay bản 14:28. Dũng
 báo đã tải CSV lên Meta khoảng 15:20.
 
+Lượt rà khoảng 17:08 ngày 30/12, sau khi J&T lấy đợt trước: đã ghi SaleNote 3 đơn mới, mỗi đơn một đôi.
+Theo tồn Admin và các đơn vừa chốt, CSV chuyển sang hết size với Messi bạc sọc đen 38,
+Messi đen vàng sọc cam 43 và Vapor 16 trắng móc tím đế xanh 42. Cả ba phối vẫn còn size khác.
+Bản này thay bản 15:18. Chờ tải CSV lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
