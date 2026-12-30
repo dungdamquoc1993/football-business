@@ -311,8 +311,8 @@ Cập nhật 30/12 khoảng 14:12: khách được mời đổi sang F50 đỏ h
 Phối này còn 39, 40, 42; 25 dòng còn lại giữ nguyên, còn 94 đôi có thể nhận đơn mới. Bản CSV này thay bản
 14:03. Chờ Dũng tải CSV lên Meta.
 
-Cập nhật 30/12 khoảng 14:28: đơn mới 2 đôi lấy F50 xanh lá sọc đen 38 và để dành đôi F50 đỏ hồng sọc đen 40
-cuối cùng, nên đỏ hồng còn 39, 42. 25 dòng còn lại giữ nguyên, còn 93 đôi có thể nhận đơn mới. Bản này thay
+Cập nhật 30/12 khoảng 14:28: để dành đôi F50 đỏ hồng sọc đen 40 cuối cùng cho đơn mới, nên đỏ hồng còn 39, 42.
+F50 xanh lá sọc đen 38 vẫn giữ cho khách chốt trước. 25 dòng còn lại giữ nguyên, còn 93 đôi có thể nhận đơn mới. Bản này thay
 bản 14:12. Chờ Dũng tải CSV lên Meta.
 
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
