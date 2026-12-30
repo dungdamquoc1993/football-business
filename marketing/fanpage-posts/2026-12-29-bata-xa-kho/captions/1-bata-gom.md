@@ -1,5 +1,6 @@
 ĐÓNG CỬA SHOP, XẢ HẾT KHO
-Giày Bata đá bóng chỉ từ 80K/ĐÔI, BAO SHIP
+Bata ráp đế TF 100K/đôi • Bata đế bệt 80K/đôi
+Cả hai loại đều bao ship
 Còn đúng 12 đôi, size 39 đến 43
 
 Bata ráp đế TF, đá sân cỏ nhân tạo: 100K (giá cũ 188K)

@@ -1,6 +1,6 @@
-# Bata 100k và 80k, xả kho đóng cửa — chờ sau F50
+# Bata 100k và 80k, xả kho đóng cửa
 
-Một bài gom 12 đôi, chưa đăng. Dũng quyết ngày 28/12: lên F50 trước, xem ổn rồi mới lên Bata.
+Một bài gom 12 đôi. Ngày 30/12, Dũng chốt mở đầu bằng giá từng loại: ráp đế TF 100.000đ/đôi, đế bệt 80.000đ/đôi, cả hai bao ship. Dũng sẽ tự đăng và báo lại khi muốn chạy ads. Caption đã cập nhật cả trong repo và bộ Desktop.
 [Metadata và hash ảnh](posts.json), caption trong `captions/`. Bộ giao Desktop: `Bata-xa-kho-cho-dang`.
 
 Tồn Admin 08:45 ngày 29/12, sau khi xuất đôi đế bệt sọc đỏ 40 qua TikTok: ráp đế TF 8 đôi (sọc đỏ đế trắng 40, 41, 42; xanh ngọc 40×1, 42×2;
@@ -17,3 +17,14 @@ Dũng nghiêng về 50.000đ/ngày cho cả bài vì giá 80–100k dễ kéo kh
 
 Đợt Noel hai quảng cáo Bata tốn khoảng 47.000–49.000đ mỗi lượt mua Meta, lúc giá còn 138–163k.
 Chưa có số ở mức giá 80–100k.
+
+## Cập nhật Meta — 30/12/2026
+
+Dũng dặn chờ giao việc sau khi tự đăng. Khi được giao, dùng Ads token với đúng ID bài Dũng đăng.
+Mức Dũng nêu trước khi hoãn là 30.000đ/ngày cho một bài.
+
+Hai bản nháp Page 693218564214489_1500093942336546 (CTA đính kèm liên kết) và
+693218564214489_1500094235669850 (đủ sáu ảnh) vẫn chưa xuất bản. Tài khoản
+814094494973387 có campaign 120255436977070057 và ad set 120255436977340057
+đều PAUSED. Creative 29094410303570949 trỏ bản nháp sáu ảnh. Meta từ chối
+tạo ad Messenger từ creative này. Kiểm tra trực tiếp xác nhận ad set chưa có ad.
