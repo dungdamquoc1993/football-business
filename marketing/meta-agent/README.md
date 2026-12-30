@@ -288,6 +288,25 @@ mới. Tiempo đỏ trắng móc đen 44 có 2 khách chốt nhưng chỉ còn 1
 
 19 dòng còn lại giữ nguyên. Bản CSV này thay bản 29/12 16:41. Chờ Dũng tải CSV lên Meta.
 
+Lượt rà 30/12 khoảng 14:03: tồn thực 115 đôi, cộng 2 đôi F50 xanh lá sọc đen 40 đang hoàn về trong ngày.
+Trừ 21 đôi của các đơn đã chốt và 3 đôi để dành mời khách bị thiếu hàng đổi mẫu, còn 93 đôi có thể nhận
+đơn mới. Mười phối đổi:
+
+- Tiempo trắng móc vàng hết 45. Tiempo xanh dương móc bạc hết 44.
+- Messi bạc sọc đen hết 43.
+- Bata ráp đế: sọc xanh ngọc hết 40, sọc đỏ đế trắng hết 41. Trắng bạc và sọc đỏ đế đỏ hết 39, chuyển
+  `out of stock`; đôi sọc đỏ đế đỏ 39 đang để dành mời khách đổi.
+- F50 xanh lá sọc đen hết 38, 40, 42, chỉ còn 41. F50 đỏ hồng sọc đen hết 41 và 42; đôi 42 đang để dành
+  mời khách đổi.
+- Vapor 16 trắng móc tím đế xanh hết 41, đôi này đang để dành mời khách đổi.
+
+16 dòng còn lại giữ nguyên. Bản CSV này thay bản 09:05. Chờ Dũng tải CSV lên Meta. Khách từ chối đôi
+để dành thì mở lại size đó.
+
+Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
+hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
+nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
+
 ### Cập nhật size hoặc giá trên Meta
 
 1. Sau khi đối chiếu size bán được và giá đã chốt, sửa đúng dòng theo mẫu
