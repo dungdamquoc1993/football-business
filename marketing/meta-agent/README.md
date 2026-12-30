@@ -339,6 +339,10 @@ Sau khi dành đúng ba đôi cuối cho hai đơn, CSV chuyển sang hết Tiem
 Tiempo xanh nhạt trắng móc chanh 43 và Bata đế bệt trắng sọc xanh 42. Cả ba phối vẫn còn size khác.
 Bản này thay bản 17:08. Chờ tải CSV lên Meta.
 
+Cập nhật khoảng 17:28 ngày 30/12: Dũng dành đôi Bata đế bệt trắng sọc đỏ 41 cuối cùng cho đơn TikTok sẽ gửi.
+CSV chuyển size 41 sang hết hàng, phối này còn size 43. Đôi size 41 chờ bàn giao và vẫn nằm trong tồn Admin.
+Theo lượt rà 17:27, sau khi dành thêm đôi TikTok thì còn 87 đôi có thể nhận đơn mới. Chờ tải CSV lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
