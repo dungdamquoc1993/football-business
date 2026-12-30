@@ -40,6 +40,10 @@ là đề xuất của agent, Dũng có thể đổi lại. Mô tả không còn
 vào “Size đã hết” cho đến khi rõ. AI vẫn chuyển shop khi khách muốn từ 2 đôi
 cùng màu và cùng size. Tách mô tả nếu danh sách size khác giữa hai phối.
 
+Khách mới hẹn qua shop xem hoặc lấy thì chưa trừ, kể cả khi shop đã nhắn giữ
+đôi đó. Size vẫn để “Size còn hàng” cho tới khi khách mua hoặc chốt đơn
+(Dũng chốt 30/12).
+
 AI chỉ biết tồn theo bản CSV gần nhất. Size một đôi vừa có người chốt thì
 cập nhật và re-upload CSV sớm để tránh hai khách cùng chốt một đôi. Nếu bị
 trùng, ưu tiên khách chốt trước và mời khách sau đổi màu hoặc mẫu còn size.
@@ -278,8 +282,9 @@ mới. Tiempo đỏ trắng móc đen 44 có 2 khách chốt nhưng chỉ còn 1
 - Messi bạc sọc đen có lại 38, 40.
 - F50 xanh lá sọc đen có lại 38, vẫn nhận 40. F50 trắng đỏ sọc xanh hết 43, chuyển `out of stock`.
 - Vapor 16 trắng cam đế xanh hết 41.
-- Vapor 17 hồng chuyển `out of stock` vì đôi 43 cuối giữ cho khách hẹn trưa 30/12. Khách không lấy thì
-  mở lại 43.
+- Vapor 17 hồng chuyển `out of stock` vì đôi 43 cuối giữ cho khách hẹn trưa 30/12. Trừ như vậy là
+  sớm theo quy tắc Dũng chốt sau đó. Đôi này đã bán ngoài cùng ngày, phiếu xuất Admin
+  `BAN-20261230-A987B260`, nên dòng CSV giữ nguyên.
 
 19 dòng còn lại giữ nguyên. Bản CSV này thay bản 29/12 16:41. Chờ Dũng tải CSV lên Meta.
 
