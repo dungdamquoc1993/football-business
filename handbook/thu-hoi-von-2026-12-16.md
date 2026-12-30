@@ -191,3 +191,9 @@ Dũng đổi cách chia, thay ví dụ "tồn 5 cấp 3" ngày 22/12:
 File tồn thấp tải 16h19 ngày 24/12 có 35 SKU, chưa phải toàn shop. Tổng lượng
 trong file đã khớp nguyên tắc này, riêng Bata sọc đỏ 42 giữ tổng 1 vì sàn đang
 khóa 1 đôi. Các SKU ngoài file chưa đối chiếu.
+
+### Dừng dần TikTok Shop — 30/12/2026
+
+Dũng cho biết TikTok đã ngừng lại, sẽ gỡ bớt các mẫu rẻ, chờ các đơn còn lại xong
+thì dừng hẳn. Khi trùng một đôi giữa hai kênh, đơn Facebook đã chốt được giữ, đơn
+TikTok hủy. Áp dụng ngay cho Bata ráp đế sọc đỏ đế trắng 41 cuối cùng.
