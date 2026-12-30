@@ -318,6 +318,10 @@ bản 14:12. Chờ Dũng tải CSV lên Meta.
 Lúc 14:50 30/12: có thêm đơn lấy 1 đôi Vapor 16 trắng móc tím 42, size này còn 1 đôi nên CSV không đổi, còn 92 đôi
 có thể nhận đơn mới. 14:46 AI vẫn báo còn F50 xanh lá sọc đen 42 dù CSV từ 14:03 đã ghi hết.
 
+Lúc 15:00 30/12: có đơn lấy 1 đôi Tiempo xanh nhạt trắng móc chanh 40, size này còn 2 đôi. Khách này bỏ đôi F50 đỏ
+hồng sọc đen 40, đôi đó để dành mời khách đang thiếu xanh lá 40 nên CSV vẫn ghi hết. Đôi Bata trắng sọc đỏ đế đỏ 39
+để dành đã có khách nhận. CSV không đổi, còn 91 đôi có thể nhận đơn mới.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
