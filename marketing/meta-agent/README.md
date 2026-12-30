@@ -307,6 +307,10 @@ Lúc 14:09 ngày 30/12 đã nhập kho 2 đôi F50 xanh lá sọc đen 40 hoàn 
 Tồn Admin thành 117 đôi và đã gồm 2 đôi này, các lượt rà sau không cộng riêng nữa. Cả 3 đôi size 40 đã có
 khách chốt nên CSV không đổi.
 
+Cập nhật 30/12 khoảng 14:12: khách được mời đổi sang F50 đỏ hồng sọc đen 42 đã từ chối, nên mở lại size 42.
+Phối này còn 39, 40, 42; 25 dòng còn lại giữ nguyên, còn 94 đôi có thể nhận đơn mới. Bản CSV này thay bản
+14:03. Chờ Dũng tải CSV lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
