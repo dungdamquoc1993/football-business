@@ -293,3 +293,8 @@ Hai bài chung một nhóm 100.000đ/ngày, bật 11:35. Tổng đang chạy là
 
 Hai bài chung một nhóm 100.000đ/ngày, bật 08:54. Messi giữ cả hai nhóm, tổng đang chạy là
 500.000đ/ngày. [Hồ sơ, ID và mốc xử lý](2026-12-29-f50-168k-messenger/README.md).
+
+## Campaign Messenger Bata 100k và 80k ngày 30/12/2026
+
+Một bài, một nhóm 30.000đ/ngày, bật lúc 08:45 theo giờ Việt Nam.
+[Hồ sơ triển khai](2026-12-30-bata-100k-80k-messenger/README.md).

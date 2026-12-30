@@ -28,3 +28,8 @@ Hai bản nháp Page 693218564214489_1500093942336546 (CTA đính kèm liên k�
 814094494973387 có campaign 120255436977070057 và ad set 120255436977340057
 đều PAUSED. Creative 29094410303570949 trỏ bản nháp sáu ảnh. Meta từ chối
 tạo ad Messenger từ creative này. Kiểm tra trực tiếp xác nhận ad set chưa có ad.
+
+Dũng tự đăng lúc 08:43 giờ Việt Nam. Meta xác nhận caption có hai mức giá
+và sáu ảnh đính kèm. Bài này được dùng cho camp Messenger 30.000đ/ngày.
+[Bài đã đăng](https://www.facebook.com/1036915915321020/posts/1500098439002763).
+[Hồ sơ camp](../../ads/2026-12-30-bata-100k-80k-messenger/README.md).

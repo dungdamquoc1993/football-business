@@ -14,7 +14,7 @@
     "XS-BATA-RAP-DE-TRANG-SOC-DO"
    ],
    "caption_file": "captions/1-bata-gom.md",
-   "status": "prepared",
+   "status": "published",
    "page_id": "693218564214489",
    "photos": [
     {
@@ -47,6 +47,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-bata-rap-de/white-red-v1/02-doi-goc-cheo.png",
      "sha256": "a2adc6860ca120ecc21ef77f2e7df82f78e8b684c452a8a7efb26ae074d2b006"
     }
+   ],
+   "post_id": "693218564214489_1500098439002763",
+   "permalink_url": "https://www.facebook.com/1036915915321020/posts/1500098439002763",
+   "published_at": "2026-12-30T08:42:59+07:00",
+   "verified_at": "2026-12-30T08:45:25+07:00",
+   "live_photo_ids_in_order": [
+    "1500098029002804",
+    "1500098022336138",
+    "1500098015669472",
+    "1500098145669459",
+    "1500098182336122",
+    "1500098199002787"
    ]
   }
  ]
