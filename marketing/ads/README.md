@@ -304,3 +304,9 @@ Một bài, một nhóm 30.000đ/ngày, bật lúc 08:45 theo giờ Việt Nam.
 Dũng tắt camp Vapor 16, camp F50 và bài Tiempo đỏ đen vì sắp hết hàng. Đọc lại Meta 10:31, còn chạy
 Tiempo 150.000đ, Messi 100.000đ, Bata 30.000đ, tổng 280.000đ/ngày. Dũng dự định khoảng 02/01 xem lại
 rồi mới tính chỉnh camp hoặc đăng bài mới.
+
+## Campaign Messenger xả size lẻ ngày 31/12/2026
+
+Dũng tắt Messi. Ba bài F50, Vapor 17, Vapor 16 chung một nhóm 80.000đ/ngày, bật 11:01. Cùng Tiempo
+150.000đ và Bata 30.000đ, tổng đang chạy là 260.000đ/ngày.
+[Hồ sơ, ID và mốc xử lý](2026-12-31-xa-size-le-messenger/README.md).

@@ -102,3 +102,9 @@ Dũng tự tắt nhóm 2 `120255394836920057` (50.000đ/ngày) theo dự định
 09:27: ad set PAUSED từ 09:26, nhóm 1 vẫn ACTIVE 100.000đ/ngày với hai bài đen vàng và trắng hồng.
 Hôm nay nhóm 2 đã chi 7.196đ, 2 hội thoại. Tồn Messi bán được sau khi trừ đơn đã chốt là 24 đôi:
 đen vàng 11, trắng hồng 6, xanh than 5, bạc 2.
+
+## Tắt camp — 31/12/2026
+
+Dũng tự tắt campaign, đọc lại Meta 10:59: PAUSED, hôm nay đã chi 15.566đ. Còn bán được 19 đôi: đen vàng
+9, trắng hồng 5, xanh than 4, bạc 1. Dũng dự định chờ các đơn 168.000đ giao xong rồi giảm còn 148.000đ
+để đẩy nốt. Chưa đổi giá, giá hiện hành vẫn 168.000đ.
