@@ -38,6 +38,14 @@ Các camp đang chạy giữ nguyên thêm vài hôm, 30–31/12 xem lại rồi
 F50, Vapor 80.000đ/ngày. Tổng còn 260.000đ/ngày, dự định xem lại khoảng 02/01. Messi dự định giảm còn
 148.000đ sau khi các đơn cũ giao xong, chưa áp dụng. Chi tiết ở [hồ sơ ads](../marketing/ads/README.md).
 
+### Ưu tiên dứt điểm nhanh — Dũng nói 31/12/2026
+
+Tiền và hàng hoàn về chậm cũng được. Quan trọng là đẩy hết hàng để Dũng nhẹ đầu làm các dự án
+khác. Khi tư vấn giá, ads hay phần tồn cuối, ưu tiên bán nhanh và ít việc phải theo dõi hơn là thu thêm từng đồng.
+
+Còn 75 đôi bán được lúc 17:00 ngày 31/12. Agent đề xuất đặt ngày dừng bán lẻ 07/01, phần còn lại
+bán cả lô một lần. Dũng chưa chốt.
+
 ## Điều chỉnh ngày 23/12/2026
 
 - Messi 19 TF giảm từ 243.275đ xuống **190.000đ/đôi** trên Messenger.
