@@ -353,6 +353,10 @@ Khoảng 10:20 ngày 31/12: Dũng báo đã tải CSV 09:45 lên Meta và đôi 
 ngày 30/12. Đã xuất kho phiếu `TIKTOK-20261230-B5254A10`, Admin còn 88 đôi, các lượt rà sau không trừ riêng đôi này nữa.
 Trừ 8 đơn chốt sáng nay và 1 đôi Tiempo 41 khách đã đồng ý đổi (chờ rõ màu) thì còn 79 đôi có thể nhận đơn mới. CSV không đổi.
 
+Khoảng 15:45 ngày 31/12: rà lại sau thêm 1 đơn chốt Tiempo xanh nhạt trắng móc chanh 41 (Admin 3 đôi, trừ đơn này còn 2).
+Không size nào chuyển sang hết nên CSV không đổi, không cần tải lại lên Meta. Còn 78 đôi có thể nhận đơn mới.
+Trong ngày AI vẫn nhận nhầm Vapor 16 trắng móc tím 42 và báo nhầm Tiempo đỏ trắng móc đen 44 còn hàng, dù CSV đã ghi hết.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
