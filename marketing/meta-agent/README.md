@@ -360,6 +360,9 @@ Trong ngày AI vẫn nhận nhầm Vapor 16 trắng móc tím 42 và báo nhầm
 Khoảng 16:40 ngày 31/12: rà lại sau thêm 1 đơn chốt Tiempo trắng móc vàng 40 (Admin 4 đôi, trừ đơn này còn 3).
 Không size nào chuyển sang hết nên CSV không đổi, không cần tải lại lên Meta. Còn 77 đôi có thể nhận đơn mới.
 
+Khoảng 16:42 ngày 31/12: thêm 1 đơn chốt Messi 19 trắng hồng 42 (Admin 2 đôi, trừ đơn này còn 1).
+CSV vẫn không đổi. Còn 76 đôi có thể nhận đơn mới. Trong hội thoại này AI báo nhầm giá 248k của Tiempo đỏ cho đôi Messi 168k khách đang hỏi.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
