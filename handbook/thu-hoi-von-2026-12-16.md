@@ -43,8 +43,9 @@ F50, Vapor 80.000đ/ngày. Tổng còn 260.000đ/ngày, dự định xem lại k
 Tiền và hàng hoàn về chậm cũng được. Quan trọng là đẩy hết hàng để Dũng nhẹ đầu làm các dự án
 khác. Khi tư vấn giá, ads hay phần tồn cuối, ưu tiên bán nhanh và ít việc phải theo dõi hơn là thu thêm từng đồng.
 
-Còn 75 đôi bán được lúc 17:00 ngày 31/12. Agent đề xuất đặt ngày dừng bán lẻ 07/01, phần còn lại
-bán cả lô một lần. Dũng chưa chốt.
+Hướng Dũng định: vẫn cố đẩy nhanh nhưng không đặt ngày dừng cứng. Khi tổng tồn xuống dưới 20 hoặc dưới
+10 đôi thì chạy một camp siêu rẻ cho hết, chấp nhận lỗ. Giá và ngưỡng cụ thể chưa chốt.
+Lúc 17:00 ngày 31/12 còn 75 đôi bán được.
 
 ## Điều chỉnh ngày 23/12/2026
 
