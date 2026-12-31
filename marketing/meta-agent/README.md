@@ -363,6 +363,9 @@ Không size nào chuyển sang hết nên CSV không đổi, không cần tải 
 Khoảng 16:42 ngày 31/12: thêm 1 đơn chốt Messi 19 trắng hồng 42 (Admin 2 đôi, trừ đơn này còn 1).
 CSV vẫn không đổi. Còn 76 đôi có thể nhận đơn mới. Trong hội thoại này AI báo nhầm giá 248k của Tiempo đỏ cho đôi Messi 168k khách đang hỏi.
 
+Khoảng 17:00 ngày 31/12: thêm 1 đơn chốt Vapor 16 xanh coban sọc hồng 43, đôi cuối cùng, shop bớt còn 200.000đ cho khách này.
+CSV chuyển màu xanh coban sang hết hàng. Giá niêm yết các đôi Vapor 16 còn lại giữ 248k. Còn 75 đôi có thể nhận đơn mới. Chờ tải CSV lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
