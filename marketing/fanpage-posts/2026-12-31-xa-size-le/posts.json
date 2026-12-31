@@ -1,0 +1,118 @@
+{
+ "campaign": "Xả nốt size lẻ F50, Vapor 17, Vapor 16",
+ "prepared_at": "2026-12-31",
+ "desktop_handoff": "/Users/dung/Desktop/Xa-size-le-dang-bai-31-12",
+ "posts": [
+  {
+   "content_key": "1-f50",
+   "catalog_ids": [
+    "WINBRO-F50-HYPERFAST-DO-HONG-SOC-DEN",
+    "WINBRO-F50-HYPERFAST-XANH-LA-SOC-DEN"
+   ],
+   "caption_file": "captions/1-f50.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/01-red-IMG_3114-upper-and-outsole-crossed-imagegen-v01.png",
+     "sha256": "67a3f8f3d04dc0226d970f9855307ba88ed2ced969e5594dbda434b690a2db22"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/03-doi-lo-de.png",
+     "sha256": "713a2565ccded2828cd6a02fa5ca1a92dbe50de6438273f5b2b6b05c0a76bb8b"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/09-red-IMG_3113-overhead-pair-imagegen-v01.png",
+     "sha256": "912dae4e1b29511241d60241fe71f10bb8a1e88f61d46bdf2abcbf44ef9a3382"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/02-doi-goc-cheo.png",
+     "sha256": "d6525da0d1388c0be600ed257e2891452b26ceeb6000b08f2142cda5bbfc5398"
+    },
+    {
+     "position": 5,
+     "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/02-red-IMG_3106-side-profile-wide-imagegen-v01.png",
+     "sha256": "195feb26ec026880e641bced86a0c4aa65e53fd7911008c81ca6760f29c0d548"
+    }
+   ]
+  },
+  {
+   "content_key": "2-vapor17",
+   "catalog_ids": [
+    "XS-VAPOR17-DO",
+    "XS-VAPOR17-TRANG-VANG"
+   ],
+   "caption_file": "captions/2-vapor17.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/03-doi-goc-cheo.png",
+     "sha256": "b0ab7d59c899cfc79be521c49da5ca4ff4044a534b4febafb4109bdc601a4ee1"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/03-doi-goc-cheo.png",
+     "sha256": "98e34a28b58458eb46ed9a2fea2b9693c021f0a934b547f10679fd47a7d0251b"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/04-nhin-tu-tren.png",
+     "sha256": "b8f86fb275065245006158b92d691dda6f5b9a1938d6c7dd81301b2247ace94a"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/04-nhin-tu-tren.png",
+     "sha256": "0f2f3082295518aae71b9b0a9ef5e8aa338cfdfad965c3404a2c9d29cb112fec"
+    },
+    {
+     "position": 5,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/05-doi-lo-de.png",
+     "sha256": "20f8554088b54d49ce10cd444f2510373831a5f698b380f76f69d0b2211ea6ce"
+    }
+   ]
+  },
+  {
+   "content_key": "3-vapor16",
+   "catalog_ids": [
+    "WINBRO-VAPOR16-TRANG-MOC-TIM",
+    "WINBRO-VAPOR16-XANH-COBAN-SOC-HONG"
+   ],
+   "caption_file": "captions/3-vapor16.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/03-doi-lo-de.png",
+     "sha256": "667af4323d19b5ce2932d8f3f196b5db7d828016ff110cacb2d5eb7ea90ee882"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/02-doi-goc-cheo.png",
+     "sha256": "1849f1e32fa681fb4c255bc9ce77fd0b3d0647937215f275e0d2f9b9edf2f7bb"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/04-WORKSPACE/sources/legacy-ai/Winbro/winbro-az02-tf/wb17-xanh-duong-moc-hong/02-doi-goc-cheo.png",
+     "sha256": "b53cadd0b2d76756c142de831a76f3be6ac52b1a42129c90a74c9243d0c83fdf"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/01-than-ngang.png",
+     "sha256": "6a043d4ffa4eef4484d925450d27001b3add50d7664bb201f7d6733131f5c7e5"
+    },
+    {
+     "position": 5,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/04-can-than.png",
+     "sha256": "16accfcc66bf1e05189940dcebaee65072e37e60702cc2cc8e7925822539f5fc"
+    }
+   ]
+  }
+ ]
+}
