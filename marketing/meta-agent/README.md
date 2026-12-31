@@ -357,6 +357,9 @@ Khoảng 15:45 ngày 31/12: rà lại sau thêm 1 đơn chốt Tiempo xanh nhạ
 Không size nào chuyển sang hết nên CSV không đổi, không cần tải lại lên Meta. Còn 78 đôi có thể nhận đơn mới.
 Trong ngày AI vẫn nhận nhầm Vapor 16 trắng móc tím 42 và báo nhầm Tiempo đỏ trắng móc đen 44 còn hàng, dù CSV đã ghi hết.
 
+Khoảng 16:40 ngày 31/12: rà lại sau thêm 1 đơn chốt Tiempo trắng móc vàng 40 (Admin 4 đôi, trừ đơn này còn 3).
+Không size nào chuyển sang hết nên CSV không đổi, không cần tải lại lên Meta. Còn 77 đôi có thể nhận đơn mới.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
