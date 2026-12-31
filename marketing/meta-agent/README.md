@@ -343,6 +343,12 @@ Cập nhật khoảng 17:28 ngày 30/12: Dũng dành đôi Bata đế bệt tr�
 CSV chuyển size 41 sang hết hàng, phối này còn size 43. Đôi size 41 chờ bàn giao và vẫn nằm trong tồn Admin.
 Theo lượt rà 17:27, sau khi dành thêm đôi TikTok thì còn 87 đôi có thể nhận đơn mới. Chờ tải CSV lên Meta.
 
+Cập nhật khoảng 09:45 ngày 31/12: thêm 8 đơn chốt, mỗi đơn một đôi, đã ghi SaleNote và chưa có vận đơn.
+CSV chuyển sang hết: Tiempo đỏ trắng móc đen 40, Messi bạc sọc đen 40, Bata ráp trắng sọc đỏ đế trắng 40
+và Vapor 16 trắng cam đế xanh 43. Vapor 16 trắng cam đế xanh hết toàn bộ size nên chuyển `out of stock`.
+Tồn Admin 89 đôi giày, trừ 8 đơn này và đôi Bata đế bệt 41 dành cho TikTok thì còn 80 đôi có thể nhận đơn mới,
+đã gồm 1 đôi Tiempo xanh dương móc bạc 41 hoàn về nhập kho sáng 31/12. Bản này thay bản 17:28. Chờ tải CSV lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
