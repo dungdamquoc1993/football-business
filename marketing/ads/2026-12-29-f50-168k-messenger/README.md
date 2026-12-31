@@ -41,3 +41,8 @@ Chép từ camp Vapor 16 ngày 28/12, tạo ở trạng thái tắt và đối c
 18–44 Việt Nam, Facebook Feed, tối ưu hội thoại Messenger, ghi nhận 1 ngày sau nhấp, không có ngày
 kết thúc, lời chào tiếng Việt cũ, các tính năng tự chỉnh nội dung tắt. Meta v24.0, bật và đọc lại
 lúc 08:54 giờ Việt Nam: campaign và ad set ACTIVE, hai quảng cáo IN_PROCESS. Chưa kiểm tra phân phối.
+
+## Tắt camp — 31/12/2026
+
+Dũng tự tắt campaign lúc 10:28. Đọc lại Meta 10:31: campaign PAUSED. Còn bán được 8 đôi: xanh lá 4
+(đều 41), đỏ hồng 4 (39–42, mỗi size 1). Bán nốt qua inbox.

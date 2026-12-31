@@ -298,3 +298,9 @@ Hai bài chung một nhóm 100.000đ/ngày, bật 08:54. Messi giữ cả hai nh
 
 Một bài, một nhóm 30.000đ/ngày, bật lúc 08:45 theo giờ Việt Nam.
 [Hồ sơ triển khai](2026-12-30-bata-100k-80k-messenger/README.md).
+
+## Thu gọn còn ba camp ngày 31/12/2026
+
+Dũng tắt camp Vapor 16, camp F50 và bài Tiempo đỏ đen vì sắp hết hàng. Đọc lại Meta 10:31, còn chạy
+Tiempo 150.000đ, Messi 100.000đ, Bata 30.000đ, tổng 280.000đ/ngày. Dũng dự định khoảng 02/01 xem lại
+rồi mới tính chỉnh camp hoặc đăng bài mới.

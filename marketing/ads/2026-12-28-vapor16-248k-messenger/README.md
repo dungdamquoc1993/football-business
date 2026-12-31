@@ -34,3 +34,8 @@ Chưa kiểm tra phân phối.
 
 F50 168k chạy camp riêng 100.000đ/ngày sau Vapor 1–2 ngày. Bata chưa mở camp, mời khách
 đang chốt mẫu khác mua thêm.
+
+## Tắt camp — 31/12/2026
+
+Dũng tự tắt campaign lúc 10:24. Đọc lại Meta 10:31: campaign PAUSED. Đã chi khoảng 303.000đ, còn bán
+được 4 đôi: trắng móc tím 40, 41, 43 và xanh coban 43. Bán nốt qua inbox.

@@ -37,3 +37,10 @@ Messenger, ghi nhận 1 ngày sau nhấp, không có ngày kết thúc, lời ch
 cũ, các tính năng tự chỉnh nội dung tắt. Meta v24.0, bật khoảng 16:36 giờ Việt
 Nam. Đọc lại thấy campaign và ad set ACTIVE, bốn quảng cáo đang chờ Meta xử lý
 hoặc duyệt. Chưa kiểm tra phân phối.
+
+## Tắt bài đỏ đen — 31/12/2026
+
+Dũng tự tắt ad `120255404653920057` lúc 10:25. Đọc lại Meta 10:31: PAUSED, ba bài xanh dương, xanh
+chanh, trắng vàng ACTIVE, ngân sách vẫn 150.000đ/ngày. Lý do: từ 27/12 bài đỏ dùng khoảng 90% tiền
+camp trong khi đỏ còn bán được 2 đôi (39, 42); ba màu kia còn 36 đôi, chưa trừ 1 đôi 41 đang chờ
+chốt màu, và gần như chưa được phân phối. Dũng dự định xem lại ngày 02/01.

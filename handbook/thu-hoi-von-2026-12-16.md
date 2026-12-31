@@ -34,6 +34,9 @@ các mẫu 168.000đ gần hòa hoặc lỗ.
 
 Các camp đang chạy giữ nguyên thêm vài hôm, 30–31/12 xem lại rồi mới tính điều chỉnh.
 
+**31/12:** Dũng tắt camp Vapor 16, F50 và bài Tiempo đỏ, còn 280.000đ/ngày; dự định xem lại khoảng
+02/01. Chi tiết ở [hồ sơ ads](../marketing/ads/README.md).
+
 ## Điều chỉnh ngày 23/12/2026
 
 - Messi 19 TF giảm từ 243.275đ xuống **190.000đ/đôi** trên Messenger.
