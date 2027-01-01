@@ -10,6 +10,7 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
+- [01/01 — 3 bài Messi 148k và 1 bài Tiempo đỏ 2 đôi cuối, đã soạn, chờ Dũng đăng](2027-01-01-messi-148k-tiempo-do/README.md).
 - [01/01 — 3 bài Vapor 16 trắng móc tím, Vapor 17 trắng vàng và đỏ, đã đăng, đang chạy ads](2027-01-01-vapor-tach-mau/README.md).
 - [01/01 — 2 bài Winbro F50 tách đỏ hồng và xanh lá, đã đăng, đang chạy ads](2027-01-01-f50-tach-mau/README.md).
 - [31/12 — 3 bài xả size lẻ F50, Vapor 17, Vapor 16, đã đăng, ads tắt ngày 01/01](2026-12-31-xa-size-le/README.md).

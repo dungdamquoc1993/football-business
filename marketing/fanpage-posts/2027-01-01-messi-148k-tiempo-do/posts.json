@@ -1,0 +1,156 @@
+{
+ "campaign": "Messi 148k ba màu và Tiempo đỏ 2 đôi cuối",
+ "prepared_at": "2027-01-01",
+ "desktop_handoff": "/Users/dung/Desktop/Messi-Tiempo-dang-bai-01-01",
+ "posts": [
+  {
+   "content_key": "1-messi-den-vang",
+   "catalog_ids": [
+    "XS-MESSI-DEN-VANG-SOC-CAM"
+   ],
+   "caption_file": "captions/1-messi-den-vang.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/01-mat-ngoai.png",
+     "sha256": "9a2bd319e8b223689659bb39b58d52f0e448ffeef51e45cb0e483a9d2ca330ce"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/02-doi-goc-cheo.png",
+     "sha256": "8b8140061f4061cd1ec7c6bc2d4c5f40fb70190aa48f6358987b354cc0d1612c"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/03-nhin-tu-tren.png",
+     "sha256": "d1879edec6e6726bce12bffd779e4a32dc7569ccd72c86b5510af71ec89957e4"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/black-yellow-v1/04-doi-lo-de.png",
+     "sha256": "f15ea4d63f6e2c17fe7668ff25db995af02e75632bca06f8f50947dd482fd50b"
+    }
+   ]
+  },
+  {
+   "content_key": "2-messi-trang-hong",
+   "catalog_ids": [
+    "XS-MESSI-TRANG-HONG"
+   ],
+   "caption_file": "captions/2-messi-trang-hong.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/01-mat-ngoai.png",
+     "sha256": "4e8c648bb42aa59ce133983493717eb9c78daafc148e014f81b4117e854f8931"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/02-doi-goc-cheo.png",
+     "sha256": "84481966b69b7c7f806c3f8ba37c1611143fff6cd5291d16505eadcf1f81a7ee"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/03-nhin-tu-tren.png",
+     "sha256": "d72773b249496daa2bbcd31ba1b32e922de8fd0057cead6abeb71352ece174f6"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/white-pink-v1/04-can-chat-lieu.png",
+     "sha256": "3842f5c87f58e5e5e21259dfd09c80bae45025ce3e25096f7e6846cca1d61597"
+    }
+   ]
+  },
+  {
+   "content_key": "3-messi-xanh-than",
+   "catalog_ids": [
+    "XS-MESSI-XANH-THAN-BAC-SOC-CAM"
+   ],
+   "caption_file": "captions/3-messi-xanh-than.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/01-mat-ngoai.png",
+     "sha256": "695253745c1fb9c4a89711439bfc5ca51082224eccac9a72f2b3c1733cdeba5a"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/02-doi-goc-cheo.png",
+     "sha256": "a0b0f33552ef129abd6488dcd146482954faaf5aa7b7f635dd0d424edfefecb2"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/03-nhin-tu-tren.png",
+     "sha256": "537d0e7e5df8ff0b3620841a7c877bc8f2ea98733a6d3907bb4f93fc438ce3fe"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-messi/navy-silver-orange-v1/04-doi-lo-de.png",
+     "sha256": "ade97783d047169d6e834050882d895319fa58ab835315b6f14f5680e575b78b"
+    }
+   ]
+  },
+  {
+   "content_key": "4-tiempo-do",
+   "catalog_ids": [
+    "XS-T8-DO-TRANG-MOC-DEN"
+   ],
+   "caption_file": "captions/4-tiempo-do.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/01-hero-pair-v4.png",
+     "sha256": "f0bbf44624cbdb7108c1ceadb6eb354d8ec08025b17a5f82993235d6042ed906"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/02-top-pair-v4.png",
+     "sha256": "7bc709e64918fbfba839c0545f977573c5e98b129482f3b3ee38d79ef6f03f46"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/03-outer-side-v4.png",
+     "sha256": "ea04d804ca014a948947f91a979e32ad5f025c49ed18b5d31d024f4d2e0db01b"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/04-inner-side-v4.png",
+     "sha256": "9669438a658ec6978e2c9b8ee295c138c30cf3cac698a0602ca311968c944d20"
+    },
+    {
+     "position": 5,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/05-full-outsole-v4.png",
+     "sha256": "ab501d2329faa95b19d43fce2ad0a568c3bd7e41dc3a4563b2e62c8b13e92e24"
+    },
+    {
+     "position": 6,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/06-straight-heel-v4.png",
+     "sha256": "11016a69ac53c93ba113e2d6dc06d7e5c28885b06d40cce209e1871af1647770"
+    },
+    {
+     "position": 7,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/07-collar-and-insole-v4.png",
+     "sha256": "8a53cbd75e8d73b0b612b77fb0933f831ded289a2057a5c8d50e6d82313f700c"
+    },
+    {
+     "position": 8,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/08-alternate-pair-v4.png",
+     "sha256": "ed11eb403eb81b151032d1392bff35ed6cbf10a187674902b3ee4257a4f349e1"
+    },
+    {
+     "position": 9,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/red-black-v4/09-alternate-pair-v4.png",
+     "sha256": "e374c2b8ebc250c8d50aa17a75f779cf9ebf618a387c7d1e1c1a3243ca12ef9d"
+    }
+   ]
+  }
+ ]
+}

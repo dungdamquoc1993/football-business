@@ -72,7 +72,7 @@ TikTok giữ giá riêng.
 - Bao ship đơn giày. Giá các mẫu giảm cùng lúc, bài đăng và camp lên dần theo mẫu,
   bắt đầu từ Vapor Elite 17.
 - Messi 19 giảm từ 168.000đ xuống 148.000đ theo Dũng chốt ngày 01/01/2027, áp cho khách hỏi mới trên
-  Messenger. Chưa chạy ads giá này, dự định lên camp khoảng tối 03/01 khi các đơn 168.000đ giao xong.
+  Messenger. Tối 01/01 Dũng chốt chạy ads giá này luôn, không chờ các đơn 168.000đ giao xong.
 - Đơn giá cũ đang giao mà khách phàn nàn thì có thể hạ COD, Dũng quyết từng đơn.
 
 ### Noel và cuối năm 2026 — đơn Messenger
