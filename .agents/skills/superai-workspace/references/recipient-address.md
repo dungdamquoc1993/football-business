@@ -32,12 +32,19 @@ hoặc đã đối chiếu được với nguồn. Giữ mốc riêng khi khách
 có nhiều cơ sở. Không thêm số nhà, tên đường hoặc tên cơ sở cụ thể chỉ vì
 kết quả tìm kiếm có vẻ khớp.
 
-**Mức kỹ cần thiết — Dũng xác nhận 28/12/2026:** Không cần địa chỉ đủ số nhà,
-thôn hoặc tên đường mới tạo đơn. Shipper còn gọi khách và nhiều khách nông thôn
-không có địa chỉ chi tiết. Tra nhanh, chọn tỉnh/huyện/xã sát nhất trong danh mục
-SuperAI, giữ nguyên lời khách ở `address` (kèm tên xã mới nếu khác tên cũ) và ghi
-`note` nhờ shipper gọi trước. Không giữ đơn chỉ vì thiếu chi tiết này. Báo Dũng
-đơn nào chọn xã theo phỏng đoán. SĐT vẫn phải có.
+**Mức kỹ cần thiết — Dũng yêu cầu 01/01/2027:** Trước khi tạo vận đơn, tra mạng
+từng địa chỉ để xác định đúng phường/xã cũ. Lý do: có đơn khách chỉ ghi số nhà và
+tên phường mới, agent đoán một phường cũ trong vùng gộp, hãng không giao được.
+
+- Khách ghi tên phường/xã mới gộp từ nhiều đơn vị cũ: tra tới tên đường, hẻm, toà
+  nhà, thôn hoặc ấp để chọn đơn vị cũ. Địa chỉ công khai cùng hẻm hoặc số nhà lân
+  cận là căn cứ tốt. Chỉ biết tên phường mới thì chưa đủ để chọn.
+- Không có tên đường hoặc thôn/ấp trong vùng gộp: báo Dũng hỏi khách trước khi tạo,
+  tiếp tục các đơn khác.
+- Đã xác định được xã cũ: thiếu số nhà, số căn hộ hoặc ngõ vẫn tạo được. Ghi `note`
+  nhờ shipper gọi trước. SĐT vẫn phải có.
+- Giữ lời khách ở `address`, kèm tên đơn vị mới hoặc cũ nếu khác nhau.
+- Khi báo kết quả, nêu đơn nào nguồn tra còn lệch nhau.
 
 ## Đối chiếu tên SuperAI và điền yêu cầu
 
@@ -85,6 +92,11 @@ SuperAI, giữ nguyên lời khách ở `address` (kèm tên xã mới nếu kh�
   để thu hẹp. Chỉ chọn `Tỉnh Hà Giang / Thành phố Hà Giang / Phường Trần Phú`
   khi điểm giao có bằng chứng thuộc Trần Phú cũ, ví dụ Dũng đã xác nhận.
   Danh mục hãng cũng có `Phường Minh Khai` trong cùng cây cũ.
+
+- **Tên phường mới trùng tên một phường cũ:** Khách ghi “TL37, An Phú Đông”. An Phú
+  Đông ở đây là phường mới, gộp cả Thạnh Lộc cũ. TL37 là đường Thạnh Lộc 37, nên
+  cây hãng là `Thành phố Hồ Chí Minh / Quận 12 / Phường Thạnh Lộc`. Thấy danh mục
+  hãng có đúng tên khách ghi thì vẫn kiểm theo tên đường.
 
 Các cây trong ví dụ đã tra chỉ đọc qua SuperAI. Tra lại danh mục hiện hành
 khi làm đơn. Ví dụ chỉ minh họa địa bàn và cách điền.
