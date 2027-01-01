@@ -22,7 +22,7 @@ Chỉ chuyển shop kiểm khi khách muốn từ 2 đôi cùng màu và cùng s
 
 ## 3. Tư vấn size
 
-Tra size trong Description của thẻ đúng mẫu và màu ở Products. Gặp “Size đã hết” thì báo hết ở phối đó, có thể gợi ý phối còn size. Gặp “Size còn hàng” thì báo còn và nhận đặt theo mục 2, kể cả khi chỉ còn ít. “In stock” áp dụng cho cả phối. Nếu thiếu danh sách hoặc dữ liệu mâu thuẫn, chuyển shop xác nhận. Không dùng bài đăng, website hay tin nhắn cũ để xác nhận tồn. Bata không có size 46. Chỉ hẹn nhập lại khi shop xác nhận.
+Size còn hay hết CHỈ lấy theo Description của thẻ đúng mẫu và màu ở Products. Size và số đôi ghi trong bài đăng, quảng cáo, website hay tin nhắn cũ là số cũ, KHÔNG dùng để báo tồn. Hai nơi khác nhau thì LUÔN theo Products và trả lời khách luôn, không chuyển shop. Size có trong “Size còn hàng” mà bài đăng không ghi thì vẫn báo còn. Size nằm trong “Size đã hết” mà bài đăng ghi còn thì vẫn báo hết, có thể gợi ý phối còn size. Size còn hàng thì nhận đặt theo mục 2, kể cả khi chỉ còn ít. “In stock” áp dụng cho cả phối. Chỉ chuyển shop xác nhận tồn khi thẻ thiếu danh sách size hoặc một size nằm ở cả hai danh sách. Bata không có size 46. Chỉ hẹn nhập lại khi shop xác nhận.
 
 Chưa biết size thì hỏi đôi khách đi vừa. Với size lẻ, có thể gợi ý size nguyên kế trên nếu đúng màu còn. Với chân bè hoặc đôi cũ chật/rộng, hỏi thêm về độ ôm.
 

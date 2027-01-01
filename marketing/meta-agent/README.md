@@ -369,6 +369,11 @@ CSV chuyển màu xanh coban sang hết hàng. Giá niêm yết các đôi Vapor
 Khoảng 17:40 ngày 31/12: thêm 1 đơn chốt Tiempo trắng móc vàng 42, đôi cuối cùng (Admin 2 đôi, dành cho hai đơn).
 CSV chuyển size 42 của màu này sang hết. Còn 74 đôi có thể nhận đơn mới. Bản này thay bản 17:00, chờ tải lên Meta.
 
+Khoảng 09:15 ngày 01/01/2027: nhập kho 2 đôi hoàn, phiếu `TIKTOK-HOAN-20270101-32B3E9D2`. CSV mở lại F50 đỏ hồng
+sọc đen 43 và Bata ráp đế trắng sọc xanh ngọc 40. Đối chiếu đủ 26 phối với Admin: khớp, 76 đôi giày. Chưa quét đơn
+chốt mới trên Messenger sau 17:40 ngày 31/12. Bản này thay bản 17:40, chờ tải lên Meta. Cùng lượt, sửa đoạn đầu mục 3
+của Instructions: bài đăng khác Products thì AI luôn theo Products và trả lời luôn. Chờ Dũng dán lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.

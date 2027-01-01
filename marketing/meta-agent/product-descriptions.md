@@ -298,8 +298,8 @@ Giá gốc 316.000đ/đôi. Giá xả kho còn 168.000đ/đôi.
 
 ### Đỏ hồng sọc đen
 
-📏 Size còn hàng: 39, 40, 41, 42.
-Size đã hết: 38, 43.
+📏 Size còn hàng: 39, 40, 41, 42, 43.
+Size đã hết: 38.
 
 - Đế TF đinh dăm thấp, cụm đinh góc cạnh ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.
