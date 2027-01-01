@@ -406,6 +406,10 @@ Khoảng 22:20 ngày 01/01/2027: Dũng bán ngoài 1 đôi Vapor 16 trắng móc
 size 41 sang hết, chỉ còn 43. Còn 60 đôi có thể nhận đơn mới, chưa quét Messenger sau 17:38. Bản này thay bản 17:40, chờ tải
 lên Meta.
 
+Khoảng 22:50 ngày 01/01/2027: Dũng xác nhận Bata ráp sọc đỏ đế trắng đã gửi đi hết, Admin sửa size 42 từ 1 về 0, phiếu kiểm
+`KIEM-20270101-06830ED6`. Một đôi F50 xanh lá 41 dành cho đơn TikTok đóng ngày 02/01, chưa xuất kho, size này còn 3 đôi.
+Admin 60 đôi giày, trừ đôi TikTok còn 59 đôi có thể nhận đơn mới. CSV không đổi.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
