@@ -313,5 +313,11 @@ Dũng tắt Messi. Ba bài F50, Vapor 17, Vapor 16 chung một nhóm 80.000đ/ng
 
 ## Camp F50 tách màu, 01/01/2027
 
-Dũng duyệt thêm 80.000đ/ngày, chạy song song camp xả size lẻ: đỏ hồng 50.000đ, xanh lá 30.000đ, mỗi bài một
+Dũng duyệt 80.000đ/ngày: đỏ hồng 50.000đ, xanh lá 30.000đ, mỗi bài một
 nhóm. Bật 14:10. [Hồ sơ, ID và mốc xử lý](2027-01-01-f50-tach-mau-messenger/README.md).
+
+## Camp Vapor tách mẫu, 01/01/2027
+
+Dũng chốt thay camp xả size lẻ bằng camp 80.000đ/ngày, Vapor 16 một nhóm 40.000đ, hai bài Vapor 17 chung một
+nhóm 40.000đ. Bật 14:23, camp xả size lẻ PAUSED. Cùng F50 80.000đ và Tiempo 150.000đ, các nhóm đang chạy có
+ngân sách ngày tổng 310.000đ. [Hồ sơ, ID và mốc xử lý](2027-01-01-vapor-tach-mau-messenger/README.md).

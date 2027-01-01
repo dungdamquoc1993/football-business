@@ -33,3 +33,6 @@ campaign và ad set ACTIVE. Chưa kiểm tra phân phối.
 
 Đọc Meta 14:10: bài F50 `120255450318800057` PAUSED, campaign cùng bài Vapor 17 và Vapor 16 vẫn ACTIVE. Dũng giữ
 80.000đ/ngày. F50 chuyển sang [camp riêng](../2027-01-01-f50-tach-mau-messenger/README.md).
+
+Dũng duyệt tắt campaign, đọc lại 14:23: PAUSED. Vapor 16 và 17 chuyển sang
+[camp tách mẫu](../2027-01-01-vapor-tach-mau-messenger/README.md).
