@@ -1,0 +1,100 @@
+{
+ "campaign": "Vapor tách ba mẫu ba bài",
+ "prepared_at": "2027-01-01",
+ "desktop_handoff": "/Users/dung/Desktop/Vapor-dang-bai-01-01",
+ "posts": [
+  {
+   "content_key": "1-vapor16-trang-moc-tim",
+   "catalog_ids": [
+    "WINBRO-VAPOR16-TRANG-MOC-TIM"
+   ],
+   "caption_file": "captions/1-vapor16-trang-moc-tim.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/01-than-ngang.png",
+     "sha256": "6a043d4ffa4eef4484d925450d27001b3add50d7664bb201f7d6733131f5c7e5"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/02-doi-goc-cheo.png",
+     "sha256": "1849f1e32fa681fb4c255bc9ce77fd0b3d0647937215f275e0d2f9b9edf2f7bb"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/03-doi-lo-de.png",
+     "sha256": "667af4323d19b5ce2932d8f3f196b5db7d828016ff110cacb2d5eb7ea90ee882"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/winbro-mercurial-vapor16/white-blue-purple-v1/04-can-than.png",
+     "sha256": "16accfcc66bf1e05189940dcebaee65072e37e60702cc2cc8e7925822539f5fc"
+    }
+   ]
+  },
+  {
+   "content_key": "2-vapor17-trang-vang",
+   "catalog_ids": [
+    "XS-VAPOR17-TRANG-VANG"
+   ],
+   "caption_file": "captions/2-vapor17-trang-vang.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/01-mat-ngoai.png",
+     "sha256": "6f99283ce1a2bff402b2ecab91c0c915752a7181f40c0316171e827ad5e3a92e"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/03-doi-goc-cheo.png",
+     "sha256": "98e34a28b58458eb46ed9a2fea2b9693c021f0a934b547f10679fd47a7d0251b"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/04-nhin-tu-tren.png",
+     "sha256": "0f2f3082295518aae71b9b0a9ef5e8aa338cfdfad965c3404a2c9d29cb112fec"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/white-gold-v1/05-doi-lo-de.png",
+     "sha256": "20f8554088b54d49ce10cd444f2510373831a5f698b380f76f69d0b2211ea6ce"
+    }
+   ]
+  },
+  {
+   "content_key": "3-vapor17-do",
+   "catalog_ids": [
+    "XS-VAPOR17-DO"
+   ],
+   "caption_file": "captions/3-vapor17-do.md",
+   "status": "prepared",
+   "page_id": "693218564214489",
+   "photos": [
+    {
+     "position": 1,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/01-mat-ngoai.png",
+     "sha256": "0247fd96444e6f60bbdb5f4ed819dc4f00b1332db555dfacc5e72b33a6cb759e"
+    },
+    {
+     "position": 2,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/03-doi-goc-cheo.png",
+     "sha256": "b0ab7d59c899cfc79be521c49da5ca4ff4044a534b4febafb4109bdc601a4ee1"
+    },
+    {
+     "position": 3,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/04-nhin-tu-tren.png",
+     "sha256": "b8f86fb275065245006158b92d691dda6f5b9a1938d6c7dd81301b2247ace94a"
+    },
+    {
+     "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-vapor-elite-17/red-white-v1/05-doi-lo-de.png",
+     "sha256": "ab917ea66a24e1abe2cad97804e53b6553412e6ec6928e35004d39dd36514557"
+    }
+   ]
+  }
+ ]
+}
