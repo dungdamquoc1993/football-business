@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **01/01/2027 khoảng 10:00 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **01/01/2027 khoảng 11:40 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -79,8 +79,8 @@ Giá gốc 188.000đ/đôi. Giá xả kho còn 100.000đ/đôi.
 
 ### Trắng, sọc xanh ngọc
 
-📏 Size còn hàng: 40, 42.
-Size đã hết: 39, 41, 43.
+📏 Size còn hàng: 40.
+Size đã hết: 39, 41, 42, 43.
 
 - Thân vải dệt thoáng, dây buộc để chỉnh độ ôm. Mũi bọc da lộn, tăng độ dày ở vùng tiếp xúc bóng.
 - Đế cao su đinh dăm TF đã ráp sẵn, dành cho sân cỏ nhân tạo sân 5, sân 7. Độ bám tùy tình trạng mặt sân.
@@ -203,8 +203,8 @@ Size đã hết: 38, 39, 40, 41, 42, 43.
 
 ### Xanh than bạc, sọc cam
 
-📏 Size còn hàng: 38, 41, 42.
-Size đã hết: 39, 40, 43.
+📏 Size còn hàng: 38, 41, 42, 43.
+Size đã hết: 39, 40.
 
 - Thân da Microfiber mềm, dập gân zíc-zắc lấy cảm hứng từ băng quấn thể thao. Form ôm gọn, cổ có đệm để mang dễ chịu hơn.
 - Đế cao su TF đinh dăm lục giác, đã khâu đế, dành cho sân cỏ nhân tạo sân 5, sân 7. Hỗ trợ phanh và đổi hướng khi xử lý bóng. Độ bám tùy tình trạng mặt sân.
@@ -299,8 +299,8 @@ Size đã hết: 38, 39, 40, 42, 43, 44.
 
 ### Đỏ hồng sọc đen
 
-📏 Size còn hàng: 39, 40, 41, 42, 43.
-Size đã hết: 38.
+📏 Size còn hàng: 39, 40, 41, 42.
+Size đã hết: 38, 43.
 
 - Đế TF đinh dăm thấp, cụm đinh góc cạnh ở mũi và gót, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày thon, cổ thấp, dây buộc dọc mu để chỉnh độ ôm. Thân giày có họa tiết sọc chéo nổi bật ở hông.

@@ -381,6 +381,12 @@ báo khách mẫu này hết, trong khi Admin còn ghi 1 đôi size 42, chờ D�
 đôi này thì còn 67 đôi có thể nhận đơn mới. Bản này thay bản 09:15, chờ tải lên Meta. Cùng lượt, đồng bộ lại toàn bộ
 dòng size trong product-descriptions.md theo CSV.
 
+Khoảng 11:40 ngày 01/01/2027: quét Messenger tới 11:39, thêm 1 đơn chốt và 1 khách đổi mẫu. CSV chuyển sang hết: Bata ráp
+đế trắng sọc xanh ngọc 42, F50 đỏ hồng sọc đen 43. Mở lại Messi xanh than bạc sọc cam 43 vì khách đổi sang F50. Đối chiếu
+đủ 26 phối với Admin: 76 đôi giày, trừ 9 đơn chờ gửi và đôi Bata ráp sọc đỏ đế trắng 42 còn chờ kiểm, còn 66 đôi có thể
+nhận đơn mới. Bản này thay bản 10:00, chờ tải lên Meta. Cùng lượt thấy mô tả Messi 19 ghi “đã khâu đế” trong khi Dũng
+báo khách mẫu xanh than chỉ khâu mũi, chờ Dũng xác nhận để sửa câu này.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
