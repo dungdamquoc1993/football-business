@@ -10,6 +10,7 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
+- [01/01 — 2 bài Winbro F50 tách đỏ hồng và xanh lá, đã soạn, chờ Dũng đăng](2027-01-01-f50-tach-mau/README.md).
 - [31/12 — 3 bài xả size lẻ F50, Vapor 17, Vapor 16, đã đăng, đang chạy ads](2026-12-31-xa-size-le/README.md).
 - [Chờ sau F50 — 1 bài gom Bata 100k và 80k, chưa đăng](2026-12-29-bata-xa-kho/README.md).
 - [29/12 — 2 bài Winbro F50 168k xả kho đóng cửa, đã đăng, ads tắt ngày 31/12](2026-12-29-f50-168k/README.md).
