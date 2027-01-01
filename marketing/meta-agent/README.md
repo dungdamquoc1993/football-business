@@ -395,6 +395,10 @@ Khoảng 15:10 ngày 01/01/2027: quét Messenger tới 15:01, thêm 2 đơn ch�
 Admin: 76 đôi giày, trừ 11 đơn chờ gửi và đôi Bata ráp sọc đỏ đế trắng 42 còn chờ kiểm, còn 64 đôi có thể nhận đơn mới.
 Bản này thay bản trưa 01/01, chờ tải lên Meta.
 
+Khoảng 17:15 ngày 01/01/2027: quét Messenger tới 17:13, thêm 2 đơn chốt. CSV chuyển F50 đỏ hồng sọc đen 41 sang hết, còn
+39, 40. Đơn còn lại lấy Tiempo trắng móc vàng 40, size này còn 2 đôi nên giữ còn hàng. Trừ tiếp 2 đơn này khỏi mức 15:10
+thì còn 62 đôi có thể nhận đơn mới. Bản này thay bản 15:10, chờ tải lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.

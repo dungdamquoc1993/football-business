@@ -5,6 +5,7 @@ Dũng muốn bán nhanh F50, tách riêng đỏ hồng và xanh lá, tự đăng
 [Metadata và hash ảnh](posts.json), caption trong `captions/`. Bộ giao Desktop: `F50-dang-bai-01-01`.
 
 Tồn Admin chiều 01/01, đã trừ đơn chốt trên Messenger đến 11:45: đỏ hồng 39, 40, 41, 42 mỗi size 1; xanh lá 41×4.
+Đến 17:13 cùng ngày đỏ hồng 41 và 42 đã có khách chốt, còn 39 và 40; caption trên Page vẫn ghi đủ bốn size.
 Ảnh và căn cứ so giá 350K dùng lại từ [bài 29/12](../2026-12-29-f50-168k/README.md), bỏ ảnh đôi trắng đỏ đã hết.
 
 ## Đăng bài và ads
