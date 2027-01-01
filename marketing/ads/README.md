@@ -310,3 +310,8 @@ rồi mới tính chỉnh camp hoặc đăng bài mới.
 Dũng tắt Messi. Ba bài F50, Vapor 17, Vapor 16 chung một nhóm 80.000đ/ngày, bật 11:01. Cùng Tiempo
 150.000đ và Bata 30.000đ, tổng đang chạy là 260.000đ/ngày.
 [Hồ sơ, ID và mốc xử lý](2026-12-31-xa-size-le-messenger/README.md).
+
+## Camp F50 tách màu, 01/01/2027
+
+Dũng duyệt thêm 80.000đ/ngày, chạy song song camp xả size lẻ: đỏ hồng 50.000đ, xanh lá 30.000đ, mỗi bài một
+nhóm. Bật 14:10. [Hồ sơ, ID và mốc xử lý](2027-01-01-f50-tach-mau-messenger/README.md).
