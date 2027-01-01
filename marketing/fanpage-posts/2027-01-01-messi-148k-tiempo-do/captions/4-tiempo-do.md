@@ -1,12 +1,13 @@
-TIEMPO 8 ĐỎ CHỈ CÒN ĐÚNG 2 ĐÔI: SIZE 39 VÀ 42
-Xả kho 248K/ĐÔI, BAO SHIP (giá gốc 398K)
+TIEMPO 8 ĐỎ: 2 ĐÔI CUỐI CÙNG
+Chỉ 248K/ĐÔI, BAO SHIP (giá gốc 398K)
 
-Thân giày mềm, đế TF khâu quanh, đá sân cỏ nhân tạo.
+Còn đúng 1 đôi 39 và 1 đôi 42
 
-Nói thật với anh em: shop bán mấy tháng nay thu không bù nổi chi, nên mình xả hết hàng rồi nghỉ bán.
+Hết 2 đôi này là hết hẳn, shop không nhập thêm.
+Thân mềm, đế TF khâu quanh, đá sân cỏ nhân tạo.
 
-Mỗi size đúng 1 đôi, hết là hết, shop không nhập thêm.
 Nhận hàng, kiểm tra rồi mới trả tiền.
-Shop nghỉ bán nhưng vẫn giữ Page để bảo hành 3 tháng.
+Shop nghỉ bán nhưng vẫn giữ Page bảo hành 3 tháng.
 
-Nhắn 39 hoặc 42, mình kiểm hàng rồi giữ đôi cho bạn. Size khác nhắn mình gửi ảnh các màu Tiempo còn hàng.
+Nhắn 39 hoặc 42, mình giữ đôi luôn.
+Size khác cứ nhắn, mình gửi ảnh các màu Tiempo còn hàng.
