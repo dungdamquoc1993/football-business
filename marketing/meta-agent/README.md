@@ -390,6 +390,11 @@ báo khách mẫu xanh than chỉ khâu mũi, chờ Dũng xác nhận để sử
 Trưa 01/01/2027: Dũng chốt Messi 19 còn 148.000đ cho khách hỏi mới, chưa chạy ads. Đổi giá cả 6 màu trong CSV,
 product-descriptions.md và mục 8 của Instructions. Bản này gồm cả tồn 11:40, chờ tải CSV và dán mục 8 lên Meta.
 
+Khoảng 15:10 ngày 01/01/2027: quét Messenger tới 15:01, thêm 2 đơn chốt. CSV chuyển F50 đỏ hồng sọc đen 42 sang hết, còn
+39, 40, 41. Đơn còn lại lấy Tiempo xanh dương móc bạc 39, size này còn 2 đôi nên giữ còn hàng. Đối chiếu đủ 26 phối với
+Admin: 76 đôi giày, trừ 11 đơn chờ gửi và đôi Bata ráp sọc đỏ đế trắng 42 còn chờ kiểm, còn 64 đôi có thể nhận đơn mới.
+Bản này thay bản trưa 01/01, chờ tải lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.

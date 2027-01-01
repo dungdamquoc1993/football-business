@@ -14,7 +14,7 @@ Tài khoản `814094494973387`, campaign `120255464393640057`.
 
 ## Mốc xử lý agent đề xuất, tắt tay
 
-- Bán đôi Vapor 17 đỏ 43: tắt ngay bài đỏ. Mẫu nào hết hàng thì tắt bài mẫu đó.
+- Vapor 17 đỏ 43 còn 2 đôi (caption ghi 1): bán hết cả 2 đôi thì tắt ngay bài đỏ. Mẫu nào hết hàng thì tắt bài mẫu đó.
 - Cả camp không quá 2 ngày, 160.000đ.
 
 ## Cấu hình và kiểm chứng
