@@ -374,6 +374,13 @@ sọc đen 43 và Bata ráp đế trắng sọc xanh ngọc 40. Đối chiếu �
 chốt mới trên Messenger sau 17:40 ngày 31/12. Bản này thay bản 17:40, chờ tải lên Meta. Cùng lượt, sửa đoạn đầu mục 3
 của Instructions: bài đăng khác Products thì AI luôn theo Products và trả lời luôn. Chờ Dũng dán lên Meta.
 
+Khoảng 10:00 ngày 01/01/2027: quét Messenger tới 09:58, thêm 8 đơn chốt từ tối 31/12. CSV chuyển sang hết: Tiempo xanh nhạt
+móc chanh 41, Messi xanh than bạc sọc cam 43, Vapor 17 đỏ 42, Vapor 17 trắng vàng 43. Bata đế bệt sọc xanh và sọc đỏ
+hết toàn bộ size nên chuyển `out of stock`. Bata ráp đế trắng sọc đỏ đế trắng cũng chuyển `out of stock`: sáng 01/01 Dũng
+báo khách mẫu này hết, trong khi Admin còn ghi 1 đôi size 42, chờ Dũng kiểm. Tồn Admin 76 đôi giày, trừ 8 đơn và
+đôi này thì còn 67 đôi có thể nhận đơn mới. Bản này thay bản 09:15, chờ tải lên Meta. Cùng lượt, đồng bộ lại toàn bộ
+dòng size trong product-descriptions.md theo CSV.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.
