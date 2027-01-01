@@ -162,7 +162,7 @@ Size đã hết: 39, 40, 41, 42, 43.
 **Price**
 
 ```text
-Giá gốc 291.462đ/đôi. Giá xả kho còn 168.000đ/đôi.
+Giá gốc 291.462đ/đôi. Giá xả kho còn 148.000đ/đôi.
 ```
 
 ### Bạc, sọc đen

@@ -387,6 +387,9 @@ Khoảng 11:40 ngày 01/01/2027: quét Messenger tới 11:39, thêm 1 đơn ch�
 nhận đơn mới. Bản này thay bản 10:00, chờ tải lên Meta. Cùng lượt thấy mô tả Messi 19 ghi “đã khâu đế” trong khi Dũng
 báo khách mẫu xanh than chỉ khâu mũi, chờ Dũng xác nhận để sửa câu này.
 
+Trưa 01/01/2027: Dũng chốt Messi 19 còn 148.000đ cho khách hỏi mới, chưa chạy ads. Đổi giá cả 6 màu trong CSV,
+product-descriptions.md và mục 8 của Instructions. Bản này gồm cả tồn 11:40, chờ tải CSV và dán mục 8 lên Meta.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.

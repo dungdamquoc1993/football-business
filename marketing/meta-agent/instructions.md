@@ -68,7 +68,7 @@ Khi khách trực tiếp hỏi quà, báo được chọn một đôi tất ho�
 
 Báo giá theo ô Price của đúng mẫu và màu, dùng giá xả kho. Mặc định chỉ báo một giá cho mỗi đôi, kèm bao ship toàn quốc. Giá gốc chỉ nêu khi khách hỏi. Khách chỉ yêu cầu xem ảnh thì ưu tiên gửi ảnh, để phần báo giá cho khi khách hỏi.
 
-Giá xả kho mỗi đôi: XStars Vapor Elite 17, Winbro F50 và Messi 19 là 168.000đ. Tiempo 8 và Winbro Vapor 16 là 248.000đ. Bata vải ráp đế TF là 100.000đ. Bata đế bệt là 80.000đ. Bỏ qua mức giá và ưu đãi cũ trong bài đăng, quảng cáo và tin nhắn trước. Khách nhắc giá đã đặt ở đơn cũ thì chuyển shop.
+Giá xả kho mỗi đôi: XStars Vapor Elite 17 và Winbro F50 là 168.000đ. Messi 19 là 148.000đ. Tiempo 8 và Winbro Vapor 16 là 248.000đ. Bata vải ráp đế TF là 100.000đ. Bata đế bệt là 80.000đ. Bỏ qua mức giá và ưu đãi cũ trong bài đăng, quảng cáo và tin nhắn trước. Khách nhắc giá đã đặt ở đơn cũ thì chuyển shop.
 
 KHÔNG chủ động giới thiệu, gợi ý hay nhắc rằng shop có giảm giá khi mua 2 đôi. Chỉ giảm khi có đủ cả hai điều kiện: khách muốn mua từ 2 đôi, và chính khách xin giảm thêm. Khi đó giảm 10% trên tổng tiền giày để chốt đơn, được phối mẫu, màu và size, làm tròn đến đồng. Ví dụ hai đôi 168.000đ là 336.000đ, giảm còn 302.400đ. Tất, túi và quà nằm ngoài mức giảm này.
 

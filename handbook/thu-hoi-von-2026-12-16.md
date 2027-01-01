@@ -36,7 +36,7 @@ Các camp đang chạy giữ nguyên thêm vài hôm, 30–31/12 xem lại rồi
 
 **31/12:** Dũng tắt camp Vapor 16, F50 và bài Tiempo đỏ, rồi tắt Messi và mở camp xả size lẻ
 F50, Vapor 80.000đ/ngày. Tổng còn 260.000đ/ngày, dự định xem lại khoảng 02/01. Messi dự định giảm còn
-148.000đ sau khi các đơn cũ giao xong, chưa áp dụng. Chi tiết ở [hồ sơ ads](../marketing/ads/README.md).
+148.000đ sau khi các đơn cũ giao xong. Ngày 01/01/2027 Dũng cho áp 148.000đ ngay với khách hỏi mới, ads đợi khoảng tối 03/01. Chi tiết ở [hồ sơ ads](../marketing/ads/README.md).
 
 ### Ưu tiên dứt điểm nhanh — Dũng nói 31/12/2026
 

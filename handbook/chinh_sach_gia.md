@@ -60,7 +60,8 @@ TikTok giữ giá riêng.
 
 | Mẫu | Giá mỗi đôi | Từ 2 đôi, giảm 10% |
 | --- | ---: | ---: |
-| XStars Vapor Elite 17, Winbro F50 Hyperfast, XStars Messi 19 TF | 168.000đ | 151.200đ |
+| XStars Vapor Elite 17, Winbro F50 Hyperfast | 168.000đ | 151.200đ |
+| XStars Messi 19 TF, từ 01/01/2027 | 148.000đ | 133.200đ |
 | XStars Tiempo 8, Winbro Mercurial Vapor 16 | 248.000đ | 223.200đ |
 | Bata vải ráp đế TF | 100.000đ | 90.000đ |
 | Bata đế bệt | 80.000đ | 72.000đ |
@@ -70,6 +71,8 @@ TikTok giữ giá riêng.
   đưa vào bài đăng. Bình thường báo một giá.
 - Bao ship đơn giày. Giá các mẫu giảm cùng lúc, bài đăng và camp lên dần theo mẫu,
   bắt đầu từ Vapor Elite 17.
+- Messi 19 giảm từ 168.000đ xuống 148.000đ theo Dũng chốt ngày 01/01/2027, áp cho khách hỏi mới trên
+  Messenger. Chưa chạy ads giá này, dự định lên camp khoảng tối 03/01 khi các đơn 168.000đ giao xong.
 - Đơn giá cũ đang giao mà khách phàn nàn thì có thể hạ COD, Dũng quyết từng đơn.
 
 ### Noel và cuối năm 2026 — đơn Messenger
