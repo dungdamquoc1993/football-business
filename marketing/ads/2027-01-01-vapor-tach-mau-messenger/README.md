@@ -23,3 +23,8 @@ Cấu hình lấy từ camp F50 29/12, tạo ở trạng thái tắt, đối chi
 Việt Nam, Facebook Feed, tối ưu hội thoại Messenger, ghi nhận 1 ngày sau nhấp, không có ngày kết thúc, lời chào
 tiếng Việt cũ, tính năng tự chỉnh nội dung tắt. Meta v24.0, đọc lại 14:23: campaign và hai ad set ACTIVE, ba
 quảng cáo IN_PROCESS. Chưa kiểm tra phân phối.
+
+## Tắt nhóm Vapor 16, 01/01/2027
+
+Dũng tự tắt sau khi bán ngoài đôi 41, chỉ còn 1 đôi 43. Đọc Meta khoảng 22:34: ad set `120255464393750057` PAUSED, nhóm
+Vapor 17 vẫn ACTIVE 40.000đ/ngày.

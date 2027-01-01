@@ -321,3 +321,9 @@ nhóm. Bật 14:10. [Hồ sơ, ID và mốc xử lý](2027-01-01-f50-tach-mau-me
 Dũng chốt thay camp xả size lẻ bằng camp 80.000đ/ngày, Vapor 16 một nhóm 40.000đ, hai bài Vapor 17 chung một
 nhóm 40.000đ. Bật 14:23, camp xả size lẻ PAUSED. Cùng F50 80.000đ và Tiempo 150.000đ, các nhóm đang chạy có
 ngân sách ngày tổng 310.000đ. [Hồ sơ, ID và mốc xử lý](2027-01-01-vapor-tach-mau-messenger/README.md).
+
+## Camp Messi 148k và Tiempo đỏ, 01/01/2027
+
+Dũng duyệt 180.000đ/ngày: Messi đen vàng 80.000đ, trắng hồng 35.000đ, xanh than 35.000đ, Tiempo đỏ 30.000đ, mỗi bài một
+nhóm. Bật 22:35. Đọc Meta cùng lúc: nhóm Vapor 16 đã PAUSED, còn Vapor 17 40.000đ, F50 80.000đ và Tiempo 150.000đ đang
+chạy, cộng camp mới là 450.000đ/ngày. [Hồ sơ, ID và mốc xử lý](2027-01-01-messi-148k-tiempo-do-messenger/README.md).

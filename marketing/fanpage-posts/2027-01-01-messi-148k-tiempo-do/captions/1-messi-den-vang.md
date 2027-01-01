@@ -1,4 +1,4 @@
-XẢ KHO RẺ HƠN GIÁ NHẬP
+XẢ KHO RẺ HƠN CẢ GIÁ NHẬP
 Messi 19 chỉ 148K/ĐÔI, BAO SHIP (giá gốc 291K)
 
 Đen vàng còn đúng 9 đôi: 38, 39, 40, 42, 44
