@@ -9,7 +9,7 @@
     "WINBRO-F50-HYPERFAST-DO-HONG-SOC-DEN"
    ],
    "caption_file": "captions/1-do-hong.md",
-   "status": "prepared",
+   "status": "published",
    "page_id": "693218564214489",
    "photos": [
     {
@@ -62,7 +62,12 @@
      "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/red-black-white-v2/07-red-IMG_3111-side-profile-close-imagegen-v01.png",
      "sha256": "3b74422f237d6e3ea8c9e6a6bbc76333c5a8a058dd69b08091692e6124a018b2"
     }
-   ]
+   ],
+   "post_id": "693218564214489_1502632095416064",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1502632095416064",
+   "created_time": "2027-01-01T14:05:23+07:00",
+   "verified_at": "2027-01-01T14:10:00+07:00",
+   "verification": "caption khớp, 10 ảnh, nút MESSAGE_PAGE; chưa đối chiếu thứ tự ảnh"
   },
   {
    "content_key": "2-xanh-la",
@@ -70,7 +75,7 @@
     "WINBRO-F50-HYPERFAST-XANH-LA-SOC-DEN"
    ],
    "caption_file": "captions/2-xanh-la.md",
-   "status": "prepared",
+   "status": "published",
    "page_id": "693218564214489",
    "photos": [
     {
@@ -93,7 +98,12 @@
      "path": "photo-workshop/03-READY/By-product/winbro-f50-hyperfast/turquoise-green-black-v1/04-can-than.png",
      "sha256": "6035779277093b0415333bbe63a13794d32de9bc6ac92cb4748f340be2db1f5d"
     }
-   ]
+   ],
+   "post_id": "693218564214489_1502635365415737",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1502635365415737",
+   "created_time": "2027-01-01T14:08:48+07:00",
+   "verified_at": "2027-01-01T14:10:00+07:00",
+   "verification": "caption khớp, 4 ảnh, nút MESSAGE_PAGE; chưa đối chiếu thứ tự ảnh"
   }
  ]
 }

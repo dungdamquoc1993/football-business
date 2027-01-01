@@ -1,6 +1,5 @@
-XẢ KHO F50 CÒN 168K, CHỈ CÒN SIZE 41
-Ai không đi 41 đừng inbox giúp mình nhé.
-Xanh lá sọc đen, còn 4 đôi, BAO SHIP (giá cũ 316K)
+CHỈ CÒN SIZE 41. Bạn không đi size 41 xin đừng inbox nhé.
+Xả kho nghỉ bán giá 168K/ĐÔI, BAO SHIP (giá cũ 316K)
 
 Đúng đôi xanh lá này shop khác đang bán 350K. Anh em cứ lên mạng, lên sàn search "Winbro F50 Hyperfast" so giá rồi hẵng nhắn mình. Thấy đôi mới nào rẻ hơn thì gửi link mình xem với.
 

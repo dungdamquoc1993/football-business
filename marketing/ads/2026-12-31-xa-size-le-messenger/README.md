@@ -28,3 +28,8 @@ Chép từ camp F50 ngày 29/12, tạo ở trạng thái tắt và đối chiế
 Facebook Feed, tối ưu hội thoại Messenger, ghi nhận 1 ngày sau nhấp, không có ngày kết thúc, lời chào
 tiếng Việt cũ, các tính năng tự chỉnh nội dung tắt. Meta v24.0, bật và đọc lại lúc 11:01 giờ Việt Nam:
 campaign và ad set ACTIVE. Chưa kiểm tra phân phối.
+
+## Cập nhật 01/01/2027
+
+Đọc Meta 14:10: bài F50 `120255450318800057` PAUSED, campaign cùng bài Vapor 17 và Vapor 16 vẫn ACTIVE. Dũng giữ
+80.000đ/ngày. F50 chuyển sang [camp riêng](../2027-01-01-f50-tach-mau-messenger/README.md).
