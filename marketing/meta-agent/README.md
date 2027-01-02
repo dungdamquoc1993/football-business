@@ -439,6 +439,10 @@ Còn 45 đôi bán được. Không size nào chuyển sang hết nên CSV giữ
 Khoảng 17:15 ngày 02/01/2027: quét tiếp Messenger tới 17:09, không có đơn mới, vẫn còn 45 đôi, CSV giữ nguyên bản 15:05.
 Lúc 15:47 AI vẫn báo F50 đỏ hồng sọc đen còn 39, 40 theo thẻ sản phẩm dù cả hai đã hết, nên danh mục trên Meta lúc đó chưa theo bản 15:05.
 
+Khoảng 17:35 ngày 02/01/2027: khách đặt Messi xanh than bạc sọc cam 38 chuyển sang hẹn qua xem tận nơi ngày 03/01, chưa xác định
+đóng hàng nên size 38 mở lại. Màu này còn 38, 41, 43. Còn 46 đôi bán được. Bản này thay bản 15:05, chờ tải lên Meta.
+Lúc 17:18 và 17:25 AI vẫn báo còn Tiempo đỏ trắng móc đen 40, 42 và Vapor 17 đỏ 43 dù đều đã hết.
+
 Từ tối 01/01 đến trưa 02/01 AI báo còn hàng sai: F50 đỏ hồng đủ size 39–42, F50 trắng đỏ 43, Tiempo trắng vàng 41, Vapor 16
 trắng móc tím 41. Riêng F50 đỏ hồng nhiều khả năng lấy từ caption quảng cáo còn ghi đủ bốn size. F50 đỏ hồng 40 và Tiempo đỏ
 42 chỉ có một đôi nhưng AI nhận nhiều khách.
