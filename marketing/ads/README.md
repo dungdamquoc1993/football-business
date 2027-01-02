@@ -327,3 +327,9 @@ ngân sách ngày tổng 310.000đ. [Hồ sơ, ID và mốc xử lý](2027-01-01
 Dũng duyệt 180.000đ/ngày: Messi đen vàng 80.000đ, trắng hồng 35.000đ, xanh than 35.000đ, Tiempo đỏ 30.000đ, mỗi bài một
 nhóm. Bật 22:35. Đọc Meta cùng lúc: nhóm Vapor 16 đã PAUSED, còn Vapor 17 40.000đ, F50 80.000đ và Tiempo 150.000đ đang
 chạy, cộng camp mới là 450.000đ/ngày. [Hồ sơ, ID và mốc xử lý](2027-01-01-messi-148k-tiempo-do-messenger/README.md).
+
+## Camp Tiempo 248k ba màu, 02/01/2027
+
+Dũng duyệt thay camp Tiempo 27/12 bằng camp 150.000đ/ngày: xanh dương 60.000đ, xanh nhạt 50.000đ, trắng vàng 40.000đ,
+mỗi bài một nhóm. Bật 14:26, camp cũ PAUSED. Đọc Meta 14:24: các nhóm F50, Vapor và Tiempo đỏ không còn chạy, chỉ còn ba
+nhóm Messi 150.000đ, cộng camp mới là 300.000đ/ngày. [Hồ sơ, ID và mốc xử lý](2027-01-02-tiempo-248k-ba-mau-messenger/README.md).

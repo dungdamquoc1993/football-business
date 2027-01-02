@@ -1,6 +1,6 @@
-# Tiempo 8 248k ba màu, bài thay — soạn 02/01/2027
+# Tiempo 8 248k ba màu, bài thay — đăng 02/01/2027
 
-Ba bài thay cho [đợt 27/12](../2026-12-27-tiempo-248k/README.md), chưa đăng. Bài cũ ghi sai tồn: trắng vàng vẫn
+Ba bài thay cho [đợt 27/12](../2026-12-27-tiempo-248k/README.md). Dũng đăng 14:22–14:23 ngày 02/01. Bài cũ ghi sai tồn: trắng vàng vẫn
 ghi 13 đôi, có size 41, 42, 45 đã hết. Không làm bài đỏ vì chỉ còn một đôi 39. [Metadata và hash ảnh](posts.json),
 caption trong `captions/`. Bộ giao Desktop: `Tiempo-248k-dang-bai-02-01`.
 
@@ -21,9 +21,8 @@ Cả ba bài dùng tám ảnh V4, cùng thứ tự, bỏ ảnh gót vì in số 
 Dũng chốt 02/01: không dùng lại bộ ảnh Tiempo 08/11 vì AI vẽ sai hình cái móc. Lót giày xanh dương trong bộ đó
 cũng sai màu so với ảnh chụp thật. Móc trên ảnh mặt ngoài V4 đã đối chiếu với ảnh chụp thật, đúng hình.
 
-## Ads dự kiến
+## Ads
 
-150.000đ/ngày, mỗi bài một nhóm: xanh dương 60.000đ, xanh nhạt 50.000đ, trắng vàng 40.000đ, thay camp Tiempo
-27/12. Mốc đề xuất: nhóm tiêu 120.000đ chưa có đơn thì tắt, dồn tiền sang nhóm khác. Camp tạo sau khi đăng bài.
+[Camp 150.000đ/ngày, ba nhóm](../../ads/2027-01-02-tiempo-248k-ba-mau-messenger/README.md) bật 14:26 ngày 02/01, thay camp Tiempo 27/12.
 
 TikTok: Dũng tính tiếp sau khi lên camp, chưa chốt giá và số đôi.

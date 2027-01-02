@@ -10,15 +10,15 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
-- [02/01 — 3 bài Tiempo 8 248k xanh dương, xanh nhạt, trắng vàng thay bài 27/12, chưa đăng](2027-01-02-tiempo-248k-ba-mau/README.md).
+- [02/01 — 3 bài Tiempo 8 248k xanh dương, xanh nhạt, trắng vàng thay bài 27/12, đã đăng, đang chạy ads](2027-01-02-tiempo-248k-ba-mau/README.md).
 - [01/01 — 3 bài Messi 148k và 1 bài Tiempo đỏ 2 đôi cuối, đã đăng, đang chạy ads](2027-01-01-messi-148k-tiempo-do/README.md).
-- [01/01 — 3 bài Vapor 16 trắng móc tím, Vapor 17 trắng vàng và đỏ, đã đăng, đang chạy ads](2027-01-01-vapor-tach-mau/README.md).
-- [01/01 — 2 bài Winbro F50 tách đỏ hồng và xanh lá, đã đăng, đang chạy ads](2027-01-01-f50-tach-mau/README.md).
+- [01/01 — 3 bài Vapor 16 trắng móc tím, Vapor 17 trắng vàng và đỏ, đã đăng, ads đã tắt](2027-01-01-vapor-tach-mau/README.md).
+- [01/01 — 2 bài Winbro F50 tách đỏ hồng và xanh lá, đã đăng, ads đã tắt](2027-01-01-f50-tach-mau/README.md).
 - [31/12 — 3 bài xả size lẻ F50, Vapor 17, Vapor 16, đã đăng, ads tắt ngày 01/01](2026-12-31-xa-size-le/README.md).
 - [Chờ sau F50 — 1 bài gom Bata 100k và 80k, chưa đăng](2026-12-29-bata-xa-kho/README.md).
 - [29/12 — 2 bài Winbro F50 168k xả kho đóng cửa, đã đăng, ads tắt ngày 31/12](2026-12-29-f50-168k/README.md).
 - [28/12 — 2 bài Winbro Vapor 16 248k xả kho đóng cửa, đã đăng, ads tắt ngày 31/12](2026-12-28-vapor16-248k/README.md).
-- [27/12 — 4 bài Tiempo 8 248k xả kho đóng cửa, đã đăng, đang chạy ads](2026-12-27-tiempo-248k/README.md).
+- [27/12 — 4 bài Tiempo 8 248k xả kho đóng cửa, đã đăng, ads tắt ngày 02/01](2026-12-27-tiempo-248k/README.md).
 - [26/12 — 3 bài Messi 168k nhóm 2 (trắng đỏ, xanh bạc, xanh than), đã đăng, đã chạy ads](2026-12-26-messi-168k-nhom-2/README.md).
 - [25/12 — 3 bài Messi 168k xả kho đóng cửa, đã đăng, ads tắt ngày 31/12](2026-12-25-messi-168k/README.md).
 - [25/12 — 4 bài Vapor Elite 17 168k xả kho đóng cửa, đã đăng, ads tắt ngày 27/12](2026-12-25-vapor17-168k/README.md).

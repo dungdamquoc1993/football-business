@@ -45,3 +45,8 @@ Dũng tự tắt ad `120255404653920057` lúc 10:25. Đọc lại Meta 10:31: PA
 chanh, trắng vàng ACTIVE, ngân sách vẫn 150.000đ/ngày. Lý do: từ 27/12 bài đỏ dùng khoảng 90% tiền
 camp trong khi đỏ còn bán được 2 đôi (39, 42); ba màu kia còn 36 đôi, chưa trừ 1 đôi 41 đang chờ
 chốt màu, và gần như chưa được phân phối. Dũng dự định xem lại ngày 02/01.
+
+## Tắt cả camp — 02/01/2027
+
+Dũng duyệt thay bằng [camp ba màu](../2027-01-02-tiempo-248k-ba-mau-messenger/README.md) vì caption cũ ghi sai tồn. Tắt 14:26, đọc lại
+Meta: PAUSED. Cả camp tiêu 887.100đ từ 27/12, riêng ngày 02/01 là 60.007đ.

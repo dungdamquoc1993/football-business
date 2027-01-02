@@ -7,7 +7,7 @@
    "content_key": "1-xanh-duong",
    "catalog_id": "XS-T8-XANH-DUONG-MOC-BAC",
    "caption_file": "captions/1-xanh-duong.md",
-   "status": "prepared",
+   "status": "published",
    "page_id": "693218564214489",
    "sizes_available": {
     "38": 1,
@@ -57,13 +57,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/09-alternate-pair-v4.png",
      "sha256": "ab82e83c36229ffe40435f6d4fe594d247a3798a3616c4acbdfeac7ab4dbad86"
     }
-   ]
+   ],
+   "post_id": "693218564214489_1503669838645623",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1503669838645623",
+   "created_time": "2027-01-02T14:22:41+07:00",
+   "verified_at": "2027-01-02T14:25:00+07:00",
+   "verification": "caption khớp, 8 ảnh, ảnh đầu đúng màu, nút MESSAGE_PAGE"
   },
   {
    "content_key": "2-xanh-nhat",
    "catalog_id": "XS-T8-XANH-NHAT-MOC-CHANH",
    "caption_file": "captions/2-xanh-nhat.md",
-   "status": "prepared",
+   "status": "published",
    "page_id": "693218564214489",
    "sizes_available": {
     "38": 2,
@@ -113,13 +118,18 @@
      "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/sky-blue-lime-v4/09-alternate-pair-v4.png",
      "sha256": "8e3b49d42b395c504ab74fc7dccb023a208d9a10cf4a6150f508d8a43c65b959"
     }
-   ]
+   ],
+   "post_id": "693218564214489_1503670898645517",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1503670898645517",
+   "created_time": "2027-01-02T14:23:05+07:00",
+   "verified_at": "2027-01-02T14:25:00+07:00",
+   "verification": "caption khớp, 8 ảnh, ảnh đầu đúng màu, nút MESSAGE_PAGE"
   },
   {
    "content_key": "3-trang-vang",
    "catalog_id": "XS-T8-TRANG-MOC-VANG",
    "caption_file": "captions/3-trang-vang.md",
-   "status": "prepared",
+   "status": "published",
    "page_id": "693218564214489",
    "sizes_available": {
     "39": 3,
@@ -167,7 +177,12 @@
      "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/white-gold-v4/09-alternate-pair-v4.png",
      "sha256": "043f529a2894b2fa348f00db50a17f43da2392f7651e3b6fc9ef795c81994cf3"
     }
-   ]
+   ],
+   "post_id": "693218564214489_1503671905312083",
+   "permalink": "https://www.facebook.com/1036915915321020/posts/1503671905312083",
+   "created_time": "2027-01-02T14:23:34+07:00",
+   "verified_at": "2027-01-02T14:25:00+07:00",
+   "verification": "caption khớp, 8 ảnh, ảnh đầu đúng màu, nút MESSAGE_PAGE"
   }
  ]
 }
