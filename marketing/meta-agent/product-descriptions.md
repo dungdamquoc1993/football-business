@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **02/01/2027 khoảng 13:10 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **02/01/2027 khoảng 13:45 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 
@@ -30,8 +30,8 @@ Size đã hết: 38, 39, 40, 41, 42, 43.
 
 ### Đỏ
 
-📏 Size còn hàng: 43.
-Size đã hết: 38, 39, 40, 41, 42.
+📏 Màu này đã hết toàn bộ size.
+Size đã hết: 38, 39, 40, 41, 42, 43.
 
 - Đế TF với đinh dăm thấp dạng khối chữ nhật xen các chi tiết nhỏ, dành cho sân cỏ nhân tạo sân 5, sân 7.
 - Dáng giày gọn, thể thao. Thân giày dập vân dọc, có họa tiết mũi tên lớn ở hông.

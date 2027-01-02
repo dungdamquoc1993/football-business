@@ -28,3 +28,8 @@ quảng cáo IN_PROCESS. Chưa kiểm tra phân phối.
 
 Dũng tự tắt sau khi bán ngoài đôi 41, chỉ còn 1 đôi 43. Đọc Meta khoảng 22:34: ad set `120255464393750057` PAUSED, nhóm
 Vapor 17 vẫn ACTIVE 40.000đ/ngày.
+
+## Tồn đến 13:45 ngày 02/01/2027
+
+Vapor 17 đỏ 43 đã có khách chốt cả 2 đôi, đã tới mốc tắt bài đỏ ở trên. Agent đề xuất tắt ad `120255464395850057`; chưa đọc trạng
+thái trên Meta. Nhóm còn Vapor 17 trắng vàng 38, 39 mỗi size 1 đôi.
