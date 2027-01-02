@@ -242,3 +242,6 @@ Dũng đã tắt hay chưa.
 
 14:52 ngày 02/01 Facebook chốt thêm một đôi Tiempo xanh dương 42, size này còn 1 đôi. Theo cách chia trên, ô xanh dương 42
 trên TikTok cần hạ từ 1 về 0, chờ Dũng sửa trên sàn.
+
+Khoảng 15:10 ngày 02/01 nhập lại một đôi Tiempo trắng móc vàng 40 hoàn từ TikTok, size này lên 3 đôi. Theo cách chia trên,
+ô trắng móc vàng 40 có thể tăng từ 1 lên 2; chưa sửa trên TikTok.

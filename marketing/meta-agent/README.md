@@ -430,6 +430,9 @@ sang hết, màu này còn 42, 43. Còn 45 đôi có thể nhận đơn mới. B
 Khoảng 15:05 ngày 02/01/2027: khách của đơn trên đổi sang size 42. Messi xanh than bạc sọc cam còn 41, 43, hết 42. Vẫn còn 45 đôi.
 Bản này thay bản 15:00, chờ tải lên Meta.
 
+Khoảng 15:10 ngày 02/01/2027: nhập lại 1 đôi Tiempo trắng móc vàng 40 hoàn từ TikTok, size này từ 2 lên 3 đôi.
+Còn 46 đôi bán được. File danh mục không đổi vì size 40 vốn đang ghi còn hàng.
+
 Từ tối 01/01 đến trưa 02/01 AI báo còn hàng sai: F50 đỏ hồng đủ size 39–42, F50 trắng đỏ 43, Tiempo trắng vàng 41, Vapor 16
 trắng móc tím 41. Riêng F50 đỏ hồng nhiều khả năng lấy từ caption quảng cáo còn ghi đủ bốn size. F50 đỏ hồng 40 và Tiempo đỏ
 42 chỉ có một đôi nhưng AI nhận nhiều khách.
