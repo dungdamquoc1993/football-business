@@ -410,6 +410,15 @@ Khoảng 22:50 ngày 01/01/2027: Dũng xác nhận Bata ráp sọc đỏ đế t
 `KIEM-20270101-06830ED6`. Một đôi F50 xanh lá 41 dành cho đơn TikTok đóng ngày 02/01, chưa xuất kho, size này còn 3 đôi.
 Admin 60 đôi giày, trừ đôi TikTok còn 59 đôi có thể nhận đơn mới. CSV không đổi.
 
+Khoảng 13:10 ngày 02/01/2027: quét Messenger tới 13:09, thêm 8 đơn chốt đủ hàng, tổng 9 đôi. CSV chuyển hết sạch F50 đỏ
+hồng sọc đen và F50 xanh lá sọc đen; chuyển sang hết: Tiempo đỏ trắng móc đen 42, Tiempo xanh dương móc bạc 40, Messi xanh
+than 38, Messi đen vàng 42. Admin 58 đôi giày sau khi xuất 2 đôi F50 xanh lá 41 cho TikTok sáng 02/01, trừ 9 đôi còn 49 đôi
+có thể nhận đơn mới. Bản này thay bản 22:20 ngày 01/01, chờ tải lên Meta.
+
+Từ tối 01/01 đến trưa 02/01 AI báo còn hàng sai: F50 đỏ hồng đủ size 39–42, F50 trắng đỏ 43, Tiempo trắng vàng 41, Vapor 16
+trắng móc tím 41. Riêng F50 đỏ hồng nhiều khả năng lấy từ caption quảng cáo còn ghi đủ bốn size. F50 đỏ hồng 40 và Tiempo đỏ
+42 chỉ có một đôi nhưng AI nhận nhiều khách.
+
 Trong ngày 30/12 AI nhận nhầm Tiempo đỏ trắng móc đen 41 cho hai khách lúc 11:22 và 12:52, dù CSV đã ghi
 hết từ 29/12. Caption bài quảng cáo đỏ vẫn ghi “còn 17 đôi, size 38, 39, 40, 41, 42, 44” theo tồn 27/12,
 nhiều khả năng AI lấy size từ đó. Đến 13:21 AI lại báo đúng.

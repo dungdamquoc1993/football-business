@@ -25,3 +25,7 @@ Cấu hình lấy từ camp F50 29/12, tạo ở trạng thái tắt, đối chi
 Việt Nam, Facebook Feed, tối ưu hội thoại Messenger, ghi nhận 1 ngày sau nhấp, không có ngày kết thúc, lời chào
 tiếng Việt cũ, tính năng tự chỉnh nội dung tắt. Meta v24.0, đọc lại 14:10: campaign và hai ad set ACTIVE, hai
 quảng cáo IN_PROCESS. Chưa kiểm tra phân phối.
+
+## Tồn đến 13:10 ngày 02/01/2027
+
+Cả hai màu đã có khách chốt hết, đã qua mốc tắt ở trên. Agent đề xuất tắt cả camp; chưa đọc trạng thái và chi tiêu trên Meta.

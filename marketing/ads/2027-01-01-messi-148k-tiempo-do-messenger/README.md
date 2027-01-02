@@ -25,3 +25,10 @@ Cấu hình lấy từ camp Vapor cùng ngày, tạo ở trạng thái tắt, đ
 Việt Nam, Facebook Feed, tối ưu hội thoại Messenger, ghi nhận 1 ngày sau nhấp, không có ngày kết thúc, lời chào
 tiếng Việt cũ, tính năng tự chỉnh nội dung tắt. Meta v24.0, đọc lại 22:35: campaign và bốn ad set ACTIVE, bốn
 quảng cáo IN_PROCESS. Chưa kiểm tra phân phối.
+
+## Tồn đến 13:10 ngày 02/01/2027
+
+- Tiempo đỏ: size 42 đã có khách chốt, còn 1 đôi 39. Caption vẫn ghi cả 39 và 42, AI đã nhận thêm một khách chốt 42.
+- Messi đen vàng: 42 hết, còn 38, 39, 40, 44. Messi xanh than: 38 hết, còn 41, 42, 43. Trắng hồng không đổi.
+
+Agent đề xuất tắt bài Tiempo đỏ; chưa đọc trạng thái và chi tiêu trên Meta.

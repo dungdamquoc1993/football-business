@@ -12,3 +12,5 @@ Tồn Admin chiều 01/01, đã trừ đơn chốt trên Messenger đến 11:45:
 
 Dũng đăng lúc 14:05 (đỏ hồng) và 14:08 (xanh lá), tự viết lại hai dòng đầu bài xanh lá; caption trong repo đã
 theo bản trên Page. [Camp 80.000đ/ngày](../../ads/2027-01-01-f50-tach-mau-messenger/README.md) bật 14:10.
+
+Đến 13:10 ngày 02/01/2027 cả hai màu đã có khách chốt hết. Caption trên Page chưa sửa.
