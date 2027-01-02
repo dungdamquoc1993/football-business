@@ -436,6 +436,9 @@ Còn 46 đôi bán được. File danh mục không đổi vì size 40 vốn đa
 Khoảng 15:35 ngày 02/01/2027: quét tiếp Messenger tới 15:32, thêm một đơn Tiempo xanh dương móc bạc 41, size này còn 2 đôi.
 Còn 45 đôi bán được. Không size nào chuyển sang hết nên CSV giữ nguyên bản 15:05.
 
+Khoảng 17:15 ngày 02/01/2027: quét tiếp Messenger tới 17:09, không có đơn mới, vẫn còn 45 đôi, CSV giữ nguyên bản 15:05.
+Lúc 15:47 AI vẫn báo F50 đỏ hồng sọc đen còn 39, 40 theo thẻ sản phẩm dù cả hai đã hết, nên danh mục trên Meta lúc đó chưa theo bản 15:05.
+
 Từ tối 01/01 đến trưa 02/01 AI báo còn hàng sai: F50 đỏ hồng đủ size 39–42, F50 trắng đỏ 43, Tiempo trắng vàng 41, Vapor 16
 trắng móc tím 41. Riêng F50 đỏ hồng nhiều khả năng lấy từ caption quảng cáo còn ghi đủ bốn size. F50 đỏ hồng 40 và Tiempo đỏ
 42 chỉ có một đôi nhưng AI nhận nhiều khách.
