@@ -210,3 +210,29 @@ khóa 1 đôi. Các SKU ngoài file chưa đối chiếu.
 Dũng cho biết TikTok đã ngừng lại, sẽ gỡ bớt các mẫu rẻ, chờ các đơn còn lại xong
 thì dừng hẳn. Khi trùng một đôi giữa hai kênh, đơn Facebook đã chốt được giữ, đơn
 TikTok hủy. Áp dụng ngay cho Bata ráp đế sọc đỏ đế trắng 41 cuối cùng.
+
+### Mở lại TikTok Shop và cách chia tồn — 02/01/2027
+
+Dũng mở lại TikTok làm kênh phụ, thay quyết định dừng dần ngày 30/12. Cách chia tính trên số còn bán được
+(tồn Admin trừ đơn Facebook đã chốt):
+
+- Vapor 16, Vapor 17 và Bata ráp đế: điền đủ số lượng vì không còn chạy ads.
+- Messi 19 và Tiempo 8: mỗi màu × size chừa lại một đôi, phần còn lại cho TikTok; size chỉ còn một đôi thì để 0.
+- Size 44 của Messi và Tiempo: điền đủ, kể cả còn một đôi.
+
+Số cần điền theo tồn Admin khoảng 14:40 ngày 02/01 và đơn Messenger tới 13:55, tổng **25 đôi**; mọi ô khác để 0:
+
+| Màu | Size (số đôi) | Tổng |
+| --- | --- | ---: |
+| Tiempo xanh dương móc bạc | 39 (1), 41 (2), 42 (1), 43 (1) | 5 |
+| Tiempo xanh nhạt móc chanh | 38 (1), 39 (3), 40 (1), 44 (1) | 6 |
+| Tiempo trắng móc vàng | 39 (2), 40 (1), 44 (1) | 4 |
+| Messi đen vàng sọc cam | 38 (1), 39 (1), 40 (2), 44 (1) | 5 |
+| Messi bạc sọc đen | 44 (1) | 1 |
+| Vapor 16 trắng móc tím | 43 (1) | 1 |
+| Vapor 17 trắng vàng | 38 (1), 39 (1) | 2 |
+| Bata ráp sọc xanh ngọc | 40 (1) | 1 |
+
+**Chưa nhập lên TikTok.** File tồn Seller Center 22/12 và 24/12 không còn trên máy và chỉ có SKU tồn thấp, cần file
+mới. Cột tổng trong file phải bằng số ở trên cộng số sàn đang khóa. Ngày 15/12 dòng Messi trên TikTok chỉ có size
+38–43; nếu vẫn chưa có size 44 thì tổng nhập được là 23 đôi. Giá TikTok chưa chốt.
