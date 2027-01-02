@@ -16,9 +16,10 @@ Khách đang được mời đổi sang Tiempo 40, 42, 43 chưa chọn nên chư
 
 ## Ảnh
 
-- Xanh dương mở bằng hai ảnh bộ 08/11 (mặt ngoài, đế) vì ảnh V4 tốn tiền mà ít đơn, rồi ba ảnh V4. Các ảnh
-  08/11 khác lộ lót màu chanh, trong khi ảnh chụp thật lót xám trắng, nên không dùng.
-- Xanh nhạt và trắng vàng dùng V4, bỏ ảnh gót vì in số 41 đã hết.
+Cả ba bài dùng tám ảnh V4, cùng thứ tự, bỏ ảnh gót vì in số 41 (xanh nhạt và trắng vàng đã hết size này).
+
+Dũng chốt 02/01: không dùng lại bộ ảnh Tiempo 08/11 vì AI vẽ sai hình cái móc. Lót giày xanh dương trong bộ đó
+cũng sai màu so với ảnh chụp thật. Móc trên ảnh mặt ngoài V4 đã đối chiếu với ảnh chụp thật, đúng hình.
 
 ## Ads dự kiến
 

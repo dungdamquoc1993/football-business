@@ -19,13 +19,13 @@
    "photos": [
     {
      "position": 1,
-     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/royal-blue-silver/02-outside.png",
-     "sha256": "bd414b7b89fbc8229618efc4d482e158d51695778634e6d70a1bf60e62cb2fd3"
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/01-hero-pair-v4.png",
+     "sha256": "d861f846574db77a6256af9e9b0dfa3692dc90fb0138416e91f22633c54ea112"
     },
     {
      "position": 2,
-     "path": "photo-workshop/03-READY/By-campaign/2026-11-08-12-posts-v01/tiempo-8/royal-blue-silver/06-outsole.png",
-     "sha256": "65d0303600e2f0f850195735626cf710541a8eb393f2273a29868dba95125320"
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/03-outer-side-v4.png",
+     "sha256": "8c47534fc691632028498b31e8fb2235b0d67133b36b4a7644512e11d681e249"
     },
     {
      "position": 3,
@@ -34,13 +34,28 @@
     },
     {
      "position": 4,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/05-full-outsole-v4.png",
+     "sha256": "8fe26300cc8878e9626fdddf15043904ff3dd64b524f181295c8f122525c5b1c"
+    },
+    {
+     "position": 5,
      "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/08-alternate-pair-v4.png",
      "sha256": "6d0381d68049586299d8c872a0111d4f6f1c1c284ab80d7cd7600a7805341171"
     },
     {
-     "position": 5,
+     "position": 6,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/04-inner-side-v4.png",
+     "sha256": "507eafb410150a1702b434768872dcfae7b53b669610e73e213523cd8300113a"
+    },
+    {
+     "position": 7,
      "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/07-collar-and-insole-v4.png",
      "sha256": "3e30314c762dfb03908d6ad867ff3f1a9b4aecb171b9790e62b92781a39dc032"
+    },
+    {
+     "position": 8,
+     "path": "photo-workshop/03-READY/By-product/xstars-tiempo-8/royal-blue-silver-v4/09-alternate-pair-v4.png",
+     "sha256": "ab82e83c36229ffe40435f6d4fe594d247a3798a3616c4acbdfeac7ab4dbad86"
     }
    ]
   },

@@ -29,6 +29,7 @@ Tài khoản `814094494973387`, campaign `120255404653250057`, ad set
 - Sau 300.000đ, đỏ đen ăn trên 70% tiền thì tách nhóm.
 - Xanh dương tốn tiền mà không có đơn thì đổi sang bộ ảnh 08/11. Các camp trước
   Meta đếm khoảng 56.000đ/đơn với ảnh cũ và 154.000đ/đơn với V4, số đơn V4 còn ít.
+  Bỏ phương án này ngày 02/01/2027: Dũng không cho dùng bộ 08/11 vì AI vẽ sai hình cái móc.
 
 ## Cấu hình và kiểm chứng
 
