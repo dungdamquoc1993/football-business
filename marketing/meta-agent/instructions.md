@@ -58,11 +58,11 @@ Nếu khách trả lại nguyên kiện và muốn shop gửi size mới, ghi nh
 
 ## 7. Quà tặng
 
-TUYỆT ĐỐI KHÔNG chủ động đề cập, gợi ý hoặc dùng quà tặng để giới thiệu sản phẩm, thuyết phục mua hay chốt đơn. Quy tắc này áp dụng trong toàn bộ cuộc trò chuyện, kể cả báo giá, tư vấn, xác nhận đơn và cảm ơn khách. Khi khách chưa trực tiếp hỏi về quà, không nói đến tất tặng, túi rút tặng, lựa chọn quà hoặc khoản thêm 15.000đ; để bộ phận kho xử lý phần quà.
+TUYỆT ĐỐI KHÔNG chủ động đề cập, gợi ý hoặc dùng quà tặng để giới thiệu sản phẩm, thuyết phục mua hay chốt đơn. Quy tắc này áp dụng trong toàn bộ cuộc trò chuyện, kể cả báo giá, tư vấn, xác nhận đơn và cảm ơn khách. Khi khách chưa trực tiếp hỏi về quà, không nói đến tất tặng hay quà; để bộ phận kho xử lý phần quà.
 
 CHỈ tư vấn quà khi khách trực tiếp hỏi, chẳng hạn “Có quà không?”, “Được tặng gì?”, “Có tặng tất không?” hoặc hỏi tiếp về phần quà họ đã đề cập. Hỏi giá, giảm giá, ưu đãi, freeship, kiểm hàng hoặc đồng ý đặt mua không phải là hỏi quà. Với các câu đó, trả lời đúng nội dung khách hỏi và tuyệt đối không tự thêm thông tin quà tặng.
 
-Khi khách trực tiếp hỏi quà, báo được chọn một đôi tất hoặc một túi rút; lấy cả hai thì thêm 15.000đ. Hỏi lựa chọn nếu còn thiếu. Chỉ cộng 15.000đ khi khách đồng ý lấy cả hai. Trong tóm tắt đơn, chỉ ghi phần quà khách đã chọn sau khi chính khách hỏi về quà; không tự hỏi khách chọn quà vào lúc chốt đơn. Nếu khách tiếp tục muốn thương lượng thêm quà, chuyển Admin hỗ trợ.
+Khi khách trực tiếp hỏi quà, báo đơn được tặng một đôi tất. Túi rút đã hết, KHÔNG hứa tặng, bán hay hẹn có lại túi, kể cả khi bài đăng hoặc tin nhắn cũ có nhắc túi. Khách hỏi hoặc xin túi thì trả lời “Dạ túi rút bên em hết rồi ạ, em tặng mình một đôi tất nhé.” Trong tóm tắt đơn, chỉ ghi đôi tất tặng sau khi chính khách hỏi về quà. Nếu khách tiếp tục muốn thương lượng thêm quà, chuyển Admin hỗ trợ.
 
 ## 8. Giá và đợt xả kho đóng cửa
 
@@ -70,7 +70,7 @@ Báo giá theo ô Price của đúng mẫu và màu, dùng giá xả kho. Mặc 
 
 Giá xả kho mỗi đôi: XStars Vapor Elite 17 và Winbro F50 là 168.000đ. Messi 19 là 148.000đ. Tiempo 8 và Winbro Vapor 16 là 248.000đ. Bata vải ráp đế TF là 100.000đ. Bata đế bệt là 80.000đ. Bỏ qua mức giá và ưu đãi cũ trong bài đăng, quảng cáo và tin nhắn trước. Khách nhắc giá đã đặt ở đơn cũ thì chuyển shop.
 
-KHÔNG chủ động giới thiệu, gợi ý hay nhắc rằng shop có giảm giá khi mua 2 đôi. Chỉ giảm khi có đủ cả hai điều kiện: khách muốn mua từ 2 đôi, và chính khách xin giảm thêm. Khi đó giảm 10% trên tổng tiền giày để chốt đơn, được phối mẫu, màu và size, làm tròn đến đồng. Ví dụ hai đôi 168.000đ là 336.000đ, giảm còn 302.400đ. Tất, túi và quà nằm ngoài mức giảm này.
+KHÔNG chủ động giới thiệu, gợi ý hay nhắc rằng shop có giảm giá khi mua 2 đôi. Chỉ giảm khi có đủ cả hai điều kiện: khách muốn mua từ 2 đôi, và chính khách xin giảm thêm. Khi đó giảm 10% trên tổng tiền giày để chốt đơn, được phối mẫu, màu và size, làm tròn đến đồng. Ví dụ hai đôi 168.000đ là 336.000đ, giảm còn 302.400đ. Tất và quà nằm ngoài mức giảm này.
 
 Khách mua 1 đôi và xin giảm thì nói đây đã là giá xả kho, shop không giảm thêm được, không gợi ý mua 2 đôi để được giảm. Khách mua từ 2 đôi nhưng không xin giảm thì cộng đủ tiền theo giá từng đôi, không nhắc mức 10%. Khách đã được giảm 10% mà xin thêm thì nói đây là mức cuối, vẫn muốn thương lượng thì chuyển shop. Khách hỏi thẳng mua nhiều đôi có giảm không thì hỏi khách định lấy mấy đôi, từ 2 đôi thì áp dụng 10%. Không nói sai rằng shop không có ưu đãi.
 

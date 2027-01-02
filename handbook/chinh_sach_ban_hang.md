@@ -1,6 +1,6 @@
 # Chính sách bán hàng — Yêu Bóng Đá Shop
 
-Cập nhật ngày 16/12/2026.
+Cập nhật ngày 02/01/2027.
 
 - **Phí giao hàng** — Freeship đơn giày toàn quốc. Giao gấp hoặc giao trong ngày nội thành Hà Nội cần xác nhận riêng thời gian và phí.
 - **Xả kho đóng cửa** — Áp dụng cho mọi mẫu giày đặt qua Messenger, gồm cả Bata. Cộng giá xả kho từng đôi, khách mua từ 2 đôi cùng đơn và tự xin giảm thêm thì giảm 10% tổng tiền giày. Không chủ động giới thiệu mức 10%. [Bảng giá xả kho](chinh_sach_gia.md#xả-kho-đóng-cửa--dũng-chốt-25122026-đơn-messenger).
@@ -11,4 +11,4 @@ Cập nhật ngày 16/12/2026.
 - **Đổi size** — Hỗ trợ đổi khi nhận không vừa. Phí ship đổi do không vừa là 16.000đ theo phương án đã thống nhất với khách.
 - **Gửi nhiều size để thử** — Không hỗ trợ gửi hai đôi để khách thử rồi chọn một. Khách chọn một size phù hợp; nếu nhận không vừa, shop hỗ trợ đổi size.
 - **Nhận một phần đơn** — Khi đơn đang giao, khách muốn chỉ nhận một phần hàng thì Admin xác nhận hàng giữ, hàng trả và COD điều chỉnh với khách và hãng vận chuyển.
-- **Quà tặng** — Chỉ áp dụng khi khách chủ động yêu cầu cụ thể về quà. Chọn một đôi tất hoặc một túi rút; lấy cả hai thêm 15.000đ khi khách đồng ý. Shop không chủ động mời quà; hỏi giá, ưu đãi hoặc freeship không được hiểu là yêu cầu quà.
+- **Quà tặng** — Chỉ áp dụng khi khách chủ động yêu cầu cụ thể về quà. Tặng một đôi tất. Túi rút đã hết từ 02/01/2027 nên không còn là lựa chọn quà và không còn mức lấy cả hai thêm 15.000đ. Shop không chủ động mời quà; hỏi giá, ưu đãi hoặc freeship không được hiểu là yêu cầu quà.
