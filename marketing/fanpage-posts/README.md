@@ -10,6 +10,7 @@ giúp khách chọn đúng mẫu hoặc quyết định mua. Góp ý ngày 04/12
 
 ## Mở bài gần đây
 
+- [02/01 — 3 bài Tiempo 8 248k xanh dương, xanh nhạt, trắng vàng thay bài 27/12, chưa đăng](2027-01-02-tiempo-248k-ba-mau/README.md).
 - [01/01 — 3 bài Messi 148k và 1 bài Tiempo đỏ 2 đôi cuối, đã đăng, đang chạy ads](2027-01-01-messi-148k-tiempo-do/README.md).
 - [01/01 — 3 bài Vapor 16 trắng móc tím, Vapor 17 trắng vàng và đỏ, đã đăng, đang chạy ads](2027-01-01-vapor-tach-mau/README.md).
 - [01/01 — 2 bài Winbro F50 tách đỏ hồng và xanh lá, đã đăng, đang chạy ads](2027-01-01-f50-tach-mau/README.md).
