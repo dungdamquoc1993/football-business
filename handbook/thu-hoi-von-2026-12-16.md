@@ -233,6 +233,6 @@ Số cần điền theo tồn Admin khoảng 14:40 ngày 02/01 và đơn Messeng
 | Vapor 17 trắng vàng | 38 (1), 39 (1) | 2 |
 | Bata ráp sọc xanh ngọc | 40 (1) | 1 |
 
-**Chưa nhập lên TikTok.** File tồn Seller Center 22/12 và 24/12 không còn trên máy và chỉ có SKU tồn thấp, cần file
-mới. Cột tổng trong file phải bằng số ở trên cộng số sàn đang khóa. Ngày 15/12 dòng Messi trên TikTok chỉ có size
-38–43; nếu vẫn chưa có size 44 thì tổng nhập được là 23 đôi. Giá TikTok chưa chốt.
+**File đã sửa, chờ Dũng tải lên Seller Center.** Dũng tải file toàn shop 14:41 ngày 02/01 (147 SKU, không SKU nào
+bị khóa). Messi trên TikTok không có size 44 nên hai đôi 44 (đen vàng, bạc) không điền được, tổng trong file là
+**23 đôi**. Trước khi sửa, sàn mở bán 126 đôi trong khi shop chỉ còn 47; 66 ô đã được đưa về 0. Giá TikTok chưa chốt.
