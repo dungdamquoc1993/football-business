@@ -245,3 +245,6 @@ trên TikTok cần hạ từ 1 về 0, chờ Dũng sửa trên sàn.
 
 Khoảng 15:10 ngày 02/01 nhập lại một đôi Tiempo trắng móc vàng 40 hoàn từ TikTok, size này lên 3 đôi. Theo cách chia trên,
 ô trắng móc vàng 40 có thể tăng từ 1 lên 2; chưa sửa trên TikTok.
+
+Khoảng 15:30 ngày 02/01 agent làm file tồn mới cho Dũng tải lên, gộp hai ô trên: xanh dương 42 về 0, trắng móc vàng 40 lên 2,
+các ô khác giữ nguyên, tổng vẫn 23 đôi. Chờ Dũng báo đã nhập xong trên sàn.

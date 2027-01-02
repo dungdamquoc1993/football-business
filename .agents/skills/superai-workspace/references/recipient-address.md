@@ -44,6 +44,10 @@ tên phường mới, agent đoán một phường cũ trong vùng gộp, hãng 
 - Đã xác định được xã cũ: thiếu số nhà, số căn hộ hoặc ngõ vẫn tạo được. Ghi `note`
   nhờ shipper gọi trước. SĐT vẫn phải có.
 - Giữ lời khách ở `address`, kèm tên đơn vị mới hoặc cũ nếu khác nhau.
+- Dũng nhắc lại 02/01/2027: tài khoản SuperAI đang cài nhận địa chỉ cũ, nên đơn nào
+  cũng tra mạng rồi điền tỉnh/huyện/xã cũ. Khi Dũng đã biết khách chỉ ghi tên phường
+  mà vẫn bảo tạo, chọn xã cũ trùng tên trong đúng huyện khách ghi, `note` nhờ shipper
+  gọi lấy địa chỉ cụ thể, và báo rõ đơn đó còn thiếu gì.
 - Khi báo kết quả, nêu đơn nào nguồn tra còn lệch nhau.
 
 ## Đối chiếu tên SuperAI và điền yêu cầu
