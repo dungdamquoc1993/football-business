@@ -248,3 +248,6 @@ Khoảng 15:10 ngày 02/01 nhập lại một đôi Tiempo trắng móc vàng 40
 
 Khoảng 15:30 ngày 02/01 agent làm file tồn mới cho Dũng tải lên, gộp hai ô trên: xanh dương 42 về 0, trắng móc vàng 40 lên 2,
 các ô khác giữ nguyên, tổng vẫn 23 đôi. Chờ Dũng báo đã nhập xong trên sàn.
+
+Khoảng 15:40 ngày 02/01 có thêm đơn Messenger lấy Tiempo xanh dương 41, còn 2 đôi bán được nên ô TikTok hạ từ 2 về 1.
+File tồn mới tổng 22 đôi, thay file 15:30. Chờ Dũng báo đã nhập xong trên sàn.
