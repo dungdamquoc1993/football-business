@@ -1,6 +1,6 @@
 # Products cho Meta Agent
 
-Size tra Admin và đối chiếu hàng đã chốt ngày **02/01/2027 khoảng 13:45 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
+Size tra Admin và đối chiếu hàng đã chốt ngày **02/01/2027 khoảng 14:55 (giờ Việt Nam)**. Bảng **Name** ghi tên theo từng màu. Khối **Price** dùng chung cho các màu cùng mẫu. Phần dưới từng tiêu đề màu là **Description**. Size còn hàng được nhận đặt ngay. Bản đưa lên Meta là [CSV đang chuẩn bị cho Catalogue_Products](../../meta-catalog-yeu-bong-da.csv).
 
 ## XStars Vapor Elite 17 TF
 

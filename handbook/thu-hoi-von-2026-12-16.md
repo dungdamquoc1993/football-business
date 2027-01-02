@@ -239,3 +239,6 @@ bị khóa). Messi trên TikTok không có size 44 nên hai đôi 44 (đen vàng
 
 Ảnh cho thấy Auto-restocking đang bật ở ba dòng nhìn thấy. Agent đề xuất tắt để sàn không tự tăng lại tồn; chưa rõ
 Dũng đã tắt hay chưa.
+
+14:52 ngày 02/01 Facebook chốt thêm một đôi Tiempo xanh dương 42, size này còn 1 đôi. Theo cách chia trên, ô xanh dương 42
+trên TikTok cần hạ từ 1 về 0, chờ Dũng sửa trên sàn.

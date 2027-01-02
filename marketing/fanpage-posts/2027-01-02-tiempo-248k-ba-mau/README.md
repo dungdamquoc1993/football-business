@@ -14,6 +14,8 @@ Số đôi lấy từ tồn Admin khoảng 14:20 ngày 02/01 trừ hai đơn xan
 
 Khách đang được mời đổi sang Tiempo 40, 42, 43 chưa chọn nên chưa trừ. Size hết thì sửa caption trong ngày.
 
+14:52 ngày 02/01 thêm một đơn xanh dương 42: size này còn 1 đôi, cả màu còn 9 đôi. Caption đang đăng vẫn ghi 10 đôi, 42 (2).
+
 ## Ảnh
 
 Cả ba bài dùng tám ảnh V4, cùng thứ tự, bỏ ảnh gót vì in số 41 (xanh nhạt và trắng vàng đã hết size này).
